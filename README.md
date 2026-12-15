@@ -212,7 +212,7 @@ Two extension points are public and stable:
 
 To ask what a type looks like — which properties are links, which are embedded, which accept several types — use `openminds.introspection`. It is what the toolbox's own serializers use.
 
-Names under `openminds.internal` are implementation details and may change between releases.
+Names under `openminds.internal` are implementation details and may change between releases. [`docs/api-contract.md`](docs/api-contract.md) lists the public names, the classes you may subclass, and what is promised about them from 1.0.0.
 
 ## Upgrading
 
