@@ -12,12 +12,6 @@ name: Export live scripts
 #
 # Runs on push to main only, so the commit it makes lands on main and never
 # on a pull request head, where it would rewrite the branch under a stack.
-#
-# The toolbox resolves its instance library under userpath, and without a
-# MATLAB user folder every controlled-term lookup warns and the export
-# captures the warning into the documentation. The job creates the folder
-# before MATLAB starts, and each MATLAB step also calls ensureUserpath,
-# which sets a user folder if userpath is still unusable.
 
 on:
   push:
@@ -71,7 +65,6 @@ jobs:
         with:
           command: |
             addpath(genpath("tools"));
-            ensureUserpath();
             run(fullfile("code", "startup.m"));
             results = runtests("TutorialTest");
             assertSuccess(results);
@@ -81,7 +74,6 @@ jobs:
         with:
           command: |
             addpath(genpath("tools"));
-            ensureUserpath();
             run(fullfile("code", "startup.m"));
             ommtools.exportTutorials();
             ommtools.updateReadmeLiveSection("README.md", ...
