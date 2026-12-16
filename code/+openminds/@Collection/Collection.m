@@ -654,22 +654,6 @@ classdef Collection < handle
             end
         end
 
-        function tf = isBeingAdded(obj, instance)
-        % Whether this node object is one of the nodes being added.
-            tf = any(obj.matchNodesBeingAdded(instance));
-        end
-
-        function finishAdding(obj, instance)
-        % Forget a node once its linked nodes have been added.
-            obj.NodesBeingAdded(obj.matchNodesBeingAdded(instance)) = [];
-        end
-
-        function isMatch = matchNodesBeingAdded(obj, instance)
-        % Mark the entries of NodesBeingAdded that are this node object. The
-        % == of handle objects compares identity, not property values.
-            isMatch = cellfun(@(node) node == instance, obj.NodesBeingAdded);
-        end
-
         function identifier = getBlankNodeIdentifier(obj)
         % getBlankNodeIdentifier - A blank node identifier no node of the collection has
         %
@@ -686,15 +670,31 @@ classdef Collection < handle
                 identifier = sprintf("_:%06d", obj.NumBlankNodeIdentifiers);
             end
         end
+    end
+
+    methods (Access = private)
+        function tf = isBeingAdded(obj, instance)
+        % Whether this node object is one of the nodes being added.
+            tf = any(obj.matchNodesBeingAdded(instance));
+        end
+
+        function finishAdding(obj, instance)
+        % Forget a node once its linked nodes have been added.
+            obj.NodesBeingAdded(obj.matchNodesBeingAdded(instance)) = [];
+        end
+
+        function isMatch = matchNodesBeingAdded(obj, instance)
+        % Mark the entries of NodesBeingAdded that are this node object. The
+        % == of handle objects compares identity, not property values.
+            isMatch = cellfun(@(node) node == instance, obj.NodesBeingAdded);
+        end
 
         function isTaken = isIdentifierTaken(obj, identifier)
         % isIdentifierTaken - Whether a node in Nodes or a node being added has the identifier
             isTaken = (obj.NumNodes > 0 && isKey(obj.Nodes, identifier)) ...
                 || any(cellfun(@(node) isequal(node.id, identifier), obj.NodesBeingAdded));
         end
-    end
 
-    methods (Access = private)
         function libraryInstance = takeFromLibrary(obj, reference)
         % takeFromLibrary - The library instance to add as the node for a reference
         %

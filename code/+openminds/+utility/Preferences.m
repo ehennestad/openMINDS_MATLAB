@@ -1,4 +1,4 @@
-classdef Preferences < matlab.mixin.CustomDisplay & handle
+classdef (Sealed) Preferences < matlab.mixin.CustomDisplay & handle
 %Preferences for the OpenMINDS Metadata Toolbox
 %
 %       Preference name                 Description

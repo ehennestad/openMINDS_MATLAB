@@ -1,4 +1,4 @@
-classdef MetaType < handle
+classdef (Sealed) MetaType < handle
 % MetaType - Describes the properties of an openMINDS metadata type.
 %
 %   Syntax:
