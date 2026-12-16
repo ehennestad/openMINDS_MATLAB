@@ -13,8 +13,6 @@ The test applies to the name a caller writes, not to where a member is declared:
 - A public class may inherit from an internal class. `openminds.Node` inherits from `openminds.internal.mixin.CustomInstanceDisplay`, and `openminds.base.Visitor` from `openminds.internal.graph.TraversalCore`. The members they inherit are public members of the public class, and the help of the public class documents them.
 - A public method may return or accept an object of an internal class. The caller may use its documented members but should not name its class, test it with `isa`, or construct it. Examples: the event data of `Node.InstanceChanged`, and the class names returned by `MetaType.getMixedTypeForProperty`.
 
-One exception cannot be expressed with a package name: the property validators in `code/validators` (`mustBeListOfUniqueItems`, `mustBeValidDate` and the others in that folder) are public. Generated type classes call them without a package prefix, and validation errors name them.
-
 `Hidden` members of public classes are public. `Hidden` keeps a member out of tab completion and `methods` listings, nothing more. `Node.id`, `Node.getLinkedInstances` and `Node.getEmbeddedInstances` are examples.
 
 ## What is promised from v1.0.0
@@ -79,7 +77,6 @@ The toolbox ships every published model version. Select one with `openminds.sele
 - `openminds.utility.*`: predicates such as `isInstance`, `isMixedInstance`, `isControlledInstance` and `isIRI`, and IRI parsing with `parseInstanceIRI`.
 - `openminds.constant.BaseIRI` and `openminds.constant.PropertyIRIPrefix`.
 - `openminds.mustBeOpenMINDSIRI` and `openminds.mustBeValidModelVersion`, for `arguments` blocks.
-- The property validators in `code/validators`.
 
 ## Classes you may subclass
 
