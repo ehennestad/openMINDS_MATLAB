@@ -3,7 +3,7 @@ classdef PathsTest < matlab.unittest.TestCase
 
     properties (TestParameter)
         % The folders that sit under MATLAB's user folder
-        userFolderPath = {"UserPath", "SourceSchemaFolder", "LocalInstanceFolder"}
+        userFolderPath = {"UserPath", "SourceSchemaFolder"}
     end
 
     methods (Test)
@@ -28,14 +28,12 @@ classdef PathsTest < matlab.unittest.TestCase
 
             testCase.verifyTrue( ...
                 startsWith(Paths.SourceSchemaFolder, Paths.UserPath))
-            testCase.verifyTrue( ...
-                startsWith(Paths.LocalInstanceFolder, Paths.UserPath))
         end
 
         function testUserFolderPathIsResolvedOnce(testCase, userFolderPath)
         % The folders are resolved once and cached. A folder that changed
-        % between calls would move the instance library out from under code
-        % that is reading it.
+        % between calls would move the downloaded files out from under code
+        % that is reading them.
 
             first = openminds.internal.constants.Paths.(userFolderPath);
             second = openminds.internal.constants.Paths.(userFolderPath);

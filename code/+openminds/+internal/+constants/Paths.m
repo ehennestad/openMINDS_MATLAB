@@ -1,10 +1,10 @@
 classdef Paths < handle
 %Paths Folders the toolbox reads from and writes to
 %
-%   GeneratedFolder is a Constant property. UserPath, SourceSchemaFolder
-%   and LocalInstanceFolder are static methods that resolve their folder
-%   on the first call and cache it for the rest of the session. They are
-%   not Constant properties, for two reasons:
+%   GeneratedFolder is a Constant property. UserPath and
+%   SourceSchemaFolder are static methods that resolve their folder on the
+%   first call and cache it for the rest of the session. They are not
+%   Constant properties, for two reasons:
 %
 %   1. They are built under userpath, and userpath can be empty. MATLAB
 %      leaves it empty on Linux when $HOME/Documents does not exist, which
@@ -19,10 +19,8 @@ classdef Paths < handle
 %
 %   2. The resolved folders are cached instead of rebuilt on every call so
 %      that changing userpath later in the session does not change where
-%      the toolbox reads from. The instance library is read again on every
-%      model version change and must read from the same location each
-%      time. Caching also avoids calling fullfile on every lookup, which
-%      LocalInstanceFolder does once per controlled instance read.
+%      the toolbox reads from. Caching also avoids calling fullfile on
+%      every lookup.
 %
 %   See also openminds.internal.setup.ensureUserpath
 
@@ -49,12 +47,6 @@ classdef Paths < handle
             folderPaths = resolvedFolderPaths();
             folderPath = folderPaths.SourceSchemaFolder;
         end
-
-        function folderPath = LocalInstanceFolder()
-        % LocalInstanceFolder - Downloaded openMINDS instance library
-            folderPaths = resolvedFolderPaths();
-            folderPath = folderPaths.LocalInstanceFolder;
-        end
     end
 end
 
@@ -67,9 +59,8 @@ function folderPaths = resolvedFolderPaths()
 %   once, and only when userpath is unusable.
 %
 %   The folders are built together and cached because fullfile is slow
-%   for a lookup that runs once per controlled instance read: resolving
-%   LocalInstanceFolder took about 1 ms per call when rebuilt, against
-%   about 8 us when cached.
+%   for a lookup that can run often: resolving a folder took about 1 ms
+%   per call when rebuilt, against about 8 us when cached.
 
     persistent cachedFolderPaths
 
@@ -80,8 +71,6 @@ function folderPaths = resolvedFolderPaths()
             fullfile(userFolder, "openMINDS_MATLAB");
         cachedFolderPaths.SourceSchemaFolder = fullfile( ...
             cachedFolderPaths.UserPath, "Repositories", "openMINDS-main", "schemas");
-        cachedFolderPaths.LocalInstanceFolder = fullfile( ...
-            cachedFolderPaths.UserPath, "Repositories", "openMINDS_instances-main", "instances");
     end
 
     folderPaths = cachedFolderPaths;

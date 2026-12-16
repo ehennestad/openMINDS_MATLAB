@@ -22,10 +22,9 @@ function instances = listControlledInstances(schemaType, moduleName, instanceNam
 %   Output Arguments:
 %       instances - Table
 %
-%   Note: The information about instances is retrieved from a local copy of
-%   the instances repository. The table will be persistent and stay in
-%   memory, and will be updated if new commit(s) are available on the
-%   instances repository.
+%   The instances are listed from the instance snapshot of the selected
+%   model version, shipped with the toolbox. See
+%   openminds.internal.InstanceLibrary.
 
     arguments
         schemaType (1,:) openminds.enum.Types = openminds.enum.Types.empty
@@ -33,7 +32,6 @@ function instances = listControlledInstances(schemaType, moduleName, instanceNam
         instanceName (1,1) string = missing
     end
 
-    % Make singleton class that can be reset...
     instanceLibrary = openminds.internal.InstanceLibrary.getSingleton();
     instanceTable = instanceLibrary.InstanceTable;
 

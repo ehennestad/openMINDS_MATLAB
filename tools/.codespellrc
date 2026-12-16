@@ -1,2 +1,4 @@
 [codespell]
 ignore-words-list = TE,ALS,ans
+# Instance documents copied verbatim from openMINDS_instances
+skip = */resources/instances

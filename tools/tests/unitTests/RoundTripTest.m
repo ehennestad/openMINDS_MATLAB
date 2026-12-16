@@ -35,10 +35,9 @@ classdef RoundTripTest < matlab.unittest.TestCase
         function warmInstanceLibrary(~)
         % Build the controlled instance library once, with warnings off.
         %
-        %   Loading the library emits warnings for instance folders that
-        %   are not mapped to a type. They have no identifier, so they
-        %   cannot be filtered selectively, and they would otherwise be
-        %   repeated across the parameterized tests. The library is a
+        %   Loading the library can warn about instances whose type the
+        %   loaded classes do not declare, and the warning would otherwise
+        %   be repeated across the parameterized tests. The library is a
         %   session singleton, so warming it here keeps warnings enabled
         %   while the tests themselves run.
 

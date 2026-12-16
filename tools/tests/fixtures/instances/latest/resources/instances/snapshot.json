@@ -1,0 +1,47 @@
+{
+  "commit": "0000000000000000000000000000000000000000",
+  "files": [
+    {
+      "instances": [
+        "text_plain"
+      ],
+      "iriPrefix": "https://openminds.om-i.org/instances/contentTypes/",
+      "path": "contentTypes.json",
+      "type": "https://openminds.om-i.org/types/ContentType"
+    },
+    {
+      "instances": [
+        "MIT"
+      ],
+      "iriPrefix": "https://openminds.om-i.org/instances/licenses/",
+      "path": "licenses.json",
+      "type": "https://openminds.om-i.org/types/License"
+    },
+    {
+      "instances": [
+        "BA-human_BA32"
+      ],
+      "iriPrefix": "https://openminds.om-i.org/instances/parcellationEntity/",
+      "path": "parcellationEntities/BA-human.json",
+      "type": "https://openminds.om-i.org/types/ParcellationEntity"
+    },
+    {
+      "instances": [
+        "adult",
+        "youngAdult"
+      ],
+      "iriPrefix": "https://openminds.om-i.org/instances/ageCategory/",
+      "path": "terminologies/ageCategory.json",
+      "type": "https://openminds.om-i.org/types/AgeCategory"
+    },
+    {
+      "instances": [
+        "male"
+      ],
+      "iriPrefix": "https://openminds.om-i.org/instances/biologicalSex/",
+      "path": "terminologies/biologicalSex.json",
+      "type": "https://openminds.om-i.org/types/BiologicalSex"
+    }
+  ],
+  "repository": "https://github.com/openMetadataInitiative/openMINDS_instances"
+}

@@ -2,9 +2,9 @@ classdef InstanceLibraryTest < matlab.unittest.TestCase
 % InstanceLibraryTest - Unit tests for the openMINDS instance library
 %
 %   These read a small library kept with the tests, through
-%   ommtest.helper.InstanceLibraryFixture, so they need no download and
-%   check known instances. What can only be checked against the
-%   downloaded library is in InstanceLibraryIntegrationTest.
+%   ommtest.helper.InstanceLibraryFixture, so they check known instances.
+%   What can only be checked against the snapshots shipped with the
+%   toolbox is in InstanceLibraryIntegrationTest.
 
     properties
         Fixture
@@ -91,53 +91,46 @@ classdef InstanceLibraryTest < matlab.unittest.TestCase
                 'OPENMINDS:InstanceLibrary:UnknownIRISegment')
         end
 
-        function testADocumentWithoutATypeIsReported(testCase)
-        % A document whose "@type" cannot be read leaves its folder
-        % untyped. That is reported, naming the document, rather than
-        % skipped in silence like a folder that was never there.
+        function testADocumentIsReadFromItsSnapshotFile(testCase)
+            license = testCase.instanceNamed("MIT");
 
-            folder = testCase.Fixture.Folder;
-            damagedFolder = fullfile(folder, "latest", "damaged");
-            mkdir(damagedFolder)
-            fileId = fopen(fullfile(damagedFolder, "broken.jsonld"), "w");
-            fprintf(fileId, "{ not a document");
-            fclose(fileId);
+            data = openminds.internal.snapshot.readInstance(license.SnapshotFile, "MIT");
 
-            library = testCase.verifyWarning( ...
-                @() openminds.internal.InstanceLibrary.getSingleton(folder, "Reset", true), ...
-                'OPENMINDS:InstanceLibrary:UnreadableInstance');
+            testCase.verifyEqual(string(data.at_id), ...
+                "https://openminds.om-i.org/instances/licenses/MIT")
+        end
 
-            broken = library.InstanceTable(library.InstanceTable.InstanceName == "broken", :);
-            testCase.verifyEqual(broken.Type, "", ...
-                'The damaged document must be listed without a type.')
-            testCase.verifyEqual(nnz(library.InstanceTable.Type ~= ""), 6, ...
-                'The other documents must be typed as before.')
+        function testAnInstanceAFileDoesNotHoldIsRejected(testCase)
+            license = testCase.instanceNamed("MIT");
+
+            testCase.verifyError( ...
+                @() openminds.internal.snapshot.readInstance(license.SnapshotFile, "notAnInstance"), ...
+                'openminds:snapshot:InstanceNotFound')
         end
 
         function testAVersionWithoutInstancesIsReported(testCase)
-        % A version folder that holds no instance files reads as an empty
-        % library, with its columns in place, and warns rather than
-        % errors. Selecting a model version rebuilds the library the same
-        % way, and a library that cannot be read must not stop the
-        % selection.
+        % A model version with no snapshot, as v1.0 and v2.0 have none,
+        % reads as an empty library, with its columns in place, and warns
+        % rather than errors. Selecting a model version rebuilds the
+        % library the same way, and a version without instances must not
+        % stop the selection. The test library has its snapshot under
+        % another version name here, so the selected version has none.
 
             folder = testCase.Fixture.Folder;
-            rmdir(fullfile(folder, "latest"), "s")
-            mkdir(fullfile(folder, "latest"))
+            movefile(fullfile(folder, "latest"), fullfile(folder, "v9.0"))
 
             library = testCase.verifyWarning( ...
                 @() openminds.internal.InstanceLibrary.getSingleton(folder, "Reset", true), ...
-                'OPENMINDS:InstanceLibrary:InstancesNotFound');
+                'OPENMINDS:InstanceLibrary:NoInstancesForModelVersion');
 
             testCase.verifyEqual(height(library.InstanceTable), 0)
             testCase.verifyEqual( ...
                 string(library.InstanceTable.Properties.VariableNames), ...
-                ["InstanceName", "Type", "Module", "Subgroup", "Filepath"])
+                ["InstanceName", "Type", "Module", "Subgroup", "SnapshotFile"])
         end
 
         function testAMissingLocationIsRejectedByName(testCase)
-        % The library is downloaded into its default location only, so a
-        % location a caller names has to exist already. It is rejected
+        % A location a caller names has to hold a snapshot. It is rejected
         % before the library in use is touched, so that library survives
         % the mistake.
 
@@ -154,8 +147,8 @@ classdef InstanceLibraryTest < matlab.unittest.TestCase
         end
 
         function testAFolderWithoutVersionsIsRejectedByName(testCase)
-        % A folder that exists but holds no version folder is not a
-        % library. Accepting it would replace the library in use with an
+        % A folder that exists but holds no version folder with a
+        % snapshot is not a library. Accepting it would replace the library in use with an
         % empty one, silently, and delete the handle the caller had.
 
             import matlab.unittest.fixtures.TemporaryFolderFixture
@@ -173,11 +166,9 @@ classdef InstanceLibraryTest < matlab.unittest.TestCase
         end
 
         function testLibraryLocationSurvivesAWorkingDirectoryChange(testCase)
-        % The location is built under userpath. On a CI runner userpath is
-        % empty, because $HOME/Documents does not exist, and a path built
-        % under an empty userpath is relative. The library is read again on
-        % every model version change, so the location must stay valid after
-        % the working directory changes.
+        % The library is read again on every model version change, so a
+        % location given as a relative path must stay valid after the
+        % working directory changes.
 
             library = testCase.Fixture.Library;
             testCase.assertTrue(isfolder(library.InstanceLibraryLocation))
