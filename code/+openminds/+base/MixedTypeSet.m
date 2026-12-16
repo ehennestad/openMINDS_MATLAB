@@ -244,7 +244,7 @@ classdef (Abstract) MixedTypeSet < openminds.internal.mixin.CustomInstanceDispla
             if openminds.utility.isInstanceIRI(stringValue)
                 [typeEnum, ~] = openminds.utility.parseInstanceIRI(stringValue);
                 mustBeOneOf(typeEnum.ClassName, obj(1).ALLOWED_TYPES)
-                instance = openminds.instanceFromIRI(stringValue);
+                instance = obj.initializeFromIdentifier(stringValue);
             else
                 % Check if we can create a controlled instance from it
                 for type = obj(1).ALLOWED_TYPES
@@ -278,12 +278,13 @@ classdef (Abstract) MixedTypeSet < openminds.internal.mixin.CustomInstanceDispla
                 structure (1,1) struct
             end
 
-            if isfield(structure, 'at_id') % Linked instance
-                instance = obj.initializeFromIdentifier(structure.at_id);
+            if isInlineNode(structure) % Linked instance written in place
+                instance = obj.initializeInlineNode(structure);
 
-            elseif isfield(structure, 'x_id') % Linked instance
-                % Variation of above, from a raw jsondecode
-                instance = obj.initializeFromIdentifier(structure.x_id);
+            elseif isfield(structure, 'at_id') || isfield(structure, 'x_id') % Linked instance
+                % x_id is the field name a raw jsondecode gives
+                identifier = openminds.internal.utility.getStructIdentifier(structure);
+                instance = obj.initializeFromIdentifier(identifier, linkTypeName(structure));
 
             elseif isfield(structure, 'at_type') % Embedded instance
                 instance = openminds.fromTypeName(structure.at_type);
@@ -297,8 +298,36 @@ classdef (Abstract) MixedTypeSet < openminds.internal.mixin.CustomInstanceDispla
             end
         end
 
-        function instance = initializeFromIdentifier(obj, identifier)
+        function instance = initializeInlineNode(obj, structure)
+        % initializeInlineNode - Build a linked node written in place
+        %
+        %   The node is built by the constructor of its type, as a node in
+        %   a linked property that allows one type is, so a controlled term
+        %   gets the handling of its own constructor.
+
+            className = obj.allowedClassName(linkTypeName(structure));
+            instance = feval(className, structure);
+        end
+
+        function className = allowedClassName(obj, typeName)
+        % allowedClassName - Class of a linked @type, if the property allows it
+
+            className = openminds.enum.Types.fromAtType(typeName).ClassName;
+            if ~any(strcmp(className, obj(1).ALLOWED_TYPES))
+                error("OPENMINDS_MATLAB:PropertyValidators:MustBeTypeOf", ...
+                    "A link with the @type %s was given where one of these types is allowed: %s", ...
+                    className, strjoin(obj(1).ALLOWED_TYPES, ", "))
+            end
+        end
+
+        function instance = initializeFromIdentifier(obj, identifier, typeName)
         % initializeFromIdentifier - Initialize a linked instance from an identifier alone
+        %
+        %   typeName is the @type written with the link, or "" when the
+        %   link has none. A link to an instance outside the library with a
+        %   @type of the active model is a reference of that type, after
+        %   the type is checked against the types the property allows.
+        %   Without such a @type it is a reference of unknown type.
         %
         %   A link that carries only an identifier names a node that is not
         %   here. When the identifier is a controlled instance IRI, the node
@@ -310,6 +339,12 @@ classdef (Abstract) MixedTypeSet < openminds.internal.mixin.CustomInstanceDispla
         %   file it points to spell the name differently; the lookup can
         %   fail in several ways, and all of them mean the same thing here,
         %   so the cause is reported rather than matched.
+
+            arguments
+                obj
+                identifier (1,1) string
+                typeName (1,1) string = ""
+            end
 
             if openminds.utility.isInstanceIRI(identifier)
                 try
@@ -324,7 +359,12 @@ classdef (Abstract) MixedTypeSet < openminds.internal.mixin.CustomInstanceDispla
                 end
             end
 
-            instance = openminds.internal.MixedTypeReference(identifier);
+            if typeName ~= "" && identifier ~= "" && isModelType(typeName)
+                className = obj.allowedClassName(typeName);
+                instance = feval(className, struct("at_id", identifier));
+            else
+                instance = openminds.internal.MixedTypeReference(identifier);
+            end
         end
     end
     
@@ -522,4 +562,73 @@ classdef (Abstract) MixedTypeSet < openminds.internal.mixin.CustomInstanceDispla
         end
     end
 
+end
+
+function tf = isInlineNode(structure)
+% True for a linked node written in place: an identifier, a @type and at
+% least one property value. Such a node is built in full, as it is in a
+% linked property that allows one type. A structure with an identifier
+% and no values, or only null values, is a link.
+
+    hasIdentifier = isfield(structure, 'at_id') || isfield(structure, 'x_id');
+    hasType = isfield(structure, 'at_type') || isfield(structure, 'x_type');
+    if ~(hasIdentifier && hasType)
+        tf = false;
+        return
+    end
+
+    valueFields = setdiff(string(fieldnames(structure))', ...
+        openminds.internal.utility.jsonLdKeywordFields());
+    hasValue = arrayfun(@(name) ~isEmptyValue(structure.(name)), valueFields);
+    tf = any(hasValue);
+end
+
+function typeName = linkTypeName(structure)
+% The @type of a decoded link or node, or "" when it names no one type.
+
+    typeName = "";
+    if isfield(structure, "at_type")
+        value = structure.at_type;
+    elseif isfield(structure, "x_type")
+        value = structure.x_type;
+    else
+        return
+    end
+
+    % A list of one type, ["..."], decodes to a cell or a string array
+    if iscell(value) && isscalar(value)
+        value = value{1};
+    end
+    if (ischar(value) && isrow(value)) || (isstring(value) && isscalar(value))
+        typeName = string(value);
+    end
+end
+
+function tf = isModelType(typeName)
+% True if a @type names a type of the active model.
+
+    try
+        openminds.enum.Types.fromAtType(typeName);
+        tf = true;
+    catch ME
+        knownIdentifiers = ["OPENMINDS_MATLAB:Types:UnknownAtType", ...
+            "OPENMINDS_MATLAB:Types:InvalidAtType"];
+        if ~any(ME.identifier == knownIdentifiers)
+            rethrow(ME)
+        end
+        tf = false;
+    end
+end
+
+function tf = isEmptyValue(value)
+% A decoded document gives "" as '', which is a value; null and an absent
+% property are empty.
+
+    if ischar(value)
+        tf = false;
+    elseif isstring(value)
+        tf = all(ismissing(value));
+    else
+        tf = isempty(value);
+    end
 end

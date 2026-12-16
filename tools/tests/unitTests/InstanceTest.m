@@ -142,10 +142,8 @@ classdef InstanceTest < matlab.unittest.TestCase
         % reference implementation writes it, is read in UTC to the
         % microsecond.
 
-            testCase.suppressInvalidTimeWarning()
-
-            instance = openminds.computation.ModelValidation( ...
-                "startTime", "2019-06-20T22:31:29.186210+00:00");
+            instance = testCase.verifyWarningFree(@() openminds.computation.ModelValidation( ...
+                "startTime", "2019-06-20T22:31:29.186210+00:00"));
 
             expected = datetime(2019, 6, 20, 22, 31, 29.18621, "TimeZone", "UTC");
             testCase.verifyClass(instance.startTime, "datetime")
@@ -157,7 +155,6 @@ classdef InstanceTest < matlab.unittest.TestCase
         % Text reaches a date-time property by any path and is read by the
         % same rule as parseIsoDateTime.
 
-            testCase.suppressInvalidTimeWarning()
             text = feval(TextClass, DateTimeText);
 
             instance = createWithValue("openminds.computation.ModelValidation", ...
@@ -188,11 +185,28 @@ classdef InstanceTest < matlab.unittest.TestCase
             testCase.verifyEqual(instance.timestamp.TimeZone, 'UTC')
         end
 
+        function testTimeOfDayIsWrittenAndReadBack(testCase)
+        % startTime takes a date-time or a time. A time is written as a
+        % time and read back as the same time of day.
+
+            instance = testCase.verifyWarningFree(@() openminds.computation.ModelValidation( ...
+                "startTime", "16:00:00+00:00"));
+
+            document = openminds.internal.serializer.JsonLdSerializer().serialize(instance);
+            instances = openminds.internal.serializer.JsonLdDeserializer().deserialize(document);
+
+            testCase.verifyTrue(contains(document, """startTime"": ""16:00:00+00:00"""))
+            testCase.verifyEqual(instances{1}.startTime, ...
+                datetime(-1, 1, 1, 16, 0, 0, "TimeZone", "UTC"))
+        end
+
         function testDatetimeValueIsKept(testCase)
-            testCase.suppressInvalidTimeWarning()
+        % A date-time property takes a timestamp without a warning.
+
             value = datetime(2023, 2, 7, 16, 0, 0, "TimeZone", "Europe/Oslo");
 
-            instance = openminds.computation.ModelValidation("startTime", value);
+            instance = testCase.verifyWarningFree( ...
+                @() openminds.computation.ModelValidation("startTime", value));
 
             testCase.verifyEqual(instance.startTime, value)
             testCase.verifyEqual(instance.startTime.TimeZone, 'Europe/Oslo')
@@ -240,19 +254,20 @@ classdef InstanceTest < matlab.unittest.TestCase
                 "OPENMINDS_MATLAB:PropertyValidators:InvalidDate")
         end
 
+        function testDatetimeWithTimeIsWrittenAsDateOnDateProperty(testCase)
+        % A date property takes a datetime with a time of day and writes
+        % the date alone.
+            instance = openminds.core.DatasetVersion( ...
+                "releaseDate", datetime(2024, 3, 5, 10, 30, 0));
+
+            written = jsondecode(char(instance.serialize()));
+            testCase.verifyEqual(string(written.releaseDate), "2024-03-05")
+        end
+
         function testValueOfOtherClassIsAnError(testCase)
             testCase.verifyError( ...
                 @() openminds.core.DatasetVersion("releaseDate", 20240305), ...
                 "OPENMINDS_MATLAB:PropertyValidators:InvalidDateTimeValue")
-        end
-    end
-
-    methods (Access = private)
-        function suppressInvalidTimeWarning(testCase)
-        % startTime and endTime are declared with mustBeValidTime, which
-        % warns for a value that has a date.
-            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
-                'OPENMINDS_MATLAB:PropertyValidators:InvalidTime'))
         end
     end
 end

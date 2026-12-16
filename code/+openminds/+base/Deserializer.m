@@ -31,13 +31,20 @@ classdef (Abstract) Deserializer < handle
         % identifier, a node that lacks a property its schema requires, a
         % node that holds a value the format does not allow for its
         % property (see findInvalidValues), a node whose @type names no
-        % type of the active model, and a node with a link to a node of a
-        % type the property does not accept. Under "warning", a node with
-        % such an @id is read, and the last two raise the error of the
-        % type lookup or of the property.
+        % type of the active model, a node with a link to a node of a
+        % type the property does not accept, and a node with a link to an
+        % openMINDS instance IRI of a type other than a controlled term
+        % that the instance library cannot resolve.
+        % Under "warning", a node with such an @id is read, a node whose
+        % @type names no type raises the error of the type lookup, a link
+        % to an instance of a type the property does not accept is kept
+        % as a reference and reported in the warning
+        % openMINDS:Deserializer:DisallowedLinks, and a link the library
+        % cannot resolve is kept as a reference and reported in the
+        % warning openMINDS:Deserializer:UnresolvedLinks.
         % Links are checked only once every node has been read, so with
         % "error" a document that has unreadable nodes is reported without
-        % its disallowed links.
+        % its unwired links.
         UnreadableNodePolicy (1,1) string ...
             {mustBeMember(UnreadableNodePolicy, ["warning", "error"])} = "warning"
     end
@@ -52,8 +59,10 @@ classdef (Abstract) Deserializer < handle
         %   With UnreadableNodePolicy "error", nodes are reported in two
         %   rounds: first the nodes that cannot be built, then, once every
         %   node is built and the links are wired, the nodes holding a link
-        %   to an instance of a type the property does not accept. An error
-        %   in the first round ends the read before the second.
+        %   to an instance of a type the property does not accept or to an
+        %   openMINDS instance IRI, of a type other than a controlled term,
+        %   that the instance library cannot resolve. An error in the first round ends the read before the
+        %   second.
 
             rawStructs = obj.parseToStructs(data);
             [instances, unreadable, dropped] = obj.instantiateAll(rawStructs);
@@ -66,38 +75,62 @@ classdef (Abstract) Deserializer < handle
             end
 
             % A link to a node of a type its property does not accept is
-            % found only here, once the targets of the links are known.
-            % With the "error" policy the visitor leaves such a link
-            % unwired and records it, so it is reported like any other
-            % node that cannot be read rather than as the error the
-            % property raises on assignment.
-            visitor = openminds.internal.serializer.LinkWiringVisitor(instances, ...
-                CheckLinkTypes=(obj.UnreadableNodePolicy == "error"));
+            % found only here, once the targets of the links are known. The
+            % visitor leaves such a link unwired and records it, as it does
+            % a link to an openMINDS instance IRI that the instance library
+            % cannot resolve.
+            visitor = openminds.internal.serializer.LinkWiringVisitor(instances);
             for i = 1:numel(instances)
                 visitor.visit(instances{i});
             end
 
-            % Only a read with the "error" policy records disallowed links,
-            % and it gets here only if every node has an @id that is one
-            % text value or has none. Under the "warning" policy an @id
-            % can be a list, which has no single identifier to compare.
-            disallowedLinks = visitor.DisallowedLinks;
-            if isempty(disallowedLinks)
-                return
-            end
-
-            % A node written without an @id was given a generated one,
-            % which the caller cannot find in the document. It is named
-            % as the first round names such a node.
-            documentIdentifiers = string(cellfun( ...
-                @openminds.internal.utility.getStructIdentifier, rawStructs, ...
-                'UniformOutput', false));
-            for i = 1:numel(disallowedLinks)
-                if ~any(documentIdentifiers == disallowedLinks(i).Identifier)
-                    disallowedLinks(i).Identifier = unidentifiedNodeLabel();
+            % With the "error" policy the nodes that hold unwired links are
+            % reported as unreadable. Each list of the visitor has one entry
+            % per node, so the two lists are joined by node before nodes
+            % written without an @id are labelled, which gives them one
+            % shared label. With "warning" the links are kept as references
+            % and each list is reported once.
+            if obj.UnreadableNodePolicy == "error"
+                unwiredLinks = [visitor.DisallowedLinks, visitor.UnresolvedLinks];
+                if ~isempty(unwiredLinks)
+                    obj.reportUnreadableNodes(obj.nameUnidentifiedNodes( ...
+                        joinReasonsByNode(unwiredLinks), rawStructs));
+                end
+            else
+                if ~isempty(visitor.UnresolvedLinks)
+                    obj.reportUnresolvedLinks(obj.nameUnidentifiedNodes( ...
+                        visitor.UnresolvedLinks, rawStructs));
+                end
+                if ~isempty(visitor.DisallowedLinks)
+                    obj.reportDisallowedLinks(obj.nameUnidentifiedNodes( ...
+                        visitor.DisallowedLinks, rawStructs));
                 end
             end
-            obj.reportUnreadableNodes(disallowedLinks);
+        end
+    end
+
+    methods (Access = private)
+        function links = nameUnidentifiedNodes(~, links, rawStructs)
+        % nameUnidentifiedNodes - Name the nodes that were written without an @id
+        %
+        %   A node written without an @id was given a generated one, which
+        %   the caller cannot find in the document. It is named as
+        %   instantiateAll names such a node. Under the "warning" policy
+        %   an @id can be a list; it has no single identifier and is named
+        %   the same way.
+
+            documentIdentifiers = strings(1, numel(rawStructs));
+            for i = 1:numel(rawStructs)
+                identifier = openminds.internal.utility.getStructIdentifier(rawStructs{i});
+                if isscalar(identifier)
+                    documentIdentifiers(i) = identifier;
+                end
+            end
+            for i = 1:numel(links)
+                if ~any(documentIdentifiers == links(i).Identifier)
+                    links(i).Identifier = unidentifiedNodeLabel();
+                end
+            end
         end
     end
 
@@ -133,7 +166,7 @@ classdef (Abstract) Deserializer < handle
             for i = 1:numel(rawStructs)
                 node = rawStructs{i};
 
-                if ~isfield(node, 'at_type')
+                if ~hasType(node)
                     unreadable(end+1) = struct( ...
                         'Identifier', nodeIdentifier(node), ...
                         'Reason', "the node has no @type"); %#ok<AGROW>
@@ -275,6 +308,38 @@ classdef (Abstract) Deserializer < handle
             else
                 warning('openMINDS:Deserializer:UnreadableNodes', '%s', message)
             end
+        end
+
+        function reportUnresolvedLinks(~, unresolved)
+        % reportUnresolvedLinks - Report links kept as references because the library cannot resolve them
+        %
+        %   The nodes were read and the links are written back as they
+        %   were, so this is a warning.
+
+            details = arrayfun( ...
+                @(entry) sprintf("  %s: %s", entry.Identifier, entry.Reason), ...
+                unresolved);
+
+            warning("openMINDS:Deserializer:UnresolvedLinks", ...
+                "%d of the nodes in the data link to openMINDS instances that " + ...
+                "the instance library cannot resolve. The links are kept as " + ...
+                "references:\n%s", numel(unresolved), strjoin(details, newline))
+        end
+
+        function reportDisallowedLinks(~, disallowed)
+        % reportDisallowedLinks - Report links kept as references because they name an instance of another type
+        %
+        %   The nodes were read and the links are written back as they
+        %   were, so this is a warning.
+
+            details = arrayfun( ...
+                @(entry) sprintf("  %s: %s", entry.Identifier, entry.Reason), ...
+                disallowed);
+
+            warning("openMINDS:Deserializer:DisallowedLinks", ...
+                "%d of the nodes in the data link to instances of a type " + ...
+                "the property does not accept. The links are kept as " + ...
+                "references:\n%s", numel(disallowed), strjoin(details, newline))
         end
 
         function reportDroppedProperties(~, dropped)
@@ -471,6 +536,34 @@ function className = embeddedClassName(embeddedValue, declaredClassNames)
         className = declaredClassNames;
     else
         className = string(openminds.enum.Types.fromAtType(embeddedValue.at_type).ClassName);
+    end
+end
+
+function tf = hasType(node)
+% True if the node's @type is text, or a list of text, that is not blank.
+% A @type written as null, "", " ", [], [""], [null] or {} names no type.
+
+    if ~isfield(node, 'at_type')
+        tf = false;
+        return
+    end
+    value = node.at_type;
+    isText = ischar(value) || isstring(value) || iscellstr(value);
+    tf = isText && any(strtrim(string(value)) ~= "", "all");
+end
+
+function joined = joinReasonsByNode(entries)
+% One entry per identifier, with the reasons of that identifier joined.
+
+    joined = struct('Identifier', {}, 'Reason', {});
+    for entry = entries
+        isSameNode = string({joined.Identifier}) == entry.Identifier;
+        if any(isSameNode)
+            index = find(isSameNode, 1);
+            joined(index).Reason = joined(index).Reason + "; " + entry.Reason;
+        else
+            joined(end+1) = entry; %#ok<AGROW>
+        end
     end
 end
 

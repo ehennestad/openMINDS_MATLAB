@@ -19,11 +19,33 @@ classdef DeserializerTest < matlab.unittest.TestCase
             'Delete', ["\u007F", "a character that cannot occur in an IRI"], ...
             'C1ControlCharacter', ["\u0085", "a character that cannot occur in an IRI"], ...
             'BlankNodeWithoutLabel', ["_:", "the blank node identifier has no label"])
+        % Order of a top-level node and a node that holds a copy of it
+        % written in place, as indices into a list of the two
+        InlineNodeOrder = struct( ...
+            'TopLevelNodeFirst', [1, 2], ...
+            'HoldingNodeFirst', [2, 1])
+        % Order of two nodes in a document, as indices into a list of them
+        NodeOrder = struct( ...
+            'TargetFirst', [1, 2], ...
+            'LinkingNodeFirst', [2, 1])
         % Values of @id that are not strings, as written in a JSON document
         NonStringIdentifier = struct( ...
             'Number', "12345", ...
             'Boolean', "true", ...
             'Null', "null")
+        % Values of @type that name no type, as written in a JSON document
+        EmptyType = struct( ...
+            'Null', "null", ...
+            'EmptyString', '""', ...
+            'BlankString', '" "', ...
+            'EmptyList', "[]", ...
+            'ListOfEmptyString', '[""]', ...
+            'ListOfNull', "[null]", ...
+            'EmptyObject', "{}")
+        % openMINDS instance IRIs that the instance library cannot resolve
+        UnresolvableInstanceIri = struct( ...
+            'UnknownType', "https://openminds.om-i.org/instances/notAType/foo", ...
+            'UnknownInstance', "https://openminds.om-i.org/instances/licenses/notALicense")
         WellFormedIdentifier = struct( ...
             'HttpsIri', "https://example.org/instances/0a3c8c33-58e2-4a4d-9b3c-1b6f0a2d7c11", ...
             'UrnIri', "urn:uuid:0a3c8c33-58e2-4a4d-9b3c-1b6f0a2d7c11", ...
@@ -39,6 +61,28 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
             testCase.assertNumElements(instances, 1)
             testCase.verifyEqual(instances{1}.givenName, "Ada")
+        end
+
+        function testControlledTermLinkIsWiredWhateverTheNodeOrder(testCase, NodeOrder)
+        % A link to a controlled term by an IRI outside openMINDS names a
+        % node of the same document. The link is wired to that node
+        % whether the node comes before or after the node that links to it.
+
+            stateNode = sprintf(['{"@id": "https://example.org/country-1", ', ...
+                '"@type": "%sSovereignState", "name": "Atlantis"}'], DeserializerTest.TypeIRI);
+            organizationNode = sprintf(['{"@id": "_:organization-1", "@type": "%sOrganization", ', ...
+                '"name": "Example Org", "countryOfFormation": {"@id": "https://example.org/country-1"}}'], ...
+                DeserializerTest.TypeIRI);
+            nodes = {stateNode, organizationNode};
+            document = DeserializerTest.collectionDocument(nodes{NodeOrder});
+
+            instances = testCase.deserialize(document);
+
+            organization = DeserializerTest.findById(instances, "_:organization-1");
+            state = DeserializerTest.findById(instances, "https://example.org/country-1");
+            testCase.assertNotEmpty(organization)
+            testCase.assertNotEmpty(state)
+            testCase.verifySameHandle(organization.countryOfFormation, state)
         end
 
         function testLinksBetweenNodesAreWired(testCase)
@@ -110,6 +154,32 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
             testCase.verifyNumElements(instances, 1, ...
                 'The readable node should still be returned.')
+        end
+
+        function testNodeWithEmptyTypeIsReported(testCase, EmptyType)
+        % A @type that names no type is read as a missing @type: the node
+        % is reported and the rest of the document is still read.
+
+            document = DeserializerTest.collectionDocument( ...
+                sprintf('{"@id": "_:untyped-1", "@type": %s}', EmptyType), ...
+                DeserializerTest.personNode("_:person-3", "Ada"));
+
+            instances = testCase.verifyWarning( ...
+                @() testCase.deserialize(document), ...
+                'openMINDS:Deserializer:UnreadableNodes');
+
+            testCase.assertNumElements(instances, 1, ...
+                'The readable node should still be returned.')
+            testCase.verifyClass(instances{1}, "openminds.core.actors.Person")
+        end
+
+        function testNodeWithEmptyTypeIsAnErrorInStrictMode(testCase, EmptyType)
+            document = DeserializerTest.collectionDocument( ...
+                sprintf('{"@id": "_:untyped-1", "@type": %s}', EmptyType), ...
+                DeserializerTest.personNode("_:person-3", "Ada"));
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                '_:untyped-1: the node has no @type')
         end
 
         function testUntypedNodeWithListIdentifierIsReported(testCase)
@@ -231,6 +301,147 @@ classdef DeserializerTest < matlab.unittest.TestCase
         end
     end
 
+    methods (Test) % Linked nodes written in place
+
+        function testInlineNodeInMixedTypePropertyIsReadWithItsProperties(testCase)
+        % A linked node written in place, with @id, @type and properties,
+        % in a property that allows several types is built in full, as it
+        % is in a property that allows one type.
+
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "_:orcid-1", "@type": "%sORCID", ', ...
+                 '"identifier": "https://orcid.org/0000-0002-1825-0097"}]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            instances = testCase.verifyWarningFree(@() testCase.deserialize(document));
+
+            testCase.assertNumElements(instances, 1)
+            orcid = instances{1}.digitalIdentifier;
+            testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
+            testCase.verifyEqual(orcid.id, "_:orcid-1")
+            testCase.verifyEqual(orcid.identifier, "https://orcid.org/0000-0002-1825-0097")
+            testCase.verifyFalse(orcid.isReference())
+        end
+
+        function testInlineNodeOfDisallowedTypeInMixedTypePropertyIsRefused(testCase)
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "_:contact-1", "@type": "%sContactInformation", ', ...
+                 '"email": "ada@example.org"}]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["_:person-1", "digitalIdentifier"])
+        end
+
+        function testLinkInMixedTypePropertyIsReference(testCase)
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "https://example.org/orcid-1"}]}'], ...
+                DeserializerTest.TypeIRI));
+
+            instances = testCase.deserialize(document);
+
+            testCase.assertNumElements(instances, 1)
+            testCase.verifyClass(instances{1}.digitalIdentifier, "openminds.internal.MixedTypeReference")
+        end
+
+        function testTypedLinkInMixedTypePropertyIsReferenceOfItsType(testCase)
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "https://example.org/orcid-1", "@type": "%sORCID"}]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            instances = testCase.deserialize(document);
+
+            testCase.assertNumElements(instances, 1)
+            orcid = instances{1}.digitalIdentifier;
+            testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
+            testCase.verifyEqual(orcid.id, "https://example.org/orcid-1")
+            testCase.verifyTrue(orcid.IsReference)
+        end
+
+        function testTypedLinkWithTypeOutsideModelIsReferenceOfUnknownType(testCase)
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "https://example.org/id-1", ', ...
+                 '"@type": "https://example.org/types/Identifier"}]}'], ...
+                DeserializerTest.TypeIRI));
+
+            instances = testCase.deserialize(document);
+
+            testCase.assertNumElements(instances, 1)
+            testCase.verifyClass(instances{1}.digitalIdentifier, "openminds.internal.MixedTypeReference")
+        end
+
+        function testInlineNodeWithListOfOneTypeIsRead(testCase)
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "_:orcid-1", "@type": ["%sORCID"], ', ...
+                 '"identifier": "https://orcid.org/0000-0002-1825-0097"}]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            instances = testCase.deserialize(document);
+
+            testCase.assertNumElements(instances, 1)
+            orcid = instances{1}.digitalIdentifier;
+            testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
+            testCase.verifyEqual(orcid.identifier, "https://orcid.org/0000-0002-1825-0097")
+        end
+
+        function testTypedLinkOfDisallowedTypeInMixedTypePropertyIsRefused(testCase)
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "https://example.org/contact-1", ', ...
+                 '"@type": "%sContactInformation"}]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["_:person-1", "digitalIdentifier"])
+        end
+
+        function testLinkWithTypeAndNullValuesIsReference(testCase)
+        % A serializer that writes every property gives a link a @type and
+        % null values. It has no values to build a node from, and is read
+        % as a reference of its type.
+
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                 '"digitalIdentifier": [{"@id": "https://example.org/orcid-1", ', ...
+                 '"@type": "%sORCID", "identifier": null}]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            instances = testCase.deserialize(document);
+
+            testCase.assertNumElements(instances, 1)
+            orcid = instances{1}.digitalIdentifier;
+            testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
+            testCase.verifyTrue(orcid.IsReference)
+        end
+
+        function testInlineNodeIsWiredToDocumentNodeWithItsIdentifier(testCase, InlineNodeOrder)
+        % A node written in place whose @id a top-level node also carries
+        % is the top-level node after the read, whatever the order of the
+        % nodes, so the document holds one object per identifier.
+
+            orcidNode = sprintf(['{"@id": "_:orcid-1", "@type": "%sORCID", ', ...
+                '"identifier": "https://orcid.org/0000-0002-1825-0097"}'], DeserializerTest.TypeIRI);
+            personNode = sprintf(['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                '"digitalIdentifier": [%s]}'], DeserializerTest.TypeIRI, orcidNode);
+            nodes = {orcidNode, personNode};
+            document = DeserializerTest.collectionDocument(nodes{InlineNodeOrder});
+
+            instances = testCase.deserialize(document);
+
+            person = DeserializerTest.findById(instances, "_:person-1");
+            orcid = DeserializerTest.findById(instances, "_:orcid-1");
+            testCase.assertNotEmpty(person)
+            testCase.assertNotEmpty(orcid)
+            testCase.verifySameHandle(person.digitalIdentifier, orcid)
+        end
+    end
+
     methods (Test) % Embedded lists
 
         function testEmbeddedListWithUnlikeElementsIsRead(testCase)
@@ -314,6 +525,55 @@ classdef DeserializerTest < matlab.unittest.TestCase
             testCase.verifyClass(resourceUsage(2).Instance, ...
                 'openminds.core.miscellaneous.QuantitativeValueRange')
             testCase.verifyEqual(resourceUsage(2).Instance.maxValue, 5)
+        end
+    end
+
+    methods (Test) % Lists that hold nulls
+
+        function testNullInEmbeddedListIsLeftOut(testCase)
+        % A list of objects with a null decodes to a cell that holds []
+        % for the null. The node is read with the other elements.
+
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:dataset-1", "@type": "%sDatasetVersion", "shortName": "withnull", ', ...
+                 '"contribution": [{"@type": "%sContribution"}, null]}'], ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI));
+
+            instances = testCase.verifyWarningFree(@() testCase.deserialize(document));
+
+            testCase.assertNumElements(instances, 1)
+            testCase.verifyNumElements(instances{1}.contribution, 1)
+        end
+
+        function testNullInLinkedListIsLeftOut(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                sprintf('{"@id": "_:funding-1", "@type": "%sFunding", "acknowledgement": "Thanks"}', ...
+                    DeserializerTest.TypeIRI), ...
+                sprintf(['{"@id": "_:dataset-1", "@type": "%sDatasetVersion", ', ...
+                    '"shortName": "withnull", "funding": [null, {"@id": "_:funding-1"}]}'], ...
+                    DeserializerTest.TypeIRI));
+
+            instances = testCase.verifyWarningFree(@() testCase.deserialize(document));
+
+            testCase.assertNumElements(instances, 2)
+            datasetVersion = DeserializerTest.findById(instances, "_:dataset-1");
+            funding = datasetVersion.funding;
+            testCase.assertNumElements(funding, 1)
+            testCase.verifyEqual(funding.acknowledgement, "Thanks")
+        end
+
+        function testNullInTextListIsLeftOut(testCase)
+        % An empty text in the same list is a value and is kept.
+
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:dataset-1", "@type": "%sDatasetVersion", "shortName": "withnull", ', ...
+                 '"supportChannel": ["mailto:help@example.org", null, ""]}'], ...
+                DeserializerTest.TypeIRI));
+
+            instances = testCase.verifyWarningFree(@() testCase.deserialize(document));
+
+            testCase.assertNumElements(instances, 1)
+            testCase.verifyEqual(instances{1}.supportChannel, ["mailto:help@example.org", ""])
         end
     end
 
@@ -1048,11 +1308,11 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
         function testDisallowedLinkIsNamedAsWrittenInStrictMode(testCase)
         % The report names the target of a disallowed link by the
-        % identifier the link has in the document. The term this link
-        % names is not in the instance library, so the instance looked
-        % up for it has a generated identifier.
+        % identifier the link has in the document. This link uses the
+        % pre-v4 namespace, so the instance taken from the library has
+        % another identifier.
 
-            termIRI = "https://openminds.om-i.org/instances/unitOfMeasurement/notAUnit";
+            termIRI = "https://openminds.ebrains.eu/instances/unitOfMeasurement/second";
             document = DeserializerTest.collectionDocument(sprintf( ...
                 '{"@id": "_:funding-1", "@type": "%sFunding", "funder": {"@id": "%s"}}', ...
                 DeserializerTest.TypeIRI, termIRI));
@@ -1063,6 +1323,30 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
             DeserializerTest.verifyStrictReadFails(testCase, document, ...
                 ["_:funding-1", "links to """ + termIRI + """"])
+        end
+
+        function testLinkToTermMissingFromLibraryInStrictMode(testCase)
+        % A link to a controlled term the library lacks, in a property
+        % that allows one type, names a node the reader cannot resolve.
+
+            termIRI = "https://openminds.om-i.org/instances/subjectAttribute/notInLibrary";
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:state-1", "@type": "%sSubjectGroupState", ', ...
+                '"ageCategory": [{"@id": "https://openminds.om-i.org/instances/ageCategory/adult"}], ', ...
+                '"attribute": [{"@id": "%s"}]}'], ...
+                DeserializerTest.TypeIRI, termIRI));
+            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
+                "openMINDS:ControlledTerm:UnknownInstanceName"))
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["_:state-1", "attribute", termIRI])
+
+            instances = testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:UnresolvedLinks");
+            testCase.assertNumElements(instances, 1)
+            attribute = instances{1}.attribute;
+            testCase.verifyEqual(attribute.id, termIRI)
+            testCase.verifyTrue(attribute.IsReference)
         end
 
         function testControlledTermLinkToDisallowedTypeInStrictMode(testCase)
@@ -1105,6 +1389,51 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
             DeserializerTest.verifyStrictReadFails(testCase, document, ...
                 ["_:mixture-1", "chemicalProduct", "openminds.chemicals.AmountOfChemical"])
+        end
+
+        function testUnresolvableInstanceIriIsKeptAsReference(testCase, UnresolvableInstanceIri)
+        % A link to an openMINDS instance IRI that the instance library
+        % cannot resolve is kept as a reference, so it is written back as
+        % it was, and the link is reported.
+
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.personNode("_:person-2", "Grace"), ...
+                sprintf(['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                    '"contactInformation": {"@id": "%s"}}'], ...
+                    DeserializerTest.TypeIRI, UnresolvableInstanceIri));
+
+            instances = testCase.verifyWarning( ...
+                @() testCase.deserialize(document), ...
+                'openMINDS:Deserializer:UnresolvedLinks');
+
+            testCase.assertNumElements(instances, 2)
+            person = DeserializerTest.findById(instances, "_:person-1");
+            testCase.verifyTrue(person.contactInformation.isReference())
+            testCase.verifyEqual(person.contactInformation.id, UnresolvableInstanceIri)
+        end
+
+        function testUnresolvableInstanceIriIsUnreadableNodeInStrictMode(testCase, UnresolvableInstanceIri)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.personNode("_:person-2", "Grace"), ...
+                sprintf(['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                    '"preferredName": "Ada", "contactInformation": {"@id": "%s"}}'], ...
+                    DeserializerTest.TypeIRI, UnresolvableInstanceIri));
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["1 of the nodes", "_:person-1", "contactInformation", UnresolvableInstanceIri])
+        end
+
+        function testUnresolvableLinksOfNodesWithoutIdentifierInStrictMode(testCase)
+        % Two nodes without an @id share one label in the report, and are
+        % still counted as two nodes.
+
+            node = sprintf(['{"@type": "%sPerson", "givenName": "Ada", "preferredName": "Ada", ', ...
+                '"contactInformation": {"@id": "%s"}}'], ...
+                DeserializerTest.TypeIRI, "https://openminds.om-i.org/instances/notAType/foo");
+            document = DeserializerTest.collectionDocument(node, node);
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["2 of the nodes", "<node without an identifier>"])
         end
 
         function testAcceptedLinksAreWiredInStrictMode(testCase)
@@ -1163,9 +1492,9 @@ classdef DeserializerTest < matlab.unittest.TestCase
                 'OPENMINDS_MATLAB:Types:UnknownAtType')
         end
 
-        function testLinkToDisallowedTypeRaisesPropertyErrorByDefault(testCase)
-        % Only a strict read checks link types. The default policy wires
-        % the link, and the property raises its own error.
+        function testLinkToDisallowedTypeIsKeptAsReferenceByDefault(testCase)
+        % The default policy reads the node, keeps the link as the
+        % reference it was read as, and reports it.
 
             document = DeserializerTest.collectionDocument( ...
                 DeserializerTest.personNode("_:person-2", "Grace"), ...
@@ -1173,8 +1502,37 @@ classdef DeserializerTest < matlab.unittest.TestCase
                     '"givenName": "Ada", "contactInformation": [{"@id": "_:person-2"}]}'], ...
                     DeserializerTest.TypeIRI));
 
-            testCase.verifyError(@() testCase.deserialize(document), ...
-                'LinkedProperty:InvalidType')
+            instances = testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:DisallowedLinks");
+
+            testCase.verifyLength(instances, 2)
+            person = DeserializerTest.findById(instances, "_:person-1");
+            contactInformation = person.contactInformation;
+            testCase.verifyTrue(contactInformation.isReference())
+            testCase.verifyEqual(contactInformation.id, "_:person-2")
+        end
+
+        function testInstanceIriOfDisallowedTypeIsKeptAsReferenceByDefault(testCase)
+        % usageCondition accepts a License or a UsageAgreement. A link to
+        % a library instance of another type stays the reference it was
+        % read as.
+
+            speciesIRI = "https://openminds.om-i.org/instances/species/homoSapiens";
+            document = DeserializerTest.collectionDocument(sprintf( ...
+                ['{"@id": "_:atlas-version-1", "@type": "%sAnatomicalAtlasVersion", ', ...
+                '"shortName": "x", "usageCondition": {"@id": "%s"}}'], ...
+                DeserializerTest.TypeIRI, speciesIRI));
+
+            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
+                "openMINDS:MixedTypeSet:ControlledInstanceNotFound"))
+
+            instances = testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:DisallowedLinks");
+
+            testCase.verifyLength(instances, 1)
+            usageCondition = instances{1}.usageCondition(1);
+            testCase.verifyClass(usageCondition, "openminds.internal.MixedTypeReference")
+            testCase.verifyEqual(usageCondition.id, speciesIRI)
         end
     end
 

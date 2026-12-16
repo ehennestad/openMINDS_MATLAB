@@ -14,6 +14,14 @@ classdef CollectionTest < matlab.unittest.TestCase
         OtherHomoSapiensIRI = struct( ...
             "legacyNamespace", "https://openminds.ebrains.eu/instances/species/homoSapiens", ...
             "otherCase", "https://openminds.om-i.org/instances/species/HomoSapiens")
+        % Identifiers of a user-defined term that the instance library
+        % cannot look up
+        UserTermIdentifier = struct( ...
+            "instanceIriWithUnknownName", "https://openminds.om-i.org/instances/subjectAttribute/customTerm", ...
+            "noScheme", "my-term-1")
+
+        % Identifiers that the collection replaces with a blank node identifier
+        EmptyIdentifier = struct("empty", string.empty, "emptyText", "")
     end
 
     methods (TestMethodSetup)
@@ -212,6 +220,78 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.verifyEqual(length(collection), 2)
             testCase.verifyTrue(collection.contains(first))
             testCase.verifyTrue(collection.contains(second))
+        end
+    end
+
+    methods (Test) % Blank node identifiers
+        function testLinkedNodesWithoutIdentifiersGetTheirOwnIdentifiers(testCase, EmptyIdentifier)
+        % A node's linked nodes are given their identifiers before the
+        % node is registered, so the number of registered nodes is the
+        % same for both.
+
+            parent = openminds.core.ContentType("name", "parent/type");
+            child = openminds.core.ContentType("name", "child/type");
+            parent.isBasedOn = child;
+            parent.id = EmptyIdentifier;
+            child.id = EmptyIdentifier;
+
+            collection = openminds.Collection(parent);
+
+            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyTrue(startsWith(parent.id, "_:"))
+            testCase.verifyTrue(startsWith(child.id, "_:"))
+            testCase.verifyNotEqual(parent.id, child.id)
+        end
+
+        function testBlankNodeIdentifierPassesOverTakenIdentifier(testCase, EmptyIdentifier)
+        % A node that already has an identifier in the form the
+        % collection gives out keeps it, and the next node without an
+        % identifier is given another one.
+
+            named = openminds.core.ContentType("name", "named/type");
+            named.id = "_:000001";
+            unnamed = openminds.core.ContentType("name", "unnamed/type");
+            unnamed.id = EmptyIdentifier;
+
+            collection = openminds.Collection(named, unnamed);
+
+            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(named.id, "_:000001")
+            testCase.verifyEqual(unnamed.id, "_:000002")
+        end
+
+        function testIdentifierOfNodeBeingAddedIsPassedOver(testCase)
+        % A node is registered after its linked nodes, so a node that has
+        % the identifier "_:000001" is not in Nodes yet when its linked
+        % node is given an identifier.
+
+            parent = openminds.core.ContentType("name", "parent/type");
+            child = openminds.core.ContentType("name", "child/type");
+            parent.isBasedOn = child;
+            parent.id = "_:000001";
+            child.id = string.empty;
+
+            collection = openminds.Collection(parent);
+
+            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(parent.id, "_:000001")
+            testCase.verifyEqual(child.id, "_:000002")
+        end
+
+        function testRemovedNodeIdentifierIsNotGivenAgain(testCase)
+        % A collection does not give out an identifier twice, also after
+        % the node it was given to is removed.
+
+            first = openminds.core.ContentType("name", "first/type");
+            first.id = string.empty;
+            collection = openminds.Collection(first);
+            collection.remove(first);
+
+            second = openminds.core.ContentType("name", "second/type");
+            second.id = string.empty;
+            collection.add(second);
+
+            testCase.verifyNotEqual(second.id, first.id)
         end
     end
 
@@ -785,6 +865,45 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.verifyFalse(contains(document, "MixedTypeReference"));
         end
 
+        function testTypedReferenceInMixedTypePropertyKeepsItsType(testCase)
+            % A reference of known type gets no document of its own, so in
+            % a property that allows several types the link carries the
+            % type, and the reference reloads as a reference of that type.
+            referenceIRI = "https://graph.example/instances/doi-001";
+            dataset = openminds.core.Dataset("fullName", "D");
+            dataset.digitalIdentifier = openminds.core.DOI("id", referenceIRI, "IsReference", true);
+
+            filePath = "typed-reference-collection.jsonld";
+            openminds.Collection(dataset).save(filePath);
+
+            document = fileread(filePath);
+            testCase.verifyNotEmpty(regexp(document, ...
+                '"@type":\s*"https://openminds.om-i.org/types/DOI"', 'once'))
+
+            loaded = openminds.Collection(filePath);
+            testCase.verifyEqual(length(loaded), 1)
+            value = loaded.list("Dataset").digitalIdentifier;
+            testCase.verifyClass(value, "openminds.core.digitalidentifier.DOI")
+            testCase.verifyEqual(value.id, referenceIRI)
+            testCase.verifyTrue(value.IsReference)
+        end
+
+        function testTypedReferenceInSingleTypePropertyIsWrittenWithoutType(testCase)
+            % A property that allows one type has the type from its
+            % declaration, so the link carries the identifier alone.
+            referenceIRI = "https://graph.example/instances/contact-001";
+            person = openminds.core.Person("givenName", "Ada");
+            person.contactInformation = openminds.core.ContactInformation( ...
+                "id", referenceIRI, "IsReference", true);
+
+            filePath = "single-type-reference-collection.jsonld";
+            openminds.Collection(person).save(filePath);
+
+            document = fileread(filePath);
+            testCase.verifyEmpty(regexp(document, ...
+                '"@type":\s*"https://openminds.om-i.org/types/ContactInformation"', 'once'))
+        end
+
         function testUnresolvedControlledInstanceLinkIsNotANode(testCase)
             % A link of unknown type to a controlled instance that the
             % instance library does not have is read as a reference. With
@@ -805,6 +924,28 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.verifyEqual(length(collection), 1);
             testCase.verifyTrue(contains(document, testCase.MissingLicenseIRI));
             testCase.verifyFalse(contains(document, "MixedTypeReference"));
+        end
+
+        function testLinkToLibraryInstanceOfDisallowedTypeSurvivesReload(testCase)
+            % A link to a library instance of a type the property does not
+            % accept is read as a reference and written back as it was.
+            speciesIRI = testCase.HomoSapiensIRI;
+            document = ['{"@context": {"@vocab": "https://openminds.om-i.org/props/"}, ', ...
+                '"@graph": [{"@id": "_:atlas-version-1", ', ...
+                '"@type": "https://openminds.om-i.org/types/AnatomicalAtlasVersion", ', ...
+                '"shortName": "x", "usageCondition": {"@id": "', char(speciesIRI), '"}}]}'];
+            filePath = fullfile(pwd, "disallowed-library-link.jsonld");
+            writelines(document, filePath)
+            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
+                ["openMINDS:MixedTypeSet:ControlledInstanceNotFound", ...
+                "openMINDS:Deserializer:DisallowedLinks"]));
+
+            collection = openminds.Collection(filePath);
+            savedDocument = testCase.saveCollection(collection, "disallowed-library-link-saved.jsonld");
+
+            testCase.verifyEqual(length(collection), 1)
+            testCase.verifyTrue(contains(savedDocument, speciesIRI))
+            testCase.verifyFalse(contains(savedDocument, """Homo sapiens"""))
         end
 
         function testTypedControlledReferenceBecomesLibraryInstance(testCase)
@@ -976,6 +1117,67 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             testCase.verifyEqual(sort(splitlines(string(secondDocument))), ...
                 sort(splitlines(string(firstDocument))));
+        end
+
+        function testReferenceToTermMissingFromLibrarySurvivesReload(testCase)
+            % A reference to an openMINDS instance IRI whose name the
+            % library lacks, such as a term of a newer library, keeps its
+            % identifier on a save and a load, and is still not a node.
+            testCase.setControlledInstancePreference(true)
+            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
+                ["openMINDS:ControlledTerm:UnknownInstanceName", ...
+                "openMINDS:Collection:ControlledInstanceNotFound", ...
+                "openMINDS:Deserializer:UnresolvedLinks"]));
+            missingTermIRI = "https://openminds.om-i.org/instances/subjectAttribute/notInLibrary";
+            state = openminds.core.SubjectGroupState("lookupLabel", "s");
+            state.attribute = openminds.controlledterms.SubjectAttribute( ...
+                "id", missingTermIRI, "IsReference", true);
+            collection = openminds.Collection(state);
+
+            testCase.saveCollection(collection, "missing-term.jsonld");
+            reloaded = openminds.Collection("missing-term.jsonld");
+
+            testCase.verifyEqual(length(reloaded), length(collection))
+            attribute = reloaded.list("SubjectGroupState").attribute;
+            testCase.verifyEqual(attribute.id, missingTermIRI)
+            testCase.verifyTrue(attribute.IsReference)
+        end
+
+        function testLinkToTermMissingFromLibraryKeepsItsIdentifier(testCase)
+            % A link to an openMINDS instance IRI whose name the library
+            % lacks, in a property that allows several types, is kept as
+            % a reference with that IRI, not replaced by an empty term.
+            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
+                "openMINDS:MixedTypeSet:ControlledInstanceNotFound"));
+            missingTermIRI = "https://openminds.om-i.org/instances/species/notInTheLibrary";
+            subject = openminds.core.Subject();
+            subject.species = struct("at_id", missingTermIRI);
+
+            testCase.verifyClass(subject.species(1), "openminds.internal.MixedTypeReference")
+            testCase.verifyEqual(subject.species(1).id, missingTermIRI)
+        end
+
+        function testLinkToUserDefinedTermIsWiredByItsIdentifier(testCase, UserTermIdentifier)
+            % A term a user defined is a node of the document. A link to it
+            % by an identifier the library cannot look up, an openMINDS
+            % instance IRI with an unknown name or an identifier without a
+            % scheme, is wired to that node on reload.
+            testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
+                "openMINDS:ControlledTerm:UnknownInstanceName"));
+            state = openminds.core.SubjectGroupState("lookupLabel", "s");
+            state.attribute = openminds.controlledterms.SubjectAttribute( ...
+                "name", "customTerm", "id", UserTermIdentifier);
+            collection = openminds.Collection(state);
+
+            testCase.saveCollection(collection, "user-term.jsonld");
+            reloaded = openminds.Collection("user-term.jsonld");
+
+            testCase.verifyEqual(length(reloaded), length(collection))
+            attribute = reloaded.list("SubjectGroupState").attribute;
+            term = reloaded.list("SubjectAttribute");
+            testCase.verifyEqual(attribute.id, UserTermIdentifier)
+            testCase.verifySameHandle(attribute, term)
+            testCase.verifyEqual(term.name, "customTerm")
         end
 
         function testTypedReferenceSurvivesRoundTrip(testCase)
@@ -1215,18 +1417,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % Verify that instances are loaded
             testCase.verifyEqual(length(instances), expectedNumDocuments);
         end
-        
-        % % function testGetBlankNodeIdentifier(testCase)
-        % %     % Test the getBlankNodeIdentifier method
-        % %     collection = openminds.Collection();
-        % % 
-        % %     % Get a blank node identifier using reflection
-        % %     identifier = collection.getBlankNodeIdentifier();
-        % % 
-        % %     % Verify that the identifier is a string and starts with "_:"
-        % %     testCase.verifyTrue(isstring(identifier) || ischar(identifier));
-        % %     testCase.verifyTrue(startsWith(char(identifier), '_:'));
-        % % end
     end
 
     methods (Access = private)
