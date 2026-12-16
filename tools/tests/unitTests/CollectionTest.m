@@ -299,13 +299,7 @@ classdef CollectionTest < matlab.unittest.TestCase
         function testReferenceWithControlledInstanceIriIsNotANode(testCase)
         % A reference is not a node, whatever its identifier looks like.
         % One that carries a controlled-instance IRI must not be admitted
-        % through the controlled-instance path either, which is open only
-        % while controlled instances are added to a collection.
-
-            original = openminds.getpref('AddControlledInstanceToCollection');
-            testCase.addTeardown(@() openminds.setpref( ...
-                'AddControlledInstanceToCollection', original));
-            openminds.setpref('AddControlledInstanceToCollection', true);
+        % through the controlled-instance path either.
 
             datasetVersion = openminds.core.DatasetVersion("shortName", "with-reference");
             datasetVersion.keyword = openminds.internal.MixedTypeReference( ...
@@ -766,18 +760,17 @@ classdef CollectionTest < matlab.unittest.TestCase
             % The store names each file after the instance its document
             % came from, so a serializer that emits extra documents by
             % recursing into links on its own cannot be paired with
-            % instances and is refused. Controlled instances are kept
-            % out of the collection here so the serializer finds a link
+            % instances and is refused. Controlled instances are left
+            % out of the saved nodes here so the serializer finds a link
             % the store did not flatten.
-            testCase.setControlledInstancePreference(false)
-
             subject = openminds.core.Subject();
             subject.species = ommtest.helper.controlledInstance( ...
                 "openminds.controlledterms.Species", "Homo sapiens");
 
             metadataStore = openminds.internal.FolderMetadataStore( ...
                 "recursing-serializer-folder-store", "Serializer", ...
-                ommtest.helper.mock.MockTextSerializer("RecursionDepth", 1));
+                ommtest.helper.mock.MockTextSerializer("RecursionDepth", 1), ...
+                "ControlledInstances", "reference");
 
             testCase.verifyError(@() metadataStore.save(subject), ...
                 'openminds:FolderMetadataStore:DocumentCountMismatch');
@@ -906,11 +899,9 @@ classdef CollectionTest < matlab.unittest.TestCase
 
         function testUnresolvedControlledInstanceLinkIsNotANode(testCase)
             % A link of unknown type to a controlled instance that the
-            % instance library does not have is read as a reference. With
-            % controlled instances added to collections, it is still not a
-            % node, so saving writes it as a reference instead of failing
+            % instance library does not have is read as a reference. It is
+            % not a node, although controlled instances are, so saving writes it as a reference instead of failing
             % on it. Reading it warned already, so adding it does not.
-            testCase.setControlledInstancePreference(true)
             testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
                 "openMINDS:MixedTypeSet:ControlledInstanceNotFound"));
 
@@ -949,10 +940,8 @@ classdef CollectionTest < matlab.unittest.TestCase
         end
 
         function testTypedControlledReferenceBecomesLibraryInstance(testCase)
-            % With controlled instances added to collections, a typed
-            % reference to one is replaced by the instance from the
+            % A typed reference to a controlled instance is replaced by the instance from the
             % library, so the saved node has the instance's properties.
-            testCase.setControlledInstancePreference(true)
             subject = openminds.core.Subject("lookupLabel", "S");
             subject.species = openminds.controlledterms.Species( ...
                 "id", testCase.HomoSapiensIRI, "IsReference", true);
@@ -967,7 +956,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % instances it links to are not: its links are written as
             % identifiers. The atlas version links to 1287 parcellation
             % entity versions through its terminology.
-            testCase.setControlledInstancePreference(true)
             atlasVersion = openminds.sands.atlas.AnatomicalAtlasVersion( ...
                 "id", testCase.AtlasVersionIRI, "IsReference", true);
             collection = openminds.Collection(atlasVersion);
@@ -985,7 +973,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % reference stays a link. The collection warns about it once:
             % not again for a second instance linking to it, and not again
             % when the links are updated.
-            testCase.setControlledInstancePreference(true)
             referenceIRI = "https://openminds.om-i.org/instances/species/notInTheLibrary";
             firstSubject = openminds.core.Subject("lookupLabel", "S1");
             firstSubject.species = openminds.controlledterms.Species( ...
@@ -1012,7 +999,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % taken from the library by fromName, which errors for a name
             % the library does not have. The reference stays a link, and
             % adding it warns.
-            testCase.setControlledInstancePreference(true)
             atlasVersion = openminds.sands.atlas.AnatomicalAtlasVersion();
             atlasVersion.usageCondition = openminds.core.data.License( ...
                 struct("at_id", testCase.MissingLicenseIRI));
@@ -1028,7 +1014,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % names a Species, so the link is read as a reference of
             % unknown type. It is not a node, so the saved document holds
             % no Species that the property cannot take.
-            testCase.setControlledInstancePreference(true)
             testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
                 "openMINDS:MixedTypeSet:ControlledInstanceNotFound"));
 
@@ -1049,7 +1034,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % the library. The reference stays a link, so the saved
             % document holds no Species that the property cannot take,
             % and adding it warns.
-            testCase.setControlledInstancePreference(true)
             atlasVersion = openminds.sands.atlas.AnatomicalAtlasVersion();
             atlasVersion.usageCondition = openminds.core.data.License( ...
                 "id", testCase.HomoSapiensIRI, "IsReference", true);
@@ -1071,7 +1055,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % the library's identifier is not the node the link names. The
             % reference stays a link, and adding it warns, naming the
             % library's identifier.
-            testCase.setControlledInstancePreference(true)
             subject = openminds.core.Subject("lookupLabel", "S");
             subject.species = openminds.controlledterms.Species( ...
                 "id", OtherHomoSapiensIRI, "IsReference", true);
@@ -1089,24 +1072,58 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.verifyFalse(contains(document, testCase.HomoSapiensIRI));
         end
 
-        function testControlledReferenceStaysLinkWhenPreferenceIsOff(testCase)
-            testCase.setControlledInstancePreference(false)
+        function testControlledInstanceIsLinkWhenSavedAsReference(testCase)
+            % The collection holds the controlled instance as a node, and
+            % saving with ControlledInstances "reference" writes only its
+            % identifier, which loading resolves from the library.
+            subject = openminds.core.Subject("lookupLabel", "S");
+            subject.species = ommtest.helper.controlledInstance( ...
+                "openminds.controlledterms.Species", "Homo sapiens");
+
+            collection = openminds.Collection(subject);
+            filePath = fullfile(pwd, "controlled-instance-as-reference.jsonld");
+            collection.save(filePath, ControlledInstances="reference");
+            document = fileread(filePath);
+
+            testCase.verifyEqual(length(collection), 2);
+            testCase.verifyTrue(contains(document, testCase.HomoSapiensIRI));
+            testCase.verifyFalse(contains(document, "Homo sapiens"));
+
+            loaded = openminds.Collection(filePath);
+            loadedSubject = loaded.list("Subject");
+            testCase.verifyEqual(loadedSubject.species(1).id, testCase.HomoSapiensIRI)
+            testCase.verifyFalse(loadedSubject.species(1).isReference())
+        end
+
+        function testControlledReferenceIsLinkWhenSavedAsReference(testCase)
             subject = openminds.core.Subject("lookupLabel", "S");
             subject.species = openminds.controlledterms.Species( ...
                 "id", testCase.HomoSapiensIRI, "IsReference", true);
 
             collection = openminds.Collection(subject);
-            document = testCase.saveCollection(collection, "reference-preference-off.jsonld");
+            filePath = fullfile(pwd, "controlled-reference-as-reference.jsonld");
+            collection.save(filePath, ControlledInstances="reference");
+            document = fileread(filePath);
 
-            testCase.verifyEqual(length(collection), 1);
             testCase.verifyTrue(contains(document, testCase.HomoSapiensIRI));
             testCase.verifyFalse(contains(document, "Homo sapiens"));
+        end
+
+        function testControlledInstancesOptionNeedsPath(testCase)
+            % A store decides for itself whether it writes controlled
+            % instances, so the option is refused for a save to a store.
+            store = openminds.internal.FileMetadataStore(fullfile(pwd, "store.jsonld"));
+            collection = openminds.Collection(openminds.core.Subject("lookupLabel", "S"), ...
+                MetadataStore=store);
+
+            testCase.verifyError( ...
+                @() collection.save(ControlledInstances="reference"), ...
+                "openminds:Collection:ControlledInstancesWithoutPath")
         end
 
         function testControlledReferenceRoundTripIsStable(testCase)
             % Saving writes the library instance; loading that file and
             % saving again writes the same document.
-            testCase.setControlledInstancePreference(true)
             subject = openminds.core.Subject("lookupLabel", "S");
             subject.species = openminds.controlledterms.Species( ...
                 "id", testCase.HomoSapiensIRI, "IsReference", true);
@@ -1123,7 +1140,6 @@ classdef CollectionTest < matlab.unittest.TestCase
             % A reference to an openMINDS instance IRI whose name the
             % library lacks, such as a term of a newer library, keeps its
             % identifier on a save and a load, and is still not a node.
-            testCase.setControlledInstancePreference(true)
             testCase.applyFixture(matlab.unittest.fixtures.SuppressedWarningsFixture( ...
                 ["openMINDS:ControlledTerm:UnknownInstanceName", ...
                 "openMINDS:Collection:ControlledInstanceNotFound", ...
@@ -1422,14 +1438,6 @@ classdef CollectionTest < matlab.unittest.TestCase
     end
 
     methods (Access = private)
-        function setControlledInstancePreference(testCase, value)
-            % Sets AddControlledInstanceToCollection for one test
-            original = openminds.getpref('AddControlledInstanceToCollection');
-            testCase.addTeardown(@() openminds.setpref( ...
-                'AddControlledInstanceToCollection', original));
-            openminds.setpref('AddControlledInstanceToCollection', value);
-        end
-
         function document = saveCollection(~, collection, filePath)
             collection.save(filePath);
             document = fileread(filePath);

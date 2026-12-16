@@ -1,14 +1,21 @@
-function tempStore = createTemporaryStore(savePath)
-% createTemporaryStore - Create a temporary store given a filepath
+function tempStore = createTemporaryStore(savePath, options)
+% createTemporaryStore - Create a store for one save to a file or folder
+%
+%   A path with a file extension gives a FileMetadataStore, and a path
+%   without one a FolderMetadataStore. Options are passed to the store.
 
-% Todo: Infer serializer from file extension.
-%   If folder? optional format input?
+    arguments
+        savePath (1,1) string
+        options.ControlledInstances (1,1) string = "embed"
+    end
 
     [~, ~, fileExtension] = fileparts(savePath);
-    
-    if ~isempty(char(fileExtension))
-        tempStore = openminds.internal.FileMetadataStore(savePath);
+
+    if fileExtension ~= ""
+        tempStore = openminds.internal.FileMetadataStore(savePath, ...
+            ControlledInstances=options.ControlledInstances);
     else
-        tempStore = openminds.internal.FolderMetadataStore(savePath);
+        tempStore = openminds.internal.FolderMetadataStore(savePath, ...
+            ControlledInstances=options.ControlledInstances);
     end
 end
