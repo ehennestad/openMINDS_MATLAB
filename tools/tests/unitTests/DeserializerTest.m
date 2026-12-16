@@ -1596,6 +1596,34 @@ classdef DeserializerTest < matlab.unittest.TestCase
         end
     end
 
+    methods (Test) % Links to nodes outside the document
+
+        function testLinksToOneOutsideNodeFromTwoPropertiesKeepTheirClasses(testCase)
+        % A link without @type in a property of several types is held as
+        % a MixedTypeReference, and in a property of one type as a
+        % reference of that type. Two links to one node outside the
+        % document, one of each kind, both stay as they were read.
+
+            outsideIRI = "https://example.org/workflow-recipe-version-0";
+            nodeA = sprintf(['{"@id": "https://example.org/wrv-a", ', ...
+                '"@type": "%sWorkflowRecipeVersion", "hasPart": [{"@id": "%s"}]}'], ...
+                DeserializerTest.TypeIRI, outsideIRI);
+            nodeB = sprintf(['{"@id": "https://example.org/wrv-b", ', ...
+                '"@type": "%sWorkflowRecipeVersion", "isPrecededBy": {"@id": "%s"}}'], ...
+                DeserializerTest.TypeIRI, outsideIRI);
+            document = DeserializerTest.collectionDocument(nodeA, nodeB);
+
+            instances = testCase.deserialize(document);
+
+            testCase.verifyLength(instances, 2)
+            versionB = DeserializerTest.findById(instances, "https://example.org/wrv-b");
+            precededBy = versionB.isPrecededBy;
+            testCase.verifyClass(precededBy, "openminds.computation.WorkflowRecipeVersion")
+            testCase.verifyTrue(precededBy.isReference())
+            testCase.verifyEqual(string(precededBy.id), outsideIRI)
+        end
+    end
+
     methods (Access = private)
         function instances = deserialize(~, documents)
             deserializer = openminds.internal.serializer.JsonLdDeserializer();
