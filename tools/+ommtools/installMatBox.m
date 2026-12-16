@@ -22,14 +22,14 @@ function installFromRelease()
     if ~isempty(isMatchedAddon) && any(isMatchedAddon)
         matlab.addons.enableAddon('MatBox')
     else
-        info = webread('https://api.github.com/repos/ehennestad/MatBox/releases/latest');
+        info = webread('https://api.github.com/repos/ehennestad/MatBox/releases/latest', downloadOptions());
         assetNames = {info.assets.name};
         isMltbx = startsWith(assetNames, 'MatBox');
 
         mltbx_URL = info.assets(isMltbx).browser_download_url;
 
         % Download matbox
-        tempFilePath = websave(tempname, mltbx_URL);
+        tempFilePath = websave(tempname, mltbx_URL, downloadOptions());
         cleanupObj = onCleanup(@(fp) delete(tempFilePath));
 
         % Install toolbox
@@ -40,7 +40,7 @@ end
 function installFromCommit()
     % Download latest zipped version of repo
     url = "https://github.com/ehennestad/MatBox/archive/refs/heads/main.zip";
-    tempFilePath = websave(tempname, url);
+    tempFilePath = websave(tempname, url, downloadOptions());
     cleanupObj = onCleanup(@(fp) delete(tempFilePath));
 
     % Unzip in temporary location
@@ -60,4 +60,13 @@ function installFromCommit()
 
     % Add to MATLAB's search path
     addpath(genpath(targetFolder))
+end
+
+function options = downloadOptions()
+    % downloadOptions - Web options for downloads from GitHub
+    %
+    %   The default timeout of 5 seconds is shorter than the time GitHub
+    %   sometimes takes to start sending an archive to a CI runner.
+    timeoutSeconds = 60;
+    options = weboptions("Timeout", timeoutSeconds);
 end
