@@ -18,6 +18,14 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
     properties (SetAccess = immutable)
         Location (1,1) string  % Folder path for saving/loading
         Nested (1,1) logical    % Whether to use nested folder structure
+
+        % ControlledInstances - Whether controlled instances get documents
+        %   "embed" (default) writes a document for each controlled
+        %   instance, so the output can be read without the openMINDS
+        %   instance library. "reference" leaves them out: links to them
+        %   are written as their identifiers, which a reader resolves from
+        %   the library.
+        ControlledInstances (1,1) string
     end
 
     methods
@@ -29,6 +37,8 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
                 options.PrettyPrint (1,1) logical = true
                 options.PropertyNameSyntax (1,1) string {mustBeMember(options.PropertyNameSyntax, ["compact","expanded"])} = "compact"
                 options.IncludeEmptyProperties (1,1) logical = false
+                options.ControlledInstances (1,1) string ...
+                    {mustBeMember(options.ControlledInstances, ["embed", "reference"])} = "embed"
             end
 
             % Call parent constructor
@@ -37,6 +47,7 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
             % Set immutable properties
             obj.Location = folderPath;
             obj.Nested = options.Nested;
+            obj.ControlledInstances = options.ControlledInstances;
 
             % Create JsonLdSerializer if not provided. The store flattens
             % the graph itself, so the serializer must not recurse into
@@ -84,16 +95,8 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
                 options struct = struct() %#ok<INUSA>
             end
             
-            % Every node reachable from the given instances is written,
-            % not only the instances themselves. The collection does the
-            % flattening; a new one is built so a collection passed in is
-            % left as it was.
-            if isa(instances, 'openminds.Collection')
-                instances = instances.getAll();
-            elseif ~iscell(instances)
-                instances = num2cell(instances);
-            end
-            instances = openminds.Collection(instances{:}).getAll();
+            instances = openminds.internal.store.listNodesToSave( ...
+                instances, obj.ControlledInstances);
 
             % Ensure folder exists
             if ~isfolder(obj.Location)

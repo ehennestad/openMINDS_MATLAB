@@ -378,37 +378,45 @@ classdef Collection < handle
         end
 
         function outputPaths = save(obj, savePath, options)
-        % save - Save the instance collection to disk.
+        % save - Save the instance collection to disk or to a metadata store.
         %
-        %   collection.save(filePath) saves a collection to the specified file.
+        %   collection.save(filePath) saves the collection to one JSON-LD
+        %   file, such as "dataset.jsonld".
         %
-        %   collection.save(folderPath, "SaveToSingleFile", false) saves a
-        %   collection to individual files in a folder.
+        %   collection.save(folderPath) saves each node to its own file in
+        %   the folder. A path without a file extension is a folder.
         %
-        %     INPUT
-        %     -----
+        %   collection.save() saves to the collection's MetadataStore.
         %
-        %     savePath (str):
-        %         either a file or a directory into which the metadata will be written.
+        %   collection.save(..., MetadataStore=store) saves to store.
         %
-        %     OPTIONAL INPUT
-        %     --------------
+        %   collection.save(path, ControlledInstances="reference") leaves
+        %   the controlled instances out of the saved documents. Links to
+        %   them are written as their identifiers, which a reader resolves
+        %   from the openMINDS instance library. The default, "embed",
+        %   writes a document for each controlled instance, so that the
+        %   output can be read without the library. A store decides this
+        %   for itself, by its own ControlledInstances option, so the
+        %   option is refused when no path is given.
         %
-        %     SaveToSingleFile (bool):
-        %         if true (default), save the entire collection into a single file.
-        %         if false, savePath must be a directory, and each node is saved into a
-        %         separate file within that directory.
-        %
-        %     OUTPUT
-        %     ------
-        %
-        %     outputPaths (cell): A list of the file paths created.
+        %   outputPaths = collection.save(...) returns the paths of the
+        %   files written.
 
             arguments
                 obj openminds.Collection
                 savePath (1,1) string = ""
                 options.MetadataStore openminds.interface.MetadataStore = openminds.internal.FileMetadataStore.empty
-                % options.SaveFormat = "jsonld" Implement if more formats are supported
+                options.ControlledInstances (1,1) string ...
+                    {mustBeMember(options.ControlledInstances, ["embed", "reference"])}
+            end
+
+            if isfield(options, "ControlledInstances") && savePath == ""
+                error("openminds:Collection:ControlledInstancesWithoutPath", ...
+                    ['ControlledInstances applies to a save to a path. To ', ...
+                     'leave controlled instances out of a store, create ', ...
+                     'the store with its ControlledInstances option.'])
+            elseif ~isfield(options, "ControlledInstances")
+                options.ControlledInstances = "embed";
             end
 
             % Update links before saving
@@ -416,7 +424,8 @@ classdef Collection < handle
             instances = obj.getAll();
 
             if savePath ~= ""
-                tempStore = openminds.internal.store.createTemporaryStore(savePath);
+                tempStore = openminds.internal.store.createTemporaryStore( ...
+                    savePath, ControlledInstances=options.ControlledInstances);
                 outputPaths = tempStore.save(instances);
 
             elseif ~isempty(options.MetadataStore)
@@ -564,12 +573,7 @@ classdef Collection < handle
 
             if isControlledInstance
                 % An identifier in an openMINDS instances namespace names a
-                % controlled instance. Whether it is a node of the
-                % collection is a preference.
-                if ~openminds.getpref('AddControlledInstanceToCollection')
-                    return
-                end
-
+                % controlled instance, which is a node of the collection.
                 if instance.isReference()
                     % The node for a reference is the instance from the
                     % library, so that it has the properties of the
