@@ -41,6 +41,13 @@ function instance = instanceFromIRI(IRI)
 
     [typeEnum, instanceName] = openminds.utility.parseInstanceIRI(IRI);
 
+    % During a read, the instance built for an earlier link to this IRI
+    % is reused.
+    instance = openminds.internal.serializer.LibraryInstanceCache.lookup(IRI, typeEnum.ClassName);
+    if ~isempty(instance)
+        return
+    end
+
     if contains(typeEnum.ClassName, "controlledterms")
         try
             instance = feval(typeEnum.ClassName, IRI);
@@ -62,6 +69,7 @@ function instance = instanceFromIRI(IRI)
             "The instance library has no instances of type ""%s"", so it " + ...
             "has none named ""%s"".", string(typeEnum), instanceName)
     end
+    openminds.internal.serializer.LibraryInstanceCache.store(IRI, instance);
 end
 
 function tf = hasLibraryInstances(className)

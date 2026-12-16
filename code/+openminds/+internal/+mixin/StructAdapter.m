@@ -255,7 +255,9 @@ classdef StructAdapter < handle & matlab.mixin.SetGet
 
             propertyClass = metaProperty.Validation.Class;
             className = propertyClass.Name;
-            if propertyClass <= ?openminds.Node
+            if propertyClass <= ?openminds.base.ControlledTerm
+                instances = buildControlledTerms(className, structs);
+            elseif propertyClass <= ?openminds.Node
                 if iscell(structs)
                     built = cellfun(@(s) feval(className, s), structs, UniformOutput=false);
                     instances = [built{:}];
@@ -444,6 +446,49 @@ function instances = buildPropertyValue(obj, propertyName, structs)
     catch cause
         exception = MException(cause.identifier, "%s: %s", propertyName, cause.message);
         throw(exception.addCause(cause))
+    end
+end
+
+function terms = buildControlledTerms(className, structs)
+% buildControlledTerms - Build structs into controlled terms, one per element
+%
+%   A link to a library instance, a struct that holds only JSON-LD
+%   keywords and an instance IRI, takes the term already built for that
+%   IRI in the same read, if there is one. See
+%   openminds.internal.serializer.LibraryInstanceCache.
+
+    import openminds.internal.serializer.LibraryInstanceCache
+
+    if isstruct(structs)
+        structs = num2cell(structs);
+    end
+    terms = cell(1, numel(structs));
+    for i = 1:numel(structs)
+        structure = structs{i};
+        identifier = libraryLinkIdentifier(structure);
+        if identifier ~= ""
+            terms{i} = LibraryInstanceCache.lookup(identifier, className);
+        end
+        if isempty(terms{i})
+            terms{i} = feval(className, structure);
+            if identifier ~= "" && ~terms{i}.isReference()
+                LibraryInstanceCache.store(identifier, terms{i});
+            end
+        end
+    end
+    terms = [terms{:}];
+end
+
+function identifier = libraryLinkIdentifier(structure)
+% libraryLinkIdentifier - The instance IRI a struct links to, or "" when it is not such a link
+    identifier = "";
+    isLink = all(ismember(string(fieldnames(structure)), ...
+        openminds.internal.utility.jsonLdKeywordFields()));
+    if isLink
+        candidate = openminds.internal.utility.getStructIdentifier(structure);
+        if isscalar(candidate) && openminds.utility.isInstanceIRI(candidate)
+            identifier = candidate;
+        end
     end
 end
 

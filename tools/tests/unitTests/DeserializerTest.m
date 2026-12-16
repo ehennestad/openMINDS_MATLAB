@@ -1727,6 +1727,33 @@ classdef DeserializerTest < matlab.unittest.TestCase
         end
     end
 
+    methods (Test) % Library instances shared within a read
+
+        function testLinksToOneLibraryTermShareOneObject(testCase)
+            maleIRI = "https://openminds.om-i.org/instances/biologicalSex/male";
+            subjectNode = @(identifier) sprintf(['{"@id": "%s", "@type": "%sSubject", ', ...
+                '"lookupLabel": "%s", "biologicalSex": {"@id": "%s"}}'], ...
+                identifier, DeserializerTest.TypeIRI, identifier, maleIRI);
+            document = DeserializerTest.collectionDocument( ...
+                subjectNode("_:subject-1"), subjectNode("_:subject-2"));
+
+            instances = testCase.deserialize(document);
+
+            testCase.verifyEqual(instances{1}.biologicalSex.name, "male")
+            testCase.verifySameHandle(instances{1}.biologicalSex, instances{2}.biologicalSex)
+        end
+
+        function testTermsCreatedOutsideAReadAreSeparateObjects(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.personNode("_:person-1", "Ada"));
+            testCase.deserialize(document);
+
+            first = openminds.controlledterms.BiologicalSex("male");
+            second = openminds.controlledterms.BiologicalSex("male");
+            testCase.verifyNotSameHandle(first, second)
+        end
+    end
+
     methods (Access = private)
         function instances = deserialize(~, documents)
             deserializer = openminds.internal.serializer.JsonLdDeserializer();
