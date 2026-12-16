@@ -75,10 +75,14 @@ classdef LinkWiringVisitor < openminds.base.Visitor
             for i = 1:numel(children)
                 [children{i}, isDisallowed] = obj.wireChild(parentNode, propertyName, children{i});
 
-                % A stub left in place names an instance the property
-                % does not accept. Visiting it would hand back that
-                % instance.
-                if ~isDisallowed
+                % A stub left in place has no links to wire, and is not
+                % visited. Visiting marks its identifier as visited, so a
+                % later stub with that identifier would be swapped for
+                % this one: for a disallowed link, the instance of the
+                % wrong type; for a link to a node outside the document,
+                % a stub of the class built for another property, which
+                % a property of a single type refuses.
+                if ~isDisallowed && ~children{i}.isReference()
                     children{i} = obj.visit(children{i});
                 end
             end
