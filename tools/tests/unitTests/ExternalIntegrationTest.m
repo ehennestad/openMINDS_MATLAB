@@ -44,7 +44,7 @@ classdef ExternalIntegrationTest < matlab.unittest.TestCase
 
             testCase.Store.save(ommtest.helper.buildFixtureCollection());
 
-            reloaded = openminds.Collection('MetadataStore', testCase.Store);
+            reloaded = openminds.Collection.fromStore(testCase.Store);
             testCase.assertEqual(double(reloaded.length()), 7)
 
             person = reloaded.list(openminds.enum.Types("Person"));
@@ -69,7 +69,7 @@ classdef ExternalIntegrationTest < matlab.unittest.TestCase
 
             original = ommtest.helper.buildFixtureCollection();
             testCase.Store.save(original);
-            reloaded = openminds.Collection('MetadataStore', testCase.Store);
+            reloaded = openminds.Collection.fromStore(testCase.Store);
 
             serializer = openminds.internal.serializer.JsonLdSerializer('OutputMode', 'single');
             testCase.verifyEqual( ...
