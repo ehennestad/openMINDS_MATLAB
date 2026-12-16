@@ -46,6 +46,10 @@ The toolbox ships every published model version. Select one with `openminds.sele
 | `openminds.fromTypeName` | Create a blank instance from a type name or type IRI |
 | `openminds.instanceFromIRI` | Return a controlled term instance from its IRI |
 | `openminds.enum.Types`, `openminds.enum.Modules` | Enumerations of the types and modules of the selected model version |
+| `openminds.store.FileMetadataStore` | A store that saves nodes to one JSON-LD file and loads them from it |
+| `openminds.store.FolderMetadataStore` | A store that saves each node to its own JSON-LD file in a folder and loads them from it |
+
+The promise for the two stores covers their constructor options except `Serializer`, which takes a serializer, and the serializers are internal.
 
 ### Type introspection
 

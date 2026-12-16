@@ -10,9 +10,12 @@ classdef FileMetadataStore < openminds.interface.MetadataStore
 % again.
 %
 % USAGE:
-%   store = FileMetadataStore("metadata.jsonld");  % Extension depends on serializer
+%   store = openminds.store.FileMetadataStore("metadata.jsonld");
 %   store.save(instances);
 %   loadedInstances = store.load();
+%
+%   collection = openminds.Collection(MetadataStore=store);
+%   collection.save()
 
     properties (SetAccess = immutable)
         Location (1,1) string  % File path for saving/loading
@@ -83,7 +86,7 @@ classdef FileMetadataStore < openminds.interface.MetadataStore
         %       Path to the created file
 
             arguments
-                obj (1,1) openminds.internal.FileMetadataStore
+                obj (1,1) openminds.store.FileMetadataStore
                 instances % openminds.Node, cell array, or openminds.Collection
                 options struct = struct() %#ok<INUSA>
             end
@@ -124,7 +127,7 @@ classdef FileMetadataStore < openminds.interface.MetadataStore
         %       Cell array of openminds.Node instances
             
             arguments
-                obj (1,1) openminds.internal.FileMetadataStore
+                obj (1,1) openminds.store.FileMetadataStore
                 options struct = struct() %#ok<INUSA>
             end
             

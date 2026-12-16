@@ -79,7 +79,7 @@ classdef Collection < handle
 
     properties (SetAccess = protected)
         % MetadataStore - Optional metadata store for saving/loading
-        MetadataStore openminds.interface.MetadataStore = openminds.internal.FileMetadataStore.empty
+        MetadataStore openminds.interface.MetadataStore = openminds.store.FileMetadataStore.empty
     end
 
     properties (Access = private)
@@ -137,7 +137,7 @@ classdef Collection < handle
             arguments
                 options.Name (1,1) string = ""
                 options.Description (1,1) string = ""
-                options.MetadataStore openminds.interface.MetadataStore = openminds.internal.FileMetadataStore.empty
+                options.MetadataStore openminds.interface.MetadataStore = openminds.store.FileMetadataStore.empty
             end
 
             % Initialize protected maps
@@ -405,7 +405,7 @@ classdef Collection < handle
             arguments
                 obj openminds.Collection
                 savePath (1,1) string = ""
-                options.MetadataStore openminds.interface.MetadataStore = openminds.internal.FileMetadataStore.empty
+                options.MetadataStore openminds.interface.MetadataStore = openminds.store.FileMetadataStore.empty
                 options.ControlledInstances (1,1) string ...
                     {mustBeMember(options.ControlledInstances, ["embed", "reference"])}
             end
@@ -462,7 +462,7 @@ classdef Collection < handle
             arguments
                 obj openminds.Collection
                 loadPath (1,1) string = ""
-                options.MetadataStore openminds.interface.MetadataStore = openminds.internal.FileMetadataStore.empty
+                options.MetadataStore openminds.interface.MetadataStore = openminds.store.FileMetadataStore.empty
             end
 
             % Use MetadataStore if no explicit path provided
@@ -479,10 +479,10 @@ classdef Collection < handle
             else
                 % Create appropriate temporary store based on path type
                 if isfolder(loadPath)
-                    tempStore = openminds.internal.FolderMetadataStore(loadPath);
+                    tempStore = openminds.store.FolderMetadataStore(loadPath);
                     instances = tempStore.load();
                 elseif isfile(loadPath)
-                    tempStore = openminds.internal.FileMetadataStore(loadPath);
+                    tempStore = openminds.store.FileMetadataStore(loadPath);
                     instances = tempStore.load();
                 else
                     error('openminds:Collection:PathNotFound', 'Path not found: %s', loadPath);

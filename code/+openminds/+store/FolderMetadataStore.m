@@ -10,8 +10,8 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
 % followed when the folder is loaded again.
 %
 % USAGE:
-%   store = FolderMetadataStore("metadata_folder");  % Flat structure (default)
-%   store = FolderMetadataStore("metadata_folder", 'Nested', true);  % Nested structure
+%   store = openminds.store.FolderMetadataStore("metadata_folder");  % Flat structure (default)
+%   store = openminds.store.FolderMetadataStore("metadata_folder", Nested=true);  % Nested structure
 %   store.save(instances);
 %   loadedInstances = store.load();
 
@@ -90,7 +90,7 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
         %       Paths to the created files
             
             arguments
-                obj (1,1) openminds.internal.FolderMetadataStore
+                obj (1,1) openminds.store.FolderMetadataStore
                 instances % openminds.Node, cell array, or openminds.Collection
                 options struct = struct() %#ok<INUSA>
             end
@@ -154,7 +154,7 @@ classdef FolderMetadataStore < openminds.interface.MetadataStore
         %       Cell array of openminds.Node instances
             
             arguments
-                obj (1,1) openminds.internal.FolderMetadataStore
+                obj (1,1) openminds.store.FolderMetadataStore
                 options.Recursive (1,1) logical = true
             end
             

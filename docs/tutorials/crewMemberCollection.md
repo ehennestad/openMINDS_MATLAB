@@ -45,7 +45,7 @@ collection =
              Name: "Crew Members"
       Description: "Crew members of the 'Heart of Gold' spacecraft"
             Nodes: dictionary with unset key and value types
-    MetadataStore: [0x0 openminds.internal.FileMetadataStore]
+    MetadataStore: [0x0 openminds.store.FileMetadataStore]
 
 
 ```
@@ -210,7 +210,7 @@ disp(collection)
              Name: "Crew Members"
       Description: "Crew members of the 'Heart of Gold' spacecraft"
             Nodes: dictionary (string --> cell) with 9 entries
-    MetadataStore: [0x0 openminds.internal.FileMetadataStore]
+    MetadataStore: [0x0 openminds.store.FileMetadataStore]
 ```
 
 The `Nodes` dictionary contains 9 top\-level instances: 4 **`Person`** instances, 4 **`ContactInformation`** instances, and 1 **`Consortium`** instance. The **`Membership`** instances are embedded in the **`Consortium`**, so they are serialized as part of the consortium rather than as separate top\-level nodes.
