@@ -398,9 +398,10 @@ def save_instance_snapshot(version, instance_loader):
 
     snapshot.json records the commit of openMINDS_instances that the snapshot
     was read from, and indexes the files: for each, its path, the type its
-    documents declare and the names of its instances, the last segment of each
-    "@id". The toolbox reads the index when a session starts, and a file only
-    when one of its instances is asked for.
+    documents declare, the "@id" its documents share up to the last "/", and
+    the names of its instances, the last segment of each "@id". The toolbox
+    reads the index when a session starts, and a file only when one of its
+    instances is asked for.
 
     A model version without an instance folder, such as v1.0 and v2.0, gets no
     snapshot.
@@ -422,10 +423,12 @@ def save_instance_snapshot(version, instance_loader):
         documents.sort(key=lambda document: document["@id"])
         snapshot_file = folder.replace(os.sep, "/") + ".json"
         _write_json_file(os.path.join(snapshot_root, snapshot_file), documents)
+        iri_prefix, instance_names = _split_folder_identifiers(folder, documents)
         file_index.append({
             "path": snapshot_file,
             "type": _read_folder_type(folder, documents),
-            "instances": [document["@id"].rsplit("/", 1)[-1] for document in documents],
+            "iriPrefix": iri_prefix,
+            "instances": instance_names,
         })
 
     _write_json_file(os.path.join(snapshot_root, "snapshot.json"), {
@@ -433,6 +436,25 @@ def save_instance_snapshot(version, instance_loader):
         "commit": instance_loader.get_commit(),
         "files": file_index,
     })
+
+
+def _split_folder_identifiers(folder, documents):
+    """The "@id" prefix the documents of a folder share, and the name of each.
+
+    The prefix is the "@id" up to and including its last "/", such as
+    https://openminds.om-i.org/instances/species/, and the name the rest.
+    """
+    prefixes = set()
+    names = []
+    for document in documents:
+        prefix, name = document["@id"].rsplit("/", 1)
+        prefixes.add(prefix + "/")
+        names.append(name)
+    if len(prefixes) != 1:
+        raise ValueError(
+            f"The instances in folder '{folder}' have {len(prefixes)} identifier "
+            "prefixes; the snapshot index expects one per folder.")
+    return prefixes.pop(), names
 
 
 def _read_folder_type(folder, documents):

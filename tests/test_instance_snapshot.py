@@ -51,21 +51,21 @@ class InstanceSnapshotTest(unittest.TestCase):
             return json.load(snapshot_file)
 
     def test_each_instance_folder_becomes_one_file_sorted_by_id(self):
-        self.write_instance("terminologies", "species", "rattus.jsonld", identifier="b/rattus")
-        self.write_instance("terminologies", "species", "mus.jsonld", identifier="b/mus")
-        self.write_instance("licenses", "ccBy.jsonld", identifier="a/ccBy")
+        self.write_instance("terminologies", "species", "rattus.jsonld", identifier="x/b/rattus")
+        self.write_instance("terminologies", "species", "mus.jsonld", identifier="x/b/mus")
+        self.write_instance("licenses", "ccBy.jsonld", identifier="x/a/ccBy")
 
         save_instance_snapshot(VERSION, self.loader)
 
         species = self.read_snapshot_file("terminologies", "species.json")
-        self.assertEqual([document["@id"] for document in species], ["b/mus", "b/rattus"])
+        self.assertEqual([document["@id"] for document in species], ["x/b/mus", "x/b/rattus"])
         licenses = self.read_snapshot_file("licenses.json")
-        self.assertEqual([document["@id"] for document in licenses], ["a/ccBy"])
+        self.assertEqual([document["@id"] for document in licenses], ["x/a/ccBy"])
 
     def test_the_snapshot_holds_every_instance_file(self):
-        self.write_instance("terminologies", "species", "mus.jsonld", identifier="mus")
-        self.write_instance("atlases", "atlasA", "region.jsonld", identifier="region")
-        self.write_instance("atlases", "atlasB", "region.jsonld", identifier="regionB")
+        self.write_instance("terminologies", "species", "mus.jsonld", identifier="x/mus")
+        self.write_instance("atlases", "atlasA", "region.jsonld", identifier="x/region")
+        self.write_instance("atlases", "atlasB", "region.jsonld", identifier="y/regionB")
 
         save_instance_snapshot(VERSION, self.loader)
 
@@ -77,10 +77,10 @@ class InstanceSnapshotTest(unittest.TestCase):
                     continue
                 with open(os.path.join(folder, file_name), "r", encoding="utf-8") as snapshot_file:
                     identifiers.extend(document["@id"] for document in json.load(snapshot_file))
-        self.assertEqual(sorted(identifiers), ["mus", "region", "regionB"])
+        self.assertEqual(sorted(identifiers), ["x/mus", "x/region", "y/regionB"])
 
     def test_the_snapshot_records_the_commit_it_was_read_from(self):
-        self.write_instance("licenses", "ccBy.jsonld", identifier="ccBy")
+        self.write_instance("licenses", "ccBy.jsonld", identifier="x/ccBy")
 
         save_instance_snapshot(VERSION, self.loader)
 
@@ -100,17 +100,24 @@ class InstanceSnapshotTest(unittest.TestCase):
         save_instance_snapshot(VERSION, self.loader)
 
         self.assertEqual(self.read_snapshot_file("snapshot.json")["files"], [
-            {"instances": ["ccBy"], "path": "licenses.json",
-             "type": "https://example.org/types/Thing"},
-            {"instances": ["mus", "rattus"], "path": "terminologies/species.json",
-             "type": "https://example.org/types/Thing"},
+            {"instances": ["ccBy"], "iriPrefix": "https://example.org/instances/licenses/",
+             "path": "licenses.json", "type": "https://example.org/types/Thing"},
+            {"instances": ["mus", "rattus"], "iriPrefix": "https://example.org/instances/species/",
+             "path": "terminologies/species.json", "type": "https://example.org/types/Thing"},
         ])
 
+    def test_a_folder_with_two_identifier_prefixes_is_an_error(self):
+        self.write_instance("licenses", "ccBy.jsonld", identifier="x/ccBy")
+        self.write_instance("licenses", "mit.jsonld", identifier="y/mit")
+
+        with self.assertRaises(ValueError):
+            save_instance_snapshot(VERSION, self.loader)
+
     def test_a_folder_with_two_types_is_an_error(self):
-        self.write_instance("licenses", "ccBy.jsonld", identifier="ccBy")
+        self.write_instance("licenses", "ccBy.jsonld", identifier="x/ccBy")
         path = os.path.join(self.instances_root, "licenses", "other.jsonld")
         with open(path, "w", encoding="utf-8") as instance_file:
-            json.dump({"@id": "other", "@type": "https://example.org/types/Other"}, instance_file)
+            json.dump({"@id": "x/other", "@type": "https://example.org/types/Other"}, instance_file)
 
         with self.assertRaises(ValueError):
             save_instance_snapshot(VERSION, self.loader)
@@ -124,7 +131,7 @@ class InstanceSnapshotTest(unittest.TestCase):
         path = os.path.join(self.instances_root, "licenses", "ccBy.jsonld")
         os.makedirs(os.path.dirname(path))
         with open(path, "w", encoding="utf-8") as instance_file:
-            json.dump({"name": "CC BY", "@type": "T", "@id": "ccBy"}, instance_file)
+            json.dump({"name": "CC BY", "@type": "T", "@id": "x/ccBy"}, instance_file)
 
         save_instance_snapshot(VERSION, self.loader)
 
@@ -132,7 +139,7 @@ class InstanceSnapshotTest(unittest.TestCase):
         with open(snapshot_path, "r", encoding="utf-8") as snapshot_file:
             text = snapshot_file.read()
         self.assertEqual(
-            text, '[\n  {\n    "@id": "ccBy",\n    "@type": "T",\n    "name": "CC BY"\n  }\n]\n')
+            text, '[\n  {\n    "@id": "x/ccBy",\n    "@type": "T",\n    "name": "CC BY"\n  }\n]\n')
 
 
 if __name__ == "__main__":
