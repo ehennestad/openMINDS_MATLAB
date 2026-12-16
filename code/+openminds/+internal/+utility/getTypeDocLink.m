@@ -42,8 +42,21 @@ function str = getHelpPopupLink(schemaClassName)
 end
 
 function str = getHtmlLink(schemaClassName, browserOption)
-    
+% A display of an instance shows a link for every type its properties
+% allow, and each link is looked up in the schema manifest table. Links
+% are kept by model version, class and browser option for the session.
+
     version = openminds.getModelVersion();
+
+    persistent linksByKey
+    if isempty(linksByKey)
+        linksByKey = containers.Map('KeyType', 'char', 'ValueType', 'any');
+    end
+    linkKey = sprintf('%s|%s|%s', version, schemaClassName, browserOption);
+    if isKey(linksByKey, linkKey)
+        str = linksByKey(linkKey);
+        return
+    end
 
     persistent schemaManifest
     if isempty(schemaManifest) || ~isequal(schemaManifest.Properties.CustomProperties.ModelVersion, version)
@@ -76,6 +89,7 @@ function str = getHtmlLink(schemaClassName, browserOption)
     else
         str = createLink(url, displayLabel, browserOption);
     end
+    linksByKey(linkKey) = str;
 end
 
 function str = getOnlineHtmlLink(version, moduleName, subgroupName, schemaName, browserOption, fragment) %#ok<DEFNU>
