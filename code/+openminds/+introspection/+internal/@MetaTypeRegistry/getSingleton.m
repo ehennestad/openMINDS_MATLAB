@@ -8,7 +8,7 @@ function singletonObject = getSingleton(options)
     SINGLETON_NAME = MetaTypeRegistry.SINGLETON_NAME;
     singletonObject = getappdata(0, SINGLETON_NAME);
     
-    currentModelVersion = string(openminds.getModelVersion());
+    currentModelVersion = openminds.getModelVersion();
 
     if ~isempty(singletonObject) && isvalid(singletonObject)
         if ~strcmp(currentModelVersion, singletonObject.ModelVersion)

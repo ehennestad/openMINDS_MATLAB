@@ -17,29 +17,29 @@ classdef ModelVersionFixtureTest < matlab.unittest.TestCase
         function restoreModelVersionAfterEachTest(testCase)
             % These tests change the active version on purpose, and it is
             % global to the session.
-            originalVersion = openminds.version();
-            testCase.addTeardown(@() openminds.version(originalVersion));
+            originalVersion = openminds.getModelVersion();
+            testCase.addTeardown(@() openminds.selectModelVersion(originalVersion));
         end
     end
 
     methods (Test)
         function testVersionIsSelectedWhileApplied(testCase)
-            openminds.version("latest");
+            openminds.selectModelVersion("latest");
             fixture = testCase.fixtureRunnableHere(3);
 
-            versionWhileApplied = fixture.applyAndRun(@() openminds.version());
+            versionWhileApplied = fixture.applyAndRun(@() openminds.getModelVersion());
 
             testCase.verifyEqual(versionWhileApplied, "v3.0")
         end
 
         function testVersionFoundIsRestoredAfterwards(testCase)
-            openminds.version(4);
-            versionBefore = openminds.version();
+            openminds.selectModelVersion(4);
+            versionBefore = openminds.getModelVersion();
             fixture = testCase.fixtureRunnableHere(3);
 
-            fixture.applyAndRun(@() openminds.version());
+            fixture.applyAndRun(@() openminds.getModelVersion());
 
-            testCase.verifyEqual(openminds.version(), versionBefore, ...
+            testCase.verifyEqual(openminds.getModelVersion(), versionBefore, ...
                 'The version active before setup should be restored, not a fixed default')
         end
 

@@ -7,6 +7,18 @@ classdef SelectModelVersionTest < matlab.unittest.TestCase
 %   keeps across a switch pins the classes of the previous version.
 
     methods (Test)
+        function testGetModelVersionReturnsTheSelectedVersionAsString(testCase)
+            testCase.applyFixture(ommtest.helper.ModelVersionFixture("v3.0"))
+
+            testCase.verifyEqual(openminds.getModelVersion(), "v3.0")
+        end
+
+        function testGetModelVersionNamesLatest(testCase)
+            testCase.applyFixture(ommtest.helper.ModelVersionFixture("latest"))
+
+            testCase.verifyEqual(openminds.getModelVersion(), "latest")
+        end
+
         function testTheTypeRegistryDoesNotPinThePreviousVersion(testCase)
         % The type registry holds enumeration values of the version it was
         % built for. Left in place across a switch, it kept the previous

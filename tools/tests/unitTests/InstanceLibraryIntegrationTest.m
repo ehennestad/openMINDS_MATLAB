@@ -55,15 +55,15 @@ classdef InstanceLibraryIntegrationTest < matlab.unittest.TestCase
         % because other code may hold a reference to the object.
 
             library = testCase.InstanceLibrary;
-            testCase.assertEqual(library.ModelVersion, openminds.version())
+            testCase.assertEqual(library.ModelVersion, openminds.getModelVersion())
 
             testCase.applyFixture(ommtest.helper.ModelVersionFixture("v3.0"))
 
             testCase.verifyEqual(library.ModelVersion, "v3.0", ...
                 'Selecting a model version must rebuild the library in memory.')
 
-            % ModelVersion is stored in the format openminds.version
-            % reports, so getSingleton must recognize the rebuilt library
+            % ModelVersion is stored in the format
+            % openminds.getModelVersion reports, so getSingleton must recognize the rebuilt library
             % as current and return the same handle instead of creating a
             % new one.
             testCase.verifySameHandle( ...
@@ -115,10 +115,10 @@ classdef InstanceLibraryIntegrationTest < matlab.unittest.TestCase
         % ModelVersionFixture because verifyWarning has to wrap the call
         % that raises the warning.
 
-            previousModelVersion = openminds.version();
-            testCase.addTeardown(@openminds.version, previousModelVersion);
+            previousModelVersion = openminds.getModelVersion();
+            testCase.addTeardown(@openminds.selectModelVersion, previousModelVersion);
 
-            testCase.verifyWarning(@() openminds.version("v1.0"), ...
+            testCase.verifyWarning(@() openminds.selectModelVersion("v1.0"), ...
                 'OPENMINDS:InstanceLibrary:NoInstancesForModelVersion')
 
             library = testCase.InstanceLibrary;

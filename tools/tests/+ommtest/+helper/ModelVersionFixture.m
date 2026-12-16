@@ -18,7 +18,7 @@ classdef ModelVersionFixture < matlab.unittest.fixtures.Fixture
 %   version. Leave no openMINDS instances behind and this fixture is
 %   enough.
 %
-%   See also matlab.unittest.fixtures.Fixture, openminds.version
+%   See also matlab.unittest.fixtures.Fixture, openminds.selectModelVersion
 
     properties (SetAccess = immutable)
         % Version to select while the fixture is applied, as "vX.Y"
@@ -33,8 +33,8 @@ classdef ModelVersionFixture < matlab.unittest.fixtures.Fixture
 
             % Normalized so that a fixture built from 3 and one built from
             % "v3.0" compare equal, and so the version is reported the same
-            % way openminds.version reports it. The default format of a
-            % VersionNumber is "X.Y.Z", which openminds.version does not
+            % way openminds.getModelVersion reports it. The default format
+            % of a VersionNumber is "X.Y.Z", which getModelVersion does not
             % use, so the format is set the way mustBeValidModelVersion
             % sets it before validating.
             modelVersion = openminds.internal.utility.VersionNumber(modelVersion);
@@ -44,15 +44,15 @@ classdef ModelVersionFixture < matlab.unittest.fixtures.Fixture
         end
 
         function setup(fixture)
-            previousModelVersion = openminds.version();
+            previousModelVersion = openminds.getModelVersion();
 
             % Registered before the version is changed, so that the
             % restore is on record from the moment there is something to
             % restore, and registered here rather than in a teardown
             % method, so that what is undone is exactly what this setup
             % did, and nothing runs if it did not get this far.
-            fixture.addTeardown(@openminds.version, previousModelVersion);
-            openminds.version(fixture.ModelVersion);
+            fixture.addTeardown(@openminds.selectModelVersion, previousModelVersion);
+            openminds.selectModelVersion(fixture.ModelVersion);
 
             fixture.SetupDescription = sprintf(...
                 'Selected openMINDS model version %s.', fixture.ModelVersion);

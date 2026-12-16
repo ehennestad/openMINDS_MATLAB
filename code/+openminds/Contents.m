@@ -14,7 +14,6 @@
 % Model version
 %   selectModelVersion      - Put one version of the metadata model on the path
 %   getModelVersion         - Return the model version currently on the path
-%   version                 - Get or set the active model version
 %
 % Toolbox
 %   startup                 - Configure the search path for this toolbox

@@ -95,14 +95,15 @@ function versionNumber = resolveModelVersion(versionSpecification)
 %
 %   A version input declared as a VersionNumber with a validator would
 %   convert and validate its default on every call. Here the selected
-%   version comes from the cache in openminds.getModelVersion.
+%   version comes from the cache in
+%   openminds.internal.getSelectedModelVersion.
 
     arguments
         versionSpecification = missing
     end
 
     if isscalar(versionSpecification) && ismissing(versionSpecification)
-        versionNumber = openminds.getModelVersion("VersionNumber");
+        versionNumber = openminds.internal.getSelectedModelVersion();
         return
     end
 

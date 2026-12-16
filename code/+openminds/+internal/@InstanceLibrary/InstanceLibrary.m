@@ -165,11 +165,7 @@ classdef InstanceLibrary < handle
                 obj (1,1) openminds.internal.InstanceLibrary
 
                 % The model version to type the instances against.
-                % notifyModelVersionChanged passes it explicitly because
-                % openminds.version caches its result for one second and
-                % may still return the previous version right after a
-                % switch.
-                modelVersion (1,1) string = openminds.version()
+                modelVersion (1,1) string = openminds.getModelVersion()
             end
 
             libraryVersion = obj.resolveLibraryVersion(modelVersion);
@@ -495,14 +491,12 @@ function [instanceTable, iriSegmentIndex] = emptyInstanceTables()
 end
 
 function versionString = normalizeModelVersion(modelVersion)
-% normalizeModelVersion - Name a model version the way openminds.version does
+% normalizeModelVersion - Name a model version the way getModelVersion does
 %
-%   Formats a model version as openminds.version does, e.g. "v3.0".
-%   getSingleton compares ModelVersion against openminds.version, so the
-%   stored value must use the same format. The selected version is
-%   formatted here rather than read back from openminds.version because
-%   that lookup caches its result for one second and may still return the
-%   previous version.
+%   Formats a model version as openminds.getModelVersion does, e.g.
+%   "v3.0". getSingleton compares ModelVersion against
+%   openminds.getModelVersion, so the stored value must use the same
+%   format.
 
     versionNumber = openminds.internal.utility.VersionNumber(modelVersion);
     versionNumber.Format = "vX.Y";
