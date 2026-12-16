@@ -28,17 +28,24 @@ function baseIRI = BaseIRI(version)
 %   See also: openminds.getModelVersion
 
     arguments
-        version (1,1) openminds.internal.utility.VersionNumber ...
-            {openminds.mustBeValidModelVersion(version)} = missing
+        % Untyped, so that the default is not converted to a VersionNumber
+        % on every call. This function runs several times per controlled
+        % term.
+        version = missing
     end
 
-    if ismissing(version)
+    % Only the major version decides the namespace, so a given version is
+    % not checked against the installed model versions.
+    if isscalar(version) && ismissing(version)
         version = openminds.getModelVersion("VersionNumber");
+    elseif ~isa(version, "openminds.internal.utility.VersionNumber")
+        version = openminds.internal.utility.VersionNumber(version);
     end
 
-    if version <= 3
+    % "latest" has major version 255.
+    if version.Major <= 3
         baseIRI = "https://openminds.ebrains.eu";
-    elseif version >= 4
+    else
         baseIRI = "https://openminds.om-i.org";
     end
 end
