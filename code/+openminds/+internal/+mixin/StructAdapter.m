@@ -305,19 +305,56 @@ classdef StructAdapter < handle & matlab.mixin.SetGet
         
         function propertyNames = initializePropertyNames(obj)
         %initializePropertyNames Build the cached list of property names
-            obj.PropertyNames_ = cell({''}); % Set to non-empty
-            obj.updatePropertyNames()
-            
-            if nargout
-                propertyNames = obj.PropertyNames_;
-            end
+            obj.PropertyNames_ = obj.listPropertyNames();
+            propertyNames = obj.PropertyNames_;
         end
 
         function updatePropertyNames(obj)
         %updatePropertyNames Update the list of cached property names
+        %
+        %   The list is built on first use, so an object whose list has
+        %   not been built yet is left as it is.
             if isempty(obj.PropertyNames_); return; end
-            
+            obj.PropertyNames_ = obj.listPropertyNames();
+        end
+
+        function propertyNames = listPropertyNames(obj)
+        %listPropertyNames Names of the properties to include, by the options
+        %
+        %   With every option at its default the list depends only on the
+        %   class, and it is kept per class for the session: building it
+        %   from the metaclass takes longer than creating an instance, and
+        %   reading a collection creates thousands of instances. A class
+        %   is redefined when another model version is selected, so a kept
+        %   list is used only while its class definition is the one in use.
+
+            persistent namesByClass
+            if isempty(namesByClass)
+                namesByClass = containers.Map('KeyType', 'char', 'ValueType', 'any');
+            end
+
             mc = metaclass(obj);
+
+            if obj.IncludeHidden || obj.IncludeTransient ...
+                    || obj.IncludeDependent || obj.IncludePrivate
+                propertyNames = obj.selectPropertyNames(mc);
+                return
+            end
+
+            if isKey(namesByClass, mc.Name)
+                entry = namesByClass(mc.Name);
+                if isvalid(entry.MetaClass) && entry.MetaClass == mc
+                    propertyNames = entry.Names;
+                    return
+                end
+            end
+
+            propertyNames = obj.selectPropertyNames(mc);
+            namesByClass(mc.Name) = struct('MetaClass', mc, 'Names', {propertyNames});
+        end
+
+        function propertyNames = selectPropertyNames(obj, mc)
+        %selectPropertyNames Select the property names of a class by the options
             classPropertyList = mc.PropertyList;
 
             % Get all property names
@@ -356,7 +393,7 @@ classdef StructAdapter < handle & matlab.mixin.SetGet
                 keep(isPrivate) = false;
             end
 
-            obj.PropertyNames_ = propertyNames(keep);
+            propertyNames = propertyNames(keep);
         end
     end
     

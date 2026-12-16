@@ -85,6 +85,25 @@ classdef SelectModelVersionTest < matlab.unittest.TestCase
             testCase.verifyFalse(ismember("AnatomicalAtlas", typesInMemory()), ...
                 'The previous version''s Types enumeration must not stay in memory.')
         end
+
+        function testPropertyNamesFollowTheSelectedVersion(testCase)
+        % The names of the properties an instance writes are kept per
+        % class. Consortium has the property memberships in v5.0 and not
+        % in v3.0, and the names kept for v5.0 must not be used after a
+        % switch to v3.0. The instance is not held across the switch, as
+        % holding it would keep the v5.0 class.
+
+            import ommtest.helper.ModelVersionFixture
+
+            testCase.applyFixture(ModelVersionFixture("v5.0"))
+            testCase.assertTrue(ismember("memberships", ...
+                string(openminds.core.Consortium().PropertyNames)))
+
+            testCase.applyFixture(ModelVersionFixture("v3.0"))
+
+            testCase.verifyFalse(ismember("memberships", ...
+                string(openminds.core.Consortium().PropertyNames)))
+        end
     end
 end
 
