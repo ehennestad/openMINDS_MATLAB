@@ -33,6 +33,17 @@ classdef ControlledInstanceTest < matlab.unittest.TestCase
                 'Apostrophes inside values must not be doubled by the reader.')
         end
 
+        function testInstanceIRIOfATypeWithoutLibraryInstancesIsNotFound(testCase)
+        % Parcellation entity versions in the library link to colors by
+        % IRIs such as instances/singleColor/#FF00FF. The library holds no
+        % SingleColor instances, and the lookup reports the instance as
+        % not found, as for a name the library lacks.
+            IRI = "https://openminds.om-i.org/instances/singleColor/#FF00FF";
+
+            testCase.verifyError(@() openminds.instanceFromIRI(IRI), ...
+                'openMINDS:HasControlledInstance:UnknownInstanceName')
+        end
+
         function testResolvedInstanceCarriesFileContent(testCase)
         % Resolving a controlled instance IRI populates the instance from
         % the library file, keeping the identifier and enriching values.
