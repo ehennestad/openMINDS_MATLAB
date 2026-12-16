@@ -7,6 +7,22 @@ classdef SelectModelVersionTest < matlab.unittest.TestCase
 %   keeps across a switch pins the classes of the previous version.
 
     methods (Test)
+        function testTwoVersionsOnThePathIsAnError(testCase)
+        % Types have the same class names in every version, so with two
+        % versions on the path it depends on path order which one a name
+        % resolves to.
+            testCase.applyFixture(ommtest.helper.ModelVersionFixture("v5.0"))
+
+            otherVersionFolders = genpath(fullfile( ...
+                openminds.internal.constants.Paths.GeneratedFolder, "v3.0"));
+            addpath(otherVersionFolders, "-end")
+            testCase.addTeardown(@rmpath, otherVersionFolders)
+
+            testCase.verifyError( ...
+                @() openminds.internal.getSelectedModelVersion(true), ...
+                "openMINDS:MultipleModelVersionsOnPath")
+        end
+
         function testGetModelVersionReturnsTheSelectedVersionAsString(testCase)
             testCase.applyFixture(ommtest.helper.ModelVersionFixture("v3.0"))
 
