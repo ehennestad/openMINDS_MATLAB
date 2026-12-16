@@ -24,6 +24,9 @@ classdef LinkWiringVisitor < openminds.base.Visitor
 %   of another type, in the document or in the library, is left as it is
 %   and recorded in DisallowedLinks.
 %
+%   An embedded value written as a link, {"@id": ...}, is left as the
+%   reference it was read as and recorded in LinksInEmbeddedProperties.
+%
 %   See also openminds.base.Deserializer
 
     properties (SetAccess = private)
@@ -42,6 +45,11 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         % the assignment raised an error. The property keeps the value it
         % had before wiring. Listed like DisallowedLinks.
         UnwritableLinks = struct('Identifier', {}, 'Reason', {})
+
+        % Links written where a property holds an embedded value. Such a
+        % value is kept as a reference with the link's identifier, so the
+        % instance lacks the embedded value. Listed like DisallowedLinks.
+        LinksInEmbeddedProperties = struct('Identifier', {}, 'Reason', {})
     end
 
     properties (Access = private)
@@ -88,7 +96,7 @@ classdef LinkWiringVisitor < openminds.base.Visitor
             end
         end
 
-        function children = doForEmbeddedEdge(obj, ~, ~, children)
+        function children = doForEmbeddedEdge(obj, parentNode, propertyName, children)
         % An embedded instance belongs to the node that holds it, so its
         % edges are expanded without visiting it. A visit would match it
         % with other instances by identifier: an embedded value written
@@ -98,7 +106,14 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         % The embedded instance can still hold stubs of its own.
 
             for i = 1:numel(children)
-                obj.expandEdges(children{i});
+                if children{i}.isReference()
+                    obj.addLinkReason("LinksInEmbeddedProperties", sprintf( ...
+                        "the property ""%s"" of %s holds an embedded value, " + ...
+                        "but the data links to ""%s""", ...
+                        propertyName, class(parentNode), children{i}.id))
+                else
+                    obj.expandEdges(children{i});
+                end
             end
         end
 
@@ -258,8 +273,8 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         function addLinkReason(obj, listName, reason)
         % addLinkReason - Add a reason to a list of links under the current document node
         %
-        %   listName is "DisallowedLinks", "UnresolvedLinks" or
-        %   "UnwritableLinks". A list has
+        %   listName is "DisallowedLinks", "UnresolvedLinks",
+        %   "UnwritableLinks" or "LinksInEmbeddedProperties". A list has
         %   one entry per document node, so the reasons of several links
         %   held by one node are joined.
 
