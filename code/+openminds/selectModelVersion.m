@@ -30,7 +30,7 @@ function selectModelVersion(versionNumber)
 %   % Load the latest version using version number
 %   selectModelVersion("latest");
 %
-% See also: addpath, rmpath
+% See also: openminds.getModelVersion
 
 % Author: Eivind Hennestad
 % Created: 2023-08-08
@@ -69,6 +69,7 @@ function selectModelVersion(versionNumber)
     % Add the selected version. One folder holds its types, mixedtypes,
     % enumerations and the controlled term base class generated for it.
     addpath(genpath( fullfile(generatedFolder, versionAsString) ))
+    openminds.internal.getSelectedModelVersion(true);
 
     % MATLAB reads the classes of the selected version only once nothing
     % holds those of the previous one. The type registry holds enumeration

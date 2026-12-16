@@ -37,7 +37,7 @@ function baseIRI = BaseIRI(version)
     % Only the major version decides the namespace, so a given version is
     % not checked against the installed model versions.
     if isscalar(version) && ismissing(version)
-        version = openminds.getModelVersion("VersionNumber");
+        version = openminds.internal.getSelectedModelVersion();
     elseif ~isa(version, "openminds.internal.utility.VersionNumber")
         version = openminds.internal.utility.VersionNumber(version);
     end

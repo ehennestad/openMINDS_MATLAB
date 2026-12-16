@@ -68,7 +68,7 @@ function singletonObject = getSingleton(folderPath, options)
     SINGLETON_NAME = InstanceLibrary.SINGLETON_NAME;
     singletonObject = getappdata(0, SINGLETON_NAME);
 
-    currentModelVersion = openminds.version();
+    currentModelVersion = openminds.getModelVersion();
 
     if ~isempty(singletonObject) && isvalid(singletonObject)
         % Replaced when another location is asked for, when the table was
