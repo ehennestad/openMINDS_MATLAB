@@ -1,0 +1,291 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/alert",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A temporary state of an organism in which it can quickly perceive and act.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "alert",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/alive",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that is not dead.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "alive",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/anaesthetized",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A temporary state of an organism induced by anaestetic substances that cause the reduction or loss of pain sensation with or without loss of consciousness.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anaesthetized",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/asleep",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A periodic, readily reversible state of an organism with reduced awareness and typically lower metabolic activity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "asleep",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/awake",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A temporary state of an organism in which it is fully alert and aware.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "awake",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/comatose",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A deep state of prolonged unconsciousness in which the organism cannot be awakened (temporarily or terminally), is unresponsive and typically displays depressed cerebral activity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "comatose",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/control",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that is part of a study and does not receive the treatment being tested.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "control",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/deceased",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that is no longer living.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "deceased",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "dead"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/drugged",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A temporary state of an organism in which it is under the influence of a sedative, narcotic or any other typye of drug.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "drugged",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "dosed",
+      "drug treated"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/freelyMoving",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that can move easily, without any obstacles or resistance.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "freely moving",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/hasImplantedDevice",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A typically chronic state of an organism after surgical implantation of a device (e.g., an electrode, a pacemaker) to measure or stimulate bodily functions.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "has implanted device",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/hasInsertedDevice",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A typically temporary state of an organism during which a device (e.g., an electrode) is inserted to measure or stimulate bodily functions.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "has inserted device",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/headRestrained",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that has been restrained on the head causing e.g., decreased motion range and/or increased resistance in movement.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "head restrained",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "head fixed",
+      "head-fixed",
+      "head-restrained"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/knockin",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that underwent a targeted insertation of foreign genetic material in the existing genetic material (i.e. a gene).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "knockin",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/knockout",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that underwent a targeted excision or silencing/inactivation of existing genetic material (i.e. a gene).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "knockout",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/postoperative",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A temporary state of an organism in the time period that immediately follows a surgical procedure.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "postoperative",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/preoperative",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A temporary state of an organism in the time period between the decision to have surgery and the beginning of the surgical procedure.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "preoperative",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/restrained",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "An organism that has been restrained in any way causing e.g., decreased motion range and/or increased resistance in movement.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "restrained",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/treated",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A subject that is in a permanently or temporarily altered state compared to its natural state following some kind of treatment.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "treated",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/subjectAttribute/untreated",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SubjectAttribute",
+    "definition": "A subject in its natural state which has not been exposed to any kind of state-altering treatment.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "untreated",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

@@ -1,0 +1,783 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_anteriorSegementOfArcuateFasciculus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Arcuate_Anterior_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Arcuate_Anterior_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_arcuateFasciculus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_anteriorSegementOfArcuateFasciculus"
+    },
+    "lookupLabel": "DWMA_2018_anteriorSegementOfArcuateFasciculus",
+    "name": "anterior segment of arcuate fasciculus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_corticospinalTract",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/CorticoSpinalTract_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/CorticoSpinalTract_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_deepWhiteMatter"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_corticospinalTract"
+    },
+    "lookupLabel": "DWMA_2018_corticospinalTract",
+    "name": "corticospinal tract",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_directSegementOfArcuateFasciculus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Arcuate_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Arcuate_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_arcuateFasciculus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_directSegementOfArcuateFasciculus"
+    },
+    "lookupLabel": "DWMA_2018_directSegementOfArcuateFasciculus",
+    "name": "direct segment of arcuate fasciculus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_fornix",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Fornix_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Fornix_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_deepWhiteMatter"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_fornix"
+    },
+    "lookupLabel": "DWMA_2018_fornix",
+    "name": "fornix",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_inferiorFronto-occipitalFasciculus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/InferiorFrontoOccipital_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/InferiorFrontoOccipital_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_deepWhiteMatter"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_inferiorFronto-occipitalFasciculus"
+    },
+    "lookupLabel": "DWMA_2018_inferiorFronto-occipitalFasciculus",
+    "name": "inferior fronto-occipital fasciculus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_inferiorLongitudinalFasciculus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/InferiorLongitudinal_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/InferiorLongitudinal_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_deepWhiteMatter"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_inferiorLongitudinalFasciculus"
+    },
+    "lookupLabel": "DWMA_2018_inferiorLongitudinalFasciculus",
+    "name": "inferior longitudinal fasciculus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_longCingulateFibres",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Cingulum_Long_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Cingulum_Long_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_cingulum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_longCingulateFibres"
+    },
+    "lookupLabel": "DWMA_2018_longCingulateFibres",
+    "name": "long cingulate fibres",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_posteriorSegementOfArcuateFasciculus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Arcuate_Posterior_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Arcuate_Posterior_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_arcuateFasciculus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_posteriorSegementOfArcuateFasciculus"
+    },
+    "lookupLabel": "DWMA_2018_posteriorSegementOfArcuateFasciculus",
+    "name": "posterior segment of arcuate fasciculus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_shortCingulateFibres",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Cingulum_Short_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Cingulum_Short_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_cingulum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_shortCingulateFibres"
+    },
+    "lookupLabel": "DWMA_2018_shortCingulateFibres",
+    "name": "short cingulate fibres",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_temporalCingulateFibres",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Cingulum_Temporal_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Cingulum_Temporal_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_cingulum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_temporalCingulateFibres"
+    },
+    "lookupLabel": "DWMA_2018_temporalCingulateFibres",
+    "name": "temporal cingulate fibres",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/DWMA_2018_uncinateFasciculus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/left-hemisphere/Probability_Maps/Uncinate_Left.nii.gz"
+        },
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": {
+          "@id": "https://object.cscs.ch/v1/AUTH_227176556f3c4bb38df9feea4b91200c/hbp-d000339_DeepWhiteMatterBundles_DWM_pub/version2018/right-hemisphere/Probability_Maps/Uncinate_Right.nii.gz"
+        },
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_deepWhiteMatter"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/DWMA_uncinateFasciculus"
+    },
+    "lookupLabel": "DWMA_2018_uncinateFasciculus",
+    "name": "uncinate fasciculus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "2018",
+    "versionInnovation": null
+  }
+]

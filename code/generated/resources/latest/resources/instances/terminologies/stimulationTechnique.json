@@ -1,0 +1,299 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/GestaltVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "Gestalt visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/abstractImageVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "In an 'abstract image visual stimulation' a subject is visually stimulated with a static image that does not show a natural scene but reduced information or forms (e.g., colored symbols or outlines of faces).",
+    "description": null,
+    "name": "abstract image visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/checkerboardVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "Stimulation technique that uses a checkerboard as visual stimulus.",
+    "description": null,
+    "name": "checkerboard visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "checker board stimulation",
+      "checker board visual stimulation",
+      "checker-board stimulation",
+      "checker-board visual stimulation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/currentStepStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "Current step stimulation is a technique in which an amount of current is applied in predefined steps, whilst measuring changes in neural/muscular activity.",
+    "description": null,
+    "name": "current step stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/driftingGratingVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "drifting grating visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/electricalStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "A technique used to elicit a reaction by an electrical stimulus.",
+    "description": null,
+    "name": "electrical stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/188"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0739699",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/figure-groundVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "figure-ground visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/microstimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "microstimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/naturalImageVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "In a 'natural image visual stimulation' a subject is visually stimulated with a static image that shows a natural scene (e.g., landscape or a person).",
+    "description": null,
+    "name": "natural image visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/naturalSoundAuditoryStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "natural sound auditory stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/optogeneticStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "Using light of a particular wavelength, 'optogenetic stimulation' increases or inhibits the activity of neuron populations that express (typically due to genetic manipulation) light-sensitive ion channels, pumps or enzymes.",
+    "description": null,
+    "name": "optogenetic stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/photonStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "photon stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/randomDotMotionStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "In a 'random dot motion stimulation' a subject is visually stimulated with a video where simulated randomly distributed dot(s) are re-positioned at a new random location with each video frame [[Newsome & Paré, 1988](https://doi.org/10.1523/jneurosci.08-06-02201.1988).",
+    "description": null,
+    "name": "random dot motion stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "random dot visual stimulation",
+      "random dot visual stimulation technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/singlePulseElectricalStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "A 'single pulse electrical stimulation' is a cortical stimulation technique typically used in the field of epilepsy surgery.",
+    "description": null,
+    "name": "single pulse electrical stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SPES"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/staticGratingVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "static grating visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/subliminalStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "'Subliminal stimulation' is a technique providing any sensory stimuli below an individual's threshold for conscious perception (adapted from [wikipedia](https://en.wikipedia.org/wiki/Subliminal_stimuli))",
+    "description": null,
+    "name": "subliminal stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/subliminalVisualStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "Stimulation technique that is providing visual stimuli below an indivdual's threshold for conscious perception [adapted from [wikipedia](https://en.wikipedia.org/wiki/Subliminal_stimuli)]",
+    "description": null,
+    "name": "subliminal visual stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/transcranialMagneticStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": null,
+    "description": null,
+    "name": "transcranial magnetic stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/stimulationTechnique/whiskerStimulation",
+    "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+    "definition": "'Whisker stimulation' comprises all stimulation techniques in which a single whisker or a group of whiskers is deflected in repeatable manner.",
+    "description": null,
+    "name": "whisker stimulation",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

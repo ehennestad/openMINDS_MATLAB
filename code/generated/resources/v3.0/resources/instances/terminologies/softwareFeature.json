@@ -1,0 +1,470 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/3DGeometryDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "3D geometry data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q189177",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/3DScalarDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "3D scalar data types",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/3DVectorDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "3D vector data types",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/applicationProgrammingInterface",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": "A set of rules and protocols that allows different software applications to communicate with each other, enabling them to access specific functions or data.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "application programming interface",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q165194",
+    "synonym": [
+      "API"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/augmentedReality",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "augmented reality",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q254183",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/commandLineInterface",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": "A text-based system that enables users to interact with a computer or software by entering commands, allowing them to perform specific tasks or operations.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "command line interface",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q189053",
+    "synonym": [
+      "CLI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/control",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "control",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q29017603",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/dataAcquisition",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data acquisition",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/dataProcessing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data processing",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q6661985",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/desktopEnvironment",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "desktop environment",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q56155",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/graphDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "graph data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q2479726",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/graphicalUserInterface",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": "A visual system that enables users to interact with a computer or software through graphical elements like windows, icons, and menus, allowing them to perform specific tasks or operations.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "graphical user interface",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q782543",
+    "synonym": [
+      "GUI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/heterogeneousArchitecture",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "heterogeneous architecture",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q17111997",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/interactiveAnalysis",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "interactive analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/matrixDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matrix data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q44337",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/metadataDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "metadata data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q180160",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/mobileDevice",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "mobile device",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q5082128",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/modelling",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "modelling",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q1116876",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/parallelProgramming",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "parallel programming",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q232661",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/performanceMeasurement",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "performance measurement",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q1771949",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/positionalDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "positional data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q1477538",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/presentationVisualisation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "presentation visualisation",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q451553",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/profiling",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "profiling",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q1138496",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/provenance",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "provenance",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q30105403",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/rasterImageDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "raster image data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q182270",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/scriptingInterface",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "scripting interface",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/simulation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "simulation",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q925667",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/statisticalDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "statistical data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q7604387",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/tensorDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tensor data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q188524",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/tiledDisplayWall",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tiled display wall",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/timeSeriesDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "time series data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q186588",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/vectorImageDataTypes",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "vector image data types",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q170130",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/softwareFeature/virtualReality",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SoftwareFeature",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "virtual reality",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q170519",
+    "synonym": null
+  }
+]

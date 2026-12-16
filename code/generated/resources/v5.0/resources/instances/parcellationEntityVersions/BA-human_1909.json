@@ -1,0 +1,2652 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA1",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 1",
+      "human Brodmann area 1",
+      "human Brodmann's area 1",
+      "humanBA1"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA1"
+    },
+    "lookupLabel": "BA-human_1909_BA1",
+    "name": "Brodmann area 1",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006099",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA10",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA10",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 10",
+      "human Brodmann area 10",
+      "human Brodmann's area 10",
+      "humanBA10"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA10"
+    },
+    "lookupLabel": "BA-human_1909_BA10",
+    "name": "Brodmann area 10",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013541",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA11",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA11",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 11",
+      "human Brodmann area 11",
+      "human Brodmann's area 11",
+      "humanBA11"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA11"
+    },
+    "lookupLabel": "BA-human_1909_BA11",
+    "name": "Brodmann area 11",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013528",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA12",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA12",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 12",
+      "human Brodmann area 12",
+      "human Brodmann's area 12",
+      "humanBA12"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA12"
+    },
+    "lookupLabel": "BA-human_1909_BA12",
+    "name": "Brodmann area 12",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013543",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA13",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA13",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 13",
+      "human Brodmann area 13",
+      "human Brodmann's area 13",
+      "humanBA13"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA13"
+    },
+    "lookupLabel": "BA-human_1909_BA13",
+    "name": "Brodmann area 13",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013544",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA14",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA14",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 14",
+      "human Brodmann area 14",
+      "human Brodmann's area 14",
+      "humanBA14"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA14"
+    },
+    "lookupLabel": "BA-human_1909_BA14",
+    "name": "Brodmann area 14",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013545",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA15",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA15",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 15",
+      "human Brodmann area 15",
+      "human Brodmann's area 15",
+      "humanBA15"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA15"
+    },
+    "lookupLabel": "BA-human_1909_BA15",
+    "name": "Brodmann area 15",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013546",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA16",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA16",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 16",
+      "human Brodmann area 16",
+      "human Brodmann's area 16",
+      "humanBA16"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA16"
+    },
+    "lookupLabel": "BA-human_1909_BA16",
+    "name": "Brodmann area 16",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013547",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA17",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA17",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 17",
+      "human Brodmann area 17",
+      "human Brodmann's area 17",
+      "humanBA17"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA17"
+    },
+    "lookupLabel": "BA-human_1909_BA17",
+    "name": "Brodmann area 17",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0002436",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA18",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA18",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 18",
+      "human Brodmann area 18",
+      "human Brodmann's area 18",
+      "humanBA18"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA18"
+    },
+    "lookupLabel": "BA-human_1909_BA18",
+    "name": "Brodmann area 18",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006473",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA19",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA19",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 19",
+      "human Brodmann area 19",
+      "human Brodmann's area 19",
+      "humanBA19"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA19"
+    },
+    "lookupLabel": "BA-human_1909_BA19",
+    "name": "Brodmann area 19",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013550",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA2",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 2",
+      "human Brodmann area 2",
+      "human Brodmann's area 2",
+      "humanBA2"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA2"
+    },
+    "lookupLabel": "BA-human_1909_BA2",
+    "name": "Brodmann area 2",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013533",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA20",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA20",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 20",
+      "human Brodmann area 20",
+      "human Brodmann's area 20",
+      "humanBA20"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA20"
+    },
+    "lookupLabel": "BA-human_1909_BA20",
+    "name": "Brodmann area 20",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013551",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA21",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA21",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 21",
+      "human Brodmann area 21",
+      "human Brodmann's area 21",
+      "humanBA21"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA21"
+    },
+    "lookupLabel": "BA-human_1909_BA21",
+    "name": "Brodmann area 21",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013552",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA22",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA22",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 22",
+      "human Brodmann area 22",
+      "human Brodmann's area 22",
+      "humanBA22"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA22"
+    },
+    "lookupLabel": "BA-human_1909_BA22",
+    "name": "Brodmann area 22",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013553",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA23",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA23",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 23",
+      "human Brodmann area 23",
+      "human Brodmann's area 23",
+      "humanBA23"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA23"
+    },
+    "lookupLabel": "BA-human_1909_BA23",
+    "name": "Brodmann area 23",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013554",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA24",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA24",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 24",
+      "human Brodmann area 24",
+      "human Brodmann's area 24",
+      "humanBA24"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA24"
+    },
+    "lookupLabel": "BA-human_1909_BA24",
+    "name": "Brodmann area 24",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006101",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA25",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA25",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 25",
+      "human Brodmann area 25",
+      "human Brodmann's area 25",
+      "humanBA25"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA25"
+    },
+    "lookupLabel": "BA-human_1909_BA25",
+    "name": "Brodmann area 25",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013556",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA26",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA26",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 26",
+      "human Brodmann area 26",
+      "human Brodmann's area 26",
+      "humanBA26"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA26"
+    },
+    "lookupLabel": "BA-human_1909_BA26",
+    "name": "Brodmann area 26",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0004718",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA27",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA27",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 27",
+      "human Brodmann area 27",
+      "human Brodmann's area 27",
+      "humanBA27"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA27"
+    },
+    "lookupLabel": "BA-human_1909_BA27",
+    "name": "Brodmann area 27",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013558",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA28",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA28",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 28",
+      "human Brodmann area 28",
+      "human Brodmann's area 28",
+      "humanBA28"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA28"
+    },
+    "lookupLabel": "BA-human_1909_BA28",
+    "name": "Brodmann area 28",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013559",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA29",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA29",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 29",
+      "human Brodmann area 29",
+      "human Brodmann's area 29",
+      "humanBA29"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA29"
+    },
+    "lookupLabel": "BA-human_1909_BA29",
+    "name": "Brodmann area 29",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0004717",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA3",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA3",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 3",
+      "human Brodmann area 3",
+      "human Brodmann's area 3",
+      "humanBA3"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA3"
+    },
+    "lookupLabel": "BA-human_1909_BA3",
+    "name": "Brodmann area 3",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006100",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA30",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA30",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 30",
+      "human Brodmann area 30",
+      "human Brodmann's area 30",
+      "humanBA30"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA30"
+    },
+    "lookupLabel": "BA-human_1909_BA30",
+    "name": "Brodmann area 30",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006474",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA31",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA31",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 31",
+      "human Brodmann area 31",
+      "human Brodmann's area 31",
+      "humanBA31"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA31"
+    },
+    "lookupLabel": "BA-human_1909_BA31",
+    "name": "Brodmann area 31",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006475",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA32",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA32",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 32",
+      "human Brodmann area 32",
+      "human Brodmann's area 32",
+      "humanBA32"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA32"
+    },
+    "lookupLabel": "BA-human_1909_BA32",
+    "name": "Brodmann area 32",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013560",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA33",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA33",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 33",
+      "human Brodmann area 33",
+      "human Brodmann's area 33",
+      "humanBA33"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA33"
+    },
+    "lookupLabel": "BA-human_1909_BA33",
+    "name": "Brodmann area 33",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006476",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA34",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA34",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 34",
+      "human Brodmann area 34",
+      "human Brodmann's area 34",
+      "humanBA34"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA34"
+    },
+    "lookupLabel": "BA-human_1909_BA34",
+    "name": "Brodmann area 34",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006477",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA35",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA35",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 35",
+      "human Brodmann area 35",
+      "human Brodmann's area 35",
+      "humanBA35"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA35"
+    },
+    "lookupLabel": "BA-human_1909_BA35",
+    "name": "Brodmann area 35",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006102",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA36",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA36",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 36",
+      "human Brodmann area 36",
+      "human Brodmann's area 36",
+      "humanBA36"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA36"
+    },
+    "lookupLabel": "BA-human_1909_BA36",
+    "name": "Brodmann area 36",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006104",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA37",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA37",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 37",
+      "human Brodmann area 37",
+      "human Brodmann's area 37",
+      "humanBA37"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA37"
+    },
+    "lookupLabel": "BA-human_1909_BA37",
+    "name": "Brodmann area 37",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006478",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA38",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA38",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 38",
+      "human Brodmann area 38",
+      "human Brodmann's area 38",
+      "humanBA38"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA38"
+    },
+    "lookupLabel": "BA-human_1909_BA38",
+    "name": "Brodmann area 38",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006479",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA39",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA39",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 39",
+      "human Brodmann area 39",
+      "human Brodmann's area 39",
+      "humanBA39"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA39"
+    },
+    "lookupLabel": "BA-human_1909_BA39",
+    "name": "Brodmann area 39",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006480",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA4",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA4",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 4",
+      "human Brodmann area 4",
+      "human Brodmann's area 4",
+      "humanBA4"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA4"
+    },
+    "lookupLabel": "BA-human_1909_BA4",
+    "name": "Brodmann area 4",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013535",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA40",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA40",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 40",
+      "human Brodmann area 40",
+      "human Brodmann's area 40",
+      "humanBA40"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA40"
+    },
+    "lookupLabel": "BA-human_1909_BA40",
+    "name": "Brodmann area 40",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013573",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA41",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA41",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 41",
+      "human Brodmann area 41",
+      "human Brodmann's area 41",
+      "humanBA41"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA41"
+    },
+    "lookupLabel": "BA-human_1909_BA41",
+    "name": "Brodmann area 41",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006095",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA42",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA42",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 42",
+      "human Brodmann area 42",
+      "human Brodmann's area 42",
+      "humanBA42"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA42"
+    },
+    "lookupLabel": "BA-human_1909_BA42",
+    "name": "Brodmann area 42",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006096",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA43",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA43",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 43",
+      "human Brodmann area 43",
+      "human Brodmann's area 43",
+      "humanBA43"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA43"
+    },
+    "lookupLabel": "BA-human_1909_BA43",
+    "name": "Brodmann area 43",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013561",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA44",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA44",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 44",
+      "human Brodmann area 44",
+      "human Brodmann's area 44",
+      "humanBA44"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA44"
+    },
+    "lookupLabel": "BA-human_1909_BA44",
+    "name": "Brodmann area 44",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006481",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA45",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA45",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 45",
+      "human Brodmann area 45",
+      "human Brodmann's area 45",
+      "humanBA45"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA45"
+    },
+    "lookupLabel": "BA-human_1909_BA45",
+    "name": "Brodmann area 45",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006482",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA46",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA46",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 46",
+      "human Brodmann area 46",
+      "human Brodmann's area 46",
+      "humanBA46"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA46"
+    },
+    "lookupLabel": "BA-human_1909_BA46",
+    "name": "Brodmann area 46",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006483",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA47",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA47",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 47",
+      "human Brodmann area 47",
+      "human Brodmann's area 47",
+      "humanBA47"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA47"
+    },
+    "lookupLabel": "BA-human_1909_BA47",
+    "name": "Brodmann area 47",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006484",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA48",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA48",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 48",
+      "human Brodmann area 48",
+      "human Brodmann's area 48",
+      "humanBA48"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA48"
+    },
+    "lookupLabel": "BA-human_1909_BA48",
+    "name": "Brodmann area 48",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006485",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA5",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA5",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 5",
+      "human Brodmann area 5",
+      "human Brodmann's area 5",
+      "humanBA5"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA5"
+    },
+    "lookupLabel": "BA-human_1909_BA5",
+    "name": "Brodmann area 5",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006471",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA52",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA52",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 52",
+      "human Brodmann area 52",
+      "human Brodmann's area 52",
+      "humanBA52"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA52"
+    },
+    "lookupLabel": "BA-human_1909_BA52",
+    "name": "Brodmann area 52",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006486",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA6",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA6",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 6",
+      "human Brodmann area 6",
+      "human Brodmann's area 6",
+      "humanBA6"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA6"
+    },
+    "lookupLabel": "BA-human_1909_BA6",
+    "name": "Brodmann area 6",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006472",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA7",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA7",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 7",
+      "human Brodmann area 7",
+      "human Brodmann's area 7",
+      "humanBA7"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA7"
+    },
+    "lookupLabel": "BA-human_1909_BA7",
+    "name": "Brodmann area 7",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013538",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA8",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA8",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 8",
+      "human Brodmann area 8",
+      "human Brodmann's area 8",
+      "humanBA8"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA8"
+    },
+    "lookupLabel": "BA-human_1909_BA8",
+    "name": "Brodmann area 8",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013539",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA8a",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA8a",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 8a",
+      "human Brodmann area 8a",
+      "human Brodmann's area 8a",
+      "humanBA8a"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA8a"
+    },
+    "lookupLabel": "BA-human_1909_BA8a",
+    "name": "Brodmann area 8a",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013562",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/BA-human_1909_BA9",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": "BA9",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Brodmann's area 9",
+      "human Brodmann area 9",
+      "human Brodmann's area 9",
+      "humanBA9"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/asserted"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          },
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_cerebralCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/BA-human_BA9"
+    },
+    "lookupLabel": "BA-human_1909_BA9",
+    "name": "Brodmann area 9",
+    "ontologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013540",
+    "relationAssessment": null,
+    "versionIdentifier": "1909",
+    "versionInnovation": null
+  }
+]

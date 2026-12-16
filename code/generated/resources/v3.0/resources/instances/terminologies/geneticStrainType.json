@@ -1,0 +1,111 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/conditionalKnockinReady",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "conditional knockin ready",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "conditional knock-in ready"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/conditionalKnockoutReady",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "conditional knockout ready",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "conditional knock-out ready"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/conditionalReady",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "conditional ready",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/knockin",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "knockin",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "knock-in"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/knockout",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "knockout",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "knock-out"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/transgenic",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "transgenic",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/geneticStrainType/wildtype",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/GeneticStrainType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "wildtype",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "wild type",
+      "wild-type"
+    ]
+  }
+]

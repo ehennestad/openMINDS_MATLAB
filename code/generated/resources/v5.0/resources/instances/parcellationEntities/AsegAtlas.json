@@ -1,0 +1,346 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_accumbensArea",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_accumbensArea",
+    "name": "accumbens area",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/nucleusAccumbens"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_amygdala",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_amygdala",
+    "name": "amygdala",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/amygdala"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_brainStem",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_brainStem",
+    "name": "brain stem",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/brainstem"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_caudate",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_caudate",
+    "name": "caudate",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/caudateNucleus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_cerebellumCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_cerebellumCortex",
+    "name": "cerebellum cortex",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/cerebellarCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_cerebellumWhiteMatter",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_cerebellumWhiteMatter",
+    "name": "cerebellum white matter",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/whiteMatterOfCerebellum"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_cerebralCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_cerebralCortex",
+    "name": "cerebral cortex",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/cerebralCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_cerebralWhiteMatter",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_cerebralWhiteMatter",
+    "name": "cerebral white matter",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/cerebralHemisphereWhiteMatter"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_cerebrospinalFluid",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_cerebrospinalFluid",
+    "name": "cerebrospinal fluid",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/cerebrospinalFluid"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_fourthVentricle",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_fourthVentricle",
+    "name": "fourth ventricle",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/fourthVentricle"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_hippocampus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_hippocampus",
+    "name": "hippocampus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/hippocampalFormation"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_inferiorLateralVentricle",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_inferiorLateralVentricle",
+    "name": "inferior lateral ventricle",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/inferiorHornOfTheLateralVentricle"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_lateralVentricle",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_lateralVentricle",
+    "name": "lateral ventricle",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_lesion",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_lesion",
+    "name": "lesion",
+    "ontologyIdentifier": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_pallidum",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_pallidum",
+    "name": "pallidum",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/pallidum"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_putamen",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_putamen",
+    "name": "putamen",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/putamen"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_thalamus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_thalamus",
+    "name": "thalamus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_thirdVentricle",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_thirdVentricle",
+    "name": "third ventricle",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/thirdVentricle"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_unknown",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_unknown",
+    "name": "unknown",
+    "ontologyIdentifier": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_ventralDiencephalon",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_ventralDiencephalon",
+    "name": "ventral diencephalon",
+    "ontologyIdentifier": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AsegAtlas_vessel",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AsegAtlas_vessel",
+    "name": "vessel",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": {
+      "@id": "https://openminds.om-i.org/instances/nervousSystemStructure/vessel"
+    }
+  }
+]

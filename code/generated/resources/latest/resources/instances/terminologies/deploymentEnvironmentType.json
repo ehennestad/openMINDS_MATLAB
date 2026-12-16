@@ -1,0 +1,93 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/deploymentEnvironmentType/development",
+    "@type": "https://openminds.om-i.org/types/DeploymentEnvironmentType",
+    "definition": "A working environment for developers to build, test, and debug new features or changes; usually more flexible and less restricted than other environments.",
+    "description": null,
+    "name": "development",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "dev",
+      "development environment"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/deploymentEnvironmentType/integration",
+    "@type": "https://openminds.om-i.org/types/DeploymentEnvironmentType",
+    "definition": "An environment in which multiple components or services are integrated and tested together to ensure interoperability and to detect issues early.",
+    "description": null,
+    "name": "integration",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "int",
+      "integration environment"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/deploymentEnvironmentType/pre-production",
+    "@type": "https://openminds.om-i.org/types/DeploymentEnvironmentType",
+    "definition": "A near-final environment used to validate releases before moving to production; typically mirrors the production setup closely and is used for final checks.",
+    "description": null,
+    "name": "pre-production",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "pprod",
+      "preprod",
+      "pre-prod",
+      "pre-production environment"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/deploymentEnvironmentType/production",
+    "@type": "https://openminds.om-i.org/types/DeploymentEnvironmentType",
+    "definition": "The live environment where an application is fully deployed and accessed by end users; it requires high stability, performance, and monitoring.",
+    "description": null,
+    "name": "production",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "prod",
+      "production environment"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/deploymentEnvironmentType/staging",
+    "@type": "https://openminds.om-i.org/types/DeploymentEnvironmentType",
+    "definition": "An isolated environment that replicates the production environment for final integration and validation; often used for release candidate testing.",
+    "description": null,
+    "name": "staging",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "staging environment"
+    ]
+  }
+]

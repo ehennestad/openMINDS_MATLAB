@@ -1,0 +1,44 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/tactileStimulusType/texturedSurface",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/TactileStimulusType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "textured surface",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/tactileStimulusType/vibratingObject",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/TactileStimulusType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "vibrating object",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/tactileStimulusType/vibratingSurface",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/TactileStimulusType",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "vibrating surface",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

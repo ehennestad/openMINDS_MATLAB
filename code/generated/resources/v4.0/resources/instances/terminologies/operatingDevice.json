@@ -1,0 +1,114 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/desktop",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "desktop",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q56155",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/embeddedSystem",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "embedded system",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q193040",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/highPerformanceComputer",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-performance computer",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HPC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/mobile",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "mobile",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q5082128",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/neuromorphicComputer",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": "Very-large-scale integration (VLSI) systems containing electronic circuits used to mimic neuro-biological architectures present in the nervous system.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "neuromorphic computer",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q56270917",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/server",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "server",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q64729893",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/supercomputer",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": "A type of computer with a high level of performance as compared to a general-purpose computer. A supercomputer is a type of high-performance computer. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Supercomputer)]",
+    "description": null,
+    "name": "supercomputer",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingDevice/web",
+    "@type": "https://openminds.om-i.org/types/OperatingDevice",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "web",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q6368",
+    "synonym": null
+  }
+]

@@ -1,0 +1,1841 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/4PointsCongruentSetsAlignment",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "4-points congruent sets alignment is a fast and robust alignment technique for 3D point sets without pre-filtering or denoising the data, even if the data are noisy and/or contaminated with outliers ([Aiger et al., 2008](https://doi.org/10.1145/1360612.1360684)).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "4-points congruent sets alignment",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "4-points congruent sets",
+      "4-points congruent sets registration",
+      "4PCS",
+      "4PCS alignment",
+      "4PCS registration"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/BOLDImageProcessing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Image processing technique that outputs a blood oxygenation level dependent (BOLD) signal.",
+    "description": null,
+    "name": "BOLD image processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Blood oxygenation level dependent imaging",
+      "Blood-oxygenation-level dependent imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/GrubbsTest",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The 'Grubbs test' is a statistical test, first published by [Grubbs (1950)](https://doi.org/10.1214/aoms/1177729885), used to detect outliers in univariate data that are assumed to come from a normally distributed population. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Grubbs%27s_test)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Grubbs' test",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "extreme studentized deviate test",
+      "Grubbs test",
+      "maximum normalized residual test"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/HilbertTransform",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A convolution technique for a function u(t) of a real variable with the function h(t) = 1/πt, known as the Cauchy kernel, producing a function of a real variable H(u)(t). [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Hilbert_transform)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Hilbert transform",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/ICABasedDenoisingTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An 'ICA based denoising technique' removes independent components from input data to reduce noise while preserving the features of interest in the data.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ICA based denoising technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ICA based denoising",
+      "ICA based denoising method",
+      "ICA-based denoising",
+      "ICA-based denoising method",
+      "ICA-based denoising technique",
+      "independent component analysis based denoising technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/Isomap",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A manifold learning algorithm used for computing a quasi-isometric, low-dimensional embedding of a set of high-dimensional data points to perform a nonlinear dimensionality reduction. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Isomap)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Isomap",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "isomap"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/MannWhitneyUTest",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The 'Mann–Whitney U test' is a nonparametric test of the null hypothesis that, for randomly selected values X and Y from two populations, the probability of X being greater than Y is equal to the probability of Y being greater than X. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Mann–Whitney U test",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Mann–Whitney–Wilcoxon test",
+      "MWU test",
+      "MWW test",
+      "Wilcoxon rank-sum test",
+      "Wilcoxon–Mann–Whitney test",
+      "WMW test"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/ShapiroWilkTest",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The 'Shapiro–Wilk test' is a statistical test of normality of a complete sample, first described by [Shapiro and Wilk (1965)](https://doi.org/10.1093/biomet/52.3-4.591). [adapted from [wikipedia](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Shapiro-Wilk test",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Shapiro-Wilk normality test"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/SpearmansRankOrderCorrelation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The 'Spearman's rank-order correlation' is the nonparametric version of the Pearson product-moment correlation measuring the strength and direction of association between a set of two ranked variables. [adapted from [Laerd.com](https://statistics.laerd.com/statistical-guides/spearmans-rank-order-correlation-statistical-guide.php)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Spearman's rank-order correlation",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Spearman’s correlation",
+      "Spearman’s correlation test",
+      "Spearman’s rank correlation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/WardClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Ward clustering' is a general agglomerative hierarchical clustering procedure, where the criterion for choosing the pair of clusters to merge at each step is based on the optimal value of an objective function (typically aiming to minimize the total within-cluster variance). [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Ward%27s_method)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Ward clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/activationLikelihoodEstimation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An 'activation likelihood estimation' is a coordinate-based meta-analysis of neuroimaging data that determines the above-chance convergence of activation probabilities between experiments (i.e., not between foci). [adapted from [Eickhoff et al., 2011](https://dx.doi.org/10.1016%2Fj.neuroimage.2011.09.017)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "activation likelihood estimation",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "activation likelihood estimation analysis",
+      "activation likelihood estimation meta-analysis",
+      "ALE",
+      "ALE analysis",
+      "ALE meta-analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/affineImageRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'affine image registration' is a process of bringing a set of images into the same coordinate system using affine transformation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "affine image registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/affineTransformation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An 'affine transformation' is a specific linear transformation using combinations of rotations, translations, reflections, scaling and shearing to map coordinates between two coordinate spaces.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "affine transformation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/analysisOfVariance",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A family of statistical hypothesis testing methods used to determine whether the means of two or more groups differ significantly by comparing the variation between groups with the variation within groups.",
+    "description": null,
+    "name": "analysis of variance",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/OBI_0200201",
+    "synonym": [
+      "ANOVA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/anatomicalDelineationTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anatomical delineation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/averageLinkageClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "average linkage clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/biasFieldCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'bias field correction' is a mathematical technique to remove a corrupting, low frequency signal from magnetic resonance images. This bias field signal is typically caused by inhomogeneities in the magnetic ﬁelds of the magnetic resonance imaging machine.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "bias field correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BFC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/bootstrapAggregating",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A specialized machine learning ensemble meta-algorithm designed to improve the stability and accuracy of machine learning algorithms used in statistical classification and regression. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Bootstrap_aggregating)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "bootstrap aggregating",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "bagging",
+      "bootstrap aggregation",
+      "bagging ensemble learning",
+      "bagging ensemble method",
+      "ensemble learning bagging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/bootstrapping",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "bootstrapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/boundaryBasedRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The term 'boundary-based registration' refers to feature based image registration methods which utilize a boundary which can be identified in the source and target image.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "boundary-based registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BBR"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/cerebralBloodVolumeImageProcessing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Image processing technique that outputs a measure of cerebral blood volume.",
+    "description": null,
+    "name": "cerebral blood volume image processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cbv"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/clusterAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cluster analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/combinedVolumeSurfaceRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The term 'combined volume-surface registration' refers to an image registration framework which utilizes information from the brain surface and the brain volume to perform the registration (cf. [Postelnicu et al. (2009)](https://doi.org/10.1109/TMI.2008.2004426)).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "combined volume–surface registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CVS registration"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/communicationProfiling",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "communication profiling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/conjunctionAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "conjunction analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/connected-componentAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'connected-component analysis' is an algorithmic application of graph theory, where subsets of connected components are uniquely labeled based on a given heuristic. [adapted from: [wikipedia](https://en.wikipedia.org/wiki/Connected-component_labeling)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "connected-component analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CCA",
+      "CCL",
+      "connected-component labeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/connectivityBasedParcellationTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "connectivity based parcellation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/convolution",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "In functional analysis, 'convolution' is a mathematical operation on two functions (f and g) producing a third function (f * g) that expresses how the shape of one is modified by the other. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Convolution)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "convolution",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "convolution technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/correlationAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "correlation analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/covarianceAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "covariance analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/currentSourceDensityAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "current source density analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/cytoarchitectonicMapping",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Cytoarchitectonic mapping' is a delineation technique that defines regional borders based on histological analysis of the cellular composition of the studied tissue.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cytoarchitectonic mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/deepLearning",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "deep learning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/densityMeasurement",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "density measurement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/dictionaryLearning",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Dictionary learning' is a branch of signal processing and machine learning that aims at finding a frame (called dictionary) in which some training data admits a sparse representation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "dictionary learning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "sparse dictionary learning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/diffeomorphicRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Diffeomorphic registration' refers to a suite of algorithms that register or build correspondences between dense coordinate systems in medical imaging by ensuring the solutions are diffeomorphic.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "diffeomorphic registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "diffeomorphic mapping",
+      "large deformation diffeomorphic metric mapping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/dynamicCausalModeling",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An analysis framework for specifying non-linear state-space models in continuous time using stochastic or ordinary differential equations, for fitting them to data and comparing their evidence using Bayesian model comparison.[adapted from [Wikipedia](https://en.wikipedia.org/wiki/Dynamic_causal_modeling)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0103618",
+    "knowledgeSpaceLink": null,
+    "name": "dynamic causal modeling",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0103618",
+    "synonym": [
+      "dynamic causal model",
+      "DCM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/eyeMovementAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Eye movement analysis' refers to a group of techniques used to analyze eye movements from video or images.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "eye movement analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "eye motion analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/generalLinearModeling",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "general linear modeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/geneticCorrelationAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "genetic correlation analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/geneticRiskScore",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A genetic risk score is an estimate of the cumulative contribution of genetic factors to a specific outcome of interest in an individual (Igo et al, 2019).",
+    "description": "[described in: Igo, R. P., Jr, Kinzy, T. G., & Cooke Bailey, J. N. (2019). Genetic Risk Scores. Current protocols in human genetics, 104(1), e95. https://doi.org/10.1002/cphg.95]",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "genetic risk score",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GRS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/globalSignalRegression",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'global signal regression' is a denoising technique where the global signal is removed from the time series of each voxel through linear regression. [adapted from: [Murphy & Fox, 2017](https://dx.doi.org/10.1016%2Fj.neuroimage.2016.11.052)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "global signal regression",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GSR"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/hierarchicalAgglomerativeClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "hierarchical agglomerative clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/hierarchicalClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "hierarchical clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/hierarchicalDivisiveClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "hierarchical divisive clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/imageDistortionCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Image distortion correction' is the general term for any image processing technique correcting optical or perspective aberrations of an image.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "image distortion correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/imageRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An 'image registration' is a process of bringing a set of images into the same coordinate system.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "image registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "spatial registration"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/independentComponentAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "independent component analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ICA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/interSubjectAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "inter-subject analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/interpolation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An 'interpolation' is an analysis technique that delivers estimates for new data points based on a range of a discrete set of known data points.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "interpolation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/intraSubjectAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "intra-subject analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/isometricMapping",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A superclass of distance-preserving transformations between metric spaces, often used to reduce dimensionality of data by embedding one space into another. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Isometry)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "isometric mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "isometry"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/k-meansClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'k-means clustering' is a centroid-based cluster analysis technique that aims to partition n observations into a pre-defined number of k clusters by assigning each observation to the cluster with the nearest mean (centroid).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "k-means clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "k-means",
+      "k-means cluster analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/linearImageRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'linear image registration' is a process of bringing a set of images into the same coordinate system using linear transformation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "linear image registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/linearRegression",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'linear regression' is an analysis approach for modelling the linear relationship between a scalar response and one or more explanatory variables.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "linear regression",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/linearTransformation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'linear transformation' is a linear mathematical function to map coordinates between two different coordinate systems while preserving straight lines.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "linear transformation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/literatureMining",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "literature mining",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/macromolecularTissueVolumeImageProcessing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Magnetic resonance imaging analysis technique that provides a quantitative estimate of the macromolecular tissue volume within the image. [adapted from [Mezer et al., (2013)](https://doi.org/10.1038/nm.3390)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "macromolecular tissue volume image processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "macromolecular tissue volume estimation",
+      "MTV estimation",
+      "MTV image processing"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/magnetizationTransferRatioImageProcessing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "magnetization transfer ratio image processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/magnetizationTransferSaturationImageProcessing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Magnetization transfer estimation method that improves the contrast between white matter, gray matter, and cerebrospinal fluid, as well as the correlation with macromolecular content [adapted from [Longoni et al., (2023)](https://doi.org/10.1177/13524585221137500)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "magnetization transfer saturation image processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "magnetization transfer saturation estimation",
+      "MTsat estimation",
+      "MTsat image processing"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/manifoldLearning",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'manifold learning' refers to a group of machine learning algorithms for non-linear dimensionality reduction of high-dimensionalty data.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "manifold learning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/massUnivariateAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'mass univariate analysis' is the statistical analysis of a massive number of simultaneously measured dependent variables via the performance of univariate hypothesis tests.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "mass univariate analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/maximumLikelihoodEstimation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Maximum likelihood estimation' is a statistical analysis technique that estimates the parameters of an assumed probability distribution for some observed data by maximizing a likelihood function so that, under the assumed statistical model, the observed data is most probable. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Maximum_likelihood_estimation)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "maximum likelihood estimation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MLE",
+      "maximum likelihood estimation technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/maximumProbabilityProjection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "maximum probability projection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/metaAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A statistical analysis technique that quantitatively combines results from multiple independent studies addressing a common research question to estimate an overall effect or investigate patterns across studies.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "meta-analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/metaAnalyticConnectivityModeling",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "meta-analytic connectivity modeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/metadataParsing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "metadata parsing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/modelBasedStimulationArtifactCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The 'model-based stimulation artifact correction' is a model-based analysis technique for removing stimulation artifacts from intracranial electroencephalography signals to uncover the cortico-cortical evoked potentials caused by the stimulation (cf. [Trebaul et al. (2016)](https://doi.org/10.1016/j.jneumeth.2016.03.002)).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "model-based stimulation artifact correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "model-based artifact correction"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/mono-exponentialDecayFitting",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Curve fitting technique that uses a mono-exponential decay function as the underlying model.",
+    "description": null,
+    "name": "mono-exponential decay fitting",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/morphometry",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "morphometry",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "morphometric analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/motionAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Motion analysis' refers to a group of analysis techniques used to measure from video/images the movement and/or position of an object, specimen, or anatomical parts of a specimen over a given period of time.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "motion analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "movement analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/motionCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Motion correction' is the general term for any preprocessing analysis technique used to correct for motion artifacts in imaging time-series.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "motion correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/multi-scaleIndividualComponentClustering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'multi-scale individual component clustering' is a multi-scale, unsupervised cluster analysis technique to group individual, independent components of a single-object/single-subject independent component analysis (ICA) from an object-pool/subject-pool (cf. [Naveau et al, 2012](https://doi.org/10.1007/s12021-012-9145-2)).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multi-scale individual component clustering",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MICCA",
+      "multi-scale individual component cluster algorithm"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/multiVoxelPatternAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'multi-voxel pattern analysis' is considered as a supervised classification problem where a classifier attempts to capture the relationships between spatial patterns of functional magnetic resonance imaging activity and experimental conditions ([Mahmoudi et al., 2012](https://doi.org/10.1155/2012/961257), [Davatzikos et al., 2005](https://doi.org/10.1016/j.neuroimage.2005.08.009)).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multi-voxel pattern analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MVPA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/multipleLinearRegression",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'multiple linear regression' is a linear approach for modelling the relationship between a scalar response and multiple explanatory variables. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Linear_regression)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multiple linear regression",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MLR",
+      "multi-linear regression",
+      "multilinear regression",
+      "multiple regression"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/multivariateAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Any statistical analysis of data where multiple measurements are made on each experimental unit and where the relationships among multivariate measurements and their structure are important. [adapted from [Olkin and Sampson, 2001](https://doi.org/10.1016/B0-08-043076-7/00472-1)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multivariate analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MVA",
+      "multivariate statistics"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/myelinWaterFractionImageProcessing",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "myelin water fraction image processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/nonlinearImageRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'nonlinear image registration' is a process of bringing a set of images into the same coordinate system using nonlinear transformation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nonlinear image registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "non-linear image registration"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/nonlinearTransformation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'nonlinear transformation' is a mathematical function to map coordinates between two different coordinate systems, not preserving straight lines.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nonlinear transformation",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "non-linear transformation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/nonrigidImageRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'nonrigid image registration' is a process of bringing a set of images into the same coordinate system using nonrigid transformation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nonrigid image registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "non-rigid image registration"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/nonrigidMotionCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nonrigid motion correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "non-rigid motion correction"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/nonrigidTransformation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'nonrigid transformation' is a specific linear transformation using combinations of rotations, translations, reflections, scaling, shearing, and perspective projections to map coordinates between two coordinate spaces.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nonrigid transformation",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "non-rigid transformation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/nuisanceRegression",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Nuisance regression' is an image processing technique which seeks to attenuate non-neural BOLD fluctuations from measurable noise sources such as scanner drift and head motion, as well as periodic physiological signals. [adapted from [Hallquist et al. 2013](https://doi.org/10.1016%2Fj.neuroimage.2013.05.116)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nuisance regression",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "NR"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/pathwayAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'pathway analysis' refers to a group of techniques that aim to discover what biological themes, and which biomolecules, are crucial to understand biological pathways of (typically) high-throughput biological data (adapted from [García-Campos et al., 2015](https://doi.org/10.3389/fphys.2015.00383)).",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0778897",
+    "knowledgeSpaceLink": null,
+    "name": "pathway analysis",
+    "preferredOntologyIdentifier": "http://edamontology.org/operation_3928",
+    "synonym": [
+      "biological pathway modelling",
+      "biological pathway prediction",
+      "functional enrichment analysis",
+      "functional pathway analysis",
+      "PA",
+      "pathway comparison",
+      "pathway modelling",
+      "pathway prediction",
+      "pathway simulation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/performanceProfiling",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "performance profiling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/phaseSynchronizationAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'phase synchronization analysis' detects and quantifies synchronization between two time series.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "phase synchronization analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PS analysis",
+      "PSA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/principalComponentAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'principal component analysis' is a statistical technique for reducing the dimensionality of a dataset by linearly transforming the data into a new coordinate system where (most of) the variation in the data can be described with fewer dimensions than the initial data. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Principal_component_analysis)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "principal component analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PCA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/probabilisticAnatomicalParcellationTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "probabilistic anatomical parcellation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/probabilisticDiffusionTractography",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "probabilistic diffusion tractography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/qualitativeAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Qualitative analysis' uses subjective judgment to analyze data based on non-quantifiable information. The resulting data are typically nonnumerical.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "qualitative analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/quantitativeAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "quantitative analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/ratiometry",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Quantitative analysis technique utilizing the ratio of two signals or responses obtained from a sample.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ratiometry",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ratiometric analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/receiveRadiofrequencyFieldMapping",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An MRI analysis technique used to calculate spatial maps of the receive sensitivity of radiofrequency (RF) coils (B₁⁻) from acquired MRI data, enabling the assessment and correction of spatial variations in signal intensity caused by nonuniform RF reception.",
+    "description": null,
+    "name": "receive radiofrequency field mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "B1- mapping",
+      "B1⁻ mapping",
+      "B₁⁻ mapping",
+      "receive RF field mapping",
+      "received radiofrequency field mapping",
+      "received RF field mapping",
+      "receiving radiofrequency field mapping",
+      "receiving RF field mapping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/reconstructionTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'reconstruction technique' is able to re-build, re-assemble, re-create, or re-imagine something by applying (often mathematical) principles to physical evidence.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "reconstruction technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/rigidImageRegistration",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'rigid image registration' is a process of bringing a set of images into the same coordinate system using rigid transformation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "rigid image registration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/rigidMotionCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "rigid motion correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/rigidTransformation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'rigid transformation' is a specific linear transformation using combinations of rotations, translations, and reflections to map coordinates between two coordinate spaces, leaving the object congruent.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "rigid transformation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/seed-basedCorrelationAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "seed-based correlation analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/semanticAnchoring",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "semantic anchoring",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/semiquantitativeAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An analysis technique which constitutes or involves less than quantitative precision.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "semiquantitative analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/signalFilteringTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Signal filtering' is a signal processing technique used to remove or suppress unwanted components or features (e.g., certain frequencies) from a measured signal. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Filter_(signal_processing))]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739623",
+    "knowledgeSpaceLink": null,
+    "name": "signal filtering technique",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/151",
+    "synonym": [
+      "filtering",
+      "signal filtering"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/signalProcessingTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Signal processing' refers to a class of analysis techniques used to improve transmission, storage efficiency and subjective quality as well as to emphasize or detect components of interest in a measured signal. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Signal_processing)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739633",
+    "knowledgeSpaceLink": null,
+    "name": "signal processing technique",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/sigproc",
+    "synonym": [
+      "signal processing"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/sliceTimingCorrection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Slice timing correction' is a preprocessing technique applied to functional magnetic resonance image data in order to correct for temporal offsets between 2D image slices during the data acquisition. [adapted from [Parker and Razlighi, 2019](https://doi.org/10.3389/fnins.2019.00821)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "slice timing correction",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "STC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/spectralPowerAutoSegmentationTechnique",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'spectral power auto-segmentation technique' makes use of the power spectrum along the time axis of individual pixels or voxels in an image to automatically generate a segmentation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "spectral power auto-segmentation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "spectral power image auto-segmentation technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/spikeSorting",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Spike sorting' is a class of techniques used in the analysis of extracellular electrophysiological data to extract the activity of one or more neurons from the background electrical noise by making use of the typical waveforms action potentials (spikes) create in the recorded neuronal signal.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739628",
+    "knowledgeSpaceLink": null,
+    "name": "spike sorting",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "spike sorting technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/stochasticOnlineMatrixFactorization",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Stochastic online matrix factorization' is a matrix-factorization algorithm that scales to input matrices with both huge number of rows and columns [(Mensch et al., 2018)](https://doi.org/10.1109/TSP.2017.2752697).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "stochastic online matrix factorization",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SOMF"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/structuralCovarianceAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "structural covariance analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/supportVectorMachineClassifier",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'support-vector machine classifier' is a supervised machine learning technique that analyzes data for classification.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "support-vector machine classifier",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "support-vector machine",
+      "support-vector machine learning",
+      "SVC",
+      "SVM",
+      "SVM classifier",
+      "SVM learning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/supportVectorMachineRegression",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'Support-Vector Regression Algorithm' is a supervised machine learning technique used to estimate the relationship between a dependent and a number of independent variables.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "support-vector regression algorithm",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "support vector regression",
+      "support vector regression algorithm",
+      "support-vector regression",
+      "SVR",
+      "SVR algorithm"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/surfaceProjection",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "surface projection",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "surface texture projection"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/temporalFiltering",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "'Temporal filtering' is a functional image signal processing technique that aims to remove or attenuate frequencies that vary along the time axis of the raw signal. [adapted from [Wikibooks](https://en.wikibooks.org/wiki/Neuroimaging_Data_Processing/Processing/Steps/Temporal_Filtering)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "temporal filtering",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "temporal filtering technique",
+      "temporal image filtering",
+      "temporal image filtering technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/tractography",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tractography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/transformation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "A 'transformation' is a mathematical function to map coordinates between two different coordinate systems.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "transformation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/transmitRadiofrequencyFieldMapping",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "An MRI analysis technique used to calculate spatial maps of the transmitted radiofrequency magnetic field (B₁⁺) from acquired MRI data, enabling the assessment and correction of spatial variations in excitation flip angles.",
+    "description": null,
+    "name": "transmit radiofrequency field mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "B1+ mapping",
+      "B1⁺ mapping",
+      "B₁⁺ mapping",
+      "transmit RF field mapping",
+      "transmitted radiofrequency field mapping",
+      "transmitted RF field mapping",
+      "transmitting radiofrequency field mapping",
+      "transmitting RF field mapping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/univariateAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "Any statistical analysis that is carried out on only one (dependent) variable of the data to summarize or describe that variable. [adapted from [Dandilands, 2014](https://doi.org/10.1007/978-94-007-0753-5_3108)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "univariate analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "univariate statistics"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/videoAnnotation",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "video annotation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/voxel-basedMorphometry",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "voxel-based morphometry",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/analysisTechnique/zScoreAnalysis",
+    "@type": "https://openminds.om-i.org/types/AnalysisTechnique",
+    "definition": "The 'z-score analysis' is a statistical normalization technique where the z-score is calculated by subtracting the population mean from an individual raw score (observed data point) and dividing the difference by the population standard deviation. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Standard_score)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "z-score analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "standard score analysis"
+    ]
+  }
+]

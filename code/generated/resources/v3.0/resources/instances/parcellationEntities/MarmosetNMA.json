@@ -1,0 +1,3316 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_agranularInsularCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AI",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_agranularInsularCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_agranularInsularCortex",
+    "name": "agranular insular cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_amygdalopiriformTransitionArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "APir",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateropallialPart"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_amygdalopiriformTransitionArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_amygdalopiriformTransitionArea",
+    "name": "amygdalopiriform transition area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_anteriorCingulateCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "ACC",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_anteriorCingulateCortex",
+    "name": "Anterior cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_anteriorIntraparietalAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AIP",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_anteriorIntraparietalAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_anteriorIntraparietalAreaOfCortex",
+    "name": "anterior intraparietal area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area10OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A10",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area10OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area10OfCortex",
+    "name": "area 10 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area11OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A11",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area11OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area11OfCortex",
+    "name": "area 11 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area13OfCortexLateralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A13L",
+    "alternateName": [
+      "area 13 of cortex, lateral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area13OfCortexLateralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area13OfCortexLateralPart",
+    "name": "area 13 of cortex lateral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area13OfCortexMedialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A13M",
+    "alternateName": [
+      "area 13 of cortex, medial part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area13OfCortexMedialPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area13OfCortexMedialPart",
+    "name": "area 13 of cortex medial part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area13aOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A13a",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area13aOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area13aOfCortex",
+    "name": "area 13a of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area13bOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A13b",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area13bOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area13bOfCortex",
+    "name": "area 13b of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area14OfCortexCaudalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A14C",
+    "alternateName": [
+      "area 14 of cortex, caudal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area14OfCortexCaudalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area14OfCortexCaudalPart",
+    "name": "area 14 of cortex caudal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area14OfCortexRostralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A14R",
+    "alternateName": [
+      "area 14 of cortex, rostral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area14OfCortexRostralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area14OfCortexRostralPart",
+    "name": "area 14 of cortex rostral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area19OfCortexDorsointermediatePart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A19DI",
+    "alternateName": [
+      "area 19 of cortex, dorsointermediate part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area19OfCortexDorsointermediatePart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area19OfCortexDorsointermediatePart",
+    "name": "area 19 of cortex dorsointermediate part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area19OfCortexMedialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A19M",
+    "alternateName": [
+      "area 19 of cortex, medial part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area19OfCortexMedialPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area19OfCortexMedialPart",
+    "name": "area 19 of cortex medial part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area23OfCortexVentralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A23V",
+    "alternateName": [
+      "area 23 of cortex, ventral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area23OfCortexVentralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area23OfCortexVentralPart",
+    "name": "area 23 of cortex ventral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area23aOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A23a",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area23aOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area23aOfCortex",
+    "name": "area 23a of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area23bOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A23b",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area23bOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area23bOfCortex",
+    "name": "area 23b of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area23cOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A23c",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area23cOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area23cOfCortex",
+    "name": "area 23c of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area24aOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A24a",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_anteriorCingulateCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area24aOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area24aOfCortex",
+    "name": "area 24a of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area24bOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A24b",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_anteriorCingulateCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area24bOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area24bOfCortex",
+    "name": "area 24b of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area24cOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A24c",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_anteriorCingulateCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area24cOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area24cOfCortex",
+    "name": "area 24c of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area24dOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A24d",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_anteriorCingulateCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area24dOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area24dOfCortex",
+    "name": "area 24d of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area25OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A25",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area25OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area25OfCortex",
+    "name": "area 25 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area29a-cOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A29a-c",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area29a-cOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area29a-cOfCortex",
+    "name": "area 29a-c of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area29dOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A29d",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area29dOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area29dOfCortex",
+    "name": "area 29d of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area30OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A30",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area30OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area30OfCortex",
+    "name": "area 30 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area31OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A31",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area31OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area31OfCortex",
+    "name": "area 31 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area32OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A32",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area32OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area32OfCortex",
+    "name": "area 32 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area32OfCortexVentralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A32V",
+    "alternateName": [
+      "area 32 of cortex, ventral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area32OfCortexVentralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area32OfCortexVentralPart",
+    "name": "area 32 of cortex ventral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area35OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A35",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area35OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area35OfCortex",
+    "name": "area 35 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area36OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A36",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area36OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area36OfCortex",
+    "name": "area 36 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area3aOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A3a",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area3aOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area3aOfCortex",
+    "name": "area 3a of cortex (somatosensory)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area3bOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A3b",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area3bOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area3bOfCortex",
+    "name": "area 3b of cortex (somatosensory)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area45OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A45",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventrolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area45OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area45OfCortex",
+    "name": "area 45 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area46OfCortexDorsalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A46D",
+    "alternateName": [
+      "area 46 of cortex, dorsal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area46OfCortexDorsalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area46OfCortexDorsalPart",
+    "name": "area 46 of cortex dorsal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area46OfCortexVentralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A46V",
+    "alternateName": [
+      "area 46 of cortex, ventral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area46OfCortexVentralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area46OfCortexVentralPart",
+    "name": "area 46 of cortex ventral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area47OfCortexLateralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A47L(12L)",
+    "alternateName": [
+      "area 47 (old 12) of cortex, lateral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventrolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area47OfCortexLateralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area47OfCortexLateralPart",
+    "name": "area 47 (old 12) of cortex lateral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area47OfCortexMedialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A47M(12M)",
+    "alternateName": [
+      "area 47 (old 12) of cortex, medial part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventrolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area47OfCortexMedialPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area47OfCortexMedialPart",
+    "name": "area 47 (old 12) of cortex medial part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area47OfCortexOrbitalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A47O(12O)",
+    "alternateName": [
+      "area 47 (old 12) of cortex, orbital part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventrolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area47OfCortexOrbitalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area47OfCortexOrbitalPart",
+    "name": "area 47 (old 12) of cortex orbital part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area4OfCortexPartC",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A4c",
+    "alternateName": [
+      "area 4 of cortex, part c (primary motor)"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area4OfCortexPartC"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area4OfCortexPartC",
+    "name": "area 4 of cortex part c (primary motor)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area4OfCortexPartsAAndB",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A4ab",
+    "alternateName": [
+      "area 4 of cortex, parts a and b (primary motor)"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area4OfCortexPartsAAndB"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area4OfCortexPartsAAndB",
+    "name": "area 4 of cortex parts a and b (primary motor)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area6OfCortexDorsocaudalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A6DC",
+    "alternateName": [
+      "area 6 of cortex, dorsocaudal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area6OfCortexDorsocaudalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area6OfCortexDorsocaudalPart",
+    "name": "area 6 of cortex dorsocaudal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area6OfCortexDorsorostralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A6DR",
+    "alternateName": [
+      "area 6 of cortex, dorsorostral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area6OfCortexDorsorostralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area6OfCortexDorsorostralPart",
+    "name": "area 6 of cortex dorsorostral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area6OfCortexMedialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A6M",
+    "alternateName": [
+      "area 6 of cortex, medial (supplementary motor) part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area6OfCortexMedialPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area6OfCortexMedialPart",
+    "name": "area 6 of cortex medial (supplementary motor) part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area6OfCortexVentralPartA",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A6Va",
+    "alternateName": [
+      "area 6 of cortex, ventral, part a"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area6OfCortexVentralPartA"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area6OfCortexVentralPartA",
+    "name": "area 6 of cortex ventral part a",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area6OfCortexVentralPartB",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A6Vb",
+    "alternateName": [
+      "area 6 of cortex, ventral, part b"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area6OfCortexVentralPartB"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area6OfCortexVentralPartB",
+    "name": "area 6 of cortex ventral part b",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area8OfCortexCaudalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A8C",
+    "alternateName": [
+      "area 8 of cortex, caudal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area8OfCortexCaudalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area8OfCortexCaudalPart",
+    "name": "area 8 of cortex caudal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area8aOfCortexDorsalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A8aD",
+    "alternateName": [
+      "area 8a of cortex, dorsal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area8aOfCortexDorsalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area8aOfCortexDorsalPart",
+    "name": "area 8a of cortex dorsal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area8aOfCortexVentralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A8aV",
+    "alternateName": [
+      "area 8a of cortex, ventral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area8aOfCortexVentralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area8aOfCortexVentralPart",
+    "name": "area 8a of cortex ventral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area8bOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A8b",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area8bOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area8bOfCortex",
+    "name": "area 8b of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_area9OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A9",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_area9OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_area9OfCortex",
+    "name": "area 9 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_areas1And2OfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "A1/2",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_areas1And2OfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_areas1And2OfCortex",
+    "name": "areas 1 and 2 of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AUD",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_auditoryCortex",
+    "name": "Auditory cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexAnterolateralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuAL",
+    "alternateName": [
+      "auditory cortex, anterolateral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexAnterolateralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexAnterolateralArea",
+    "name": "auditory cortex anterolateral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexCaudalParabeltArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuCPB",
+    "alternateName": [
+      "auditory cortex, caudal parabelt area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexCaudalParabeltArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexCaudalParabeltArea",
+    "name": "auditory cortex caudal parabelt area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexCaudolateralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuCL",
+    "alternateName": [
+      "auditory cortex, caudolateral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexCaudolateralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexCaudolateralArea",
+    "name": "auditory cortex caudolateral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexCaudomedialArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuCM",
+    "alternateName": [
+      "auditory cortex, caudomedial area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexCaudomedialArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexCaudomedialArea",
+    "name": "auditory cortex caudomedial area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexMiddleLateralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuML",
+    "alternateName": [
+      "auditory cortex, middle lateral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexMiddleLateralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexMiddleLateralArea",
+    "name": "auditory cortex middle lateral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexPrimaryArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuA1",
+    "alternateName": [
+      "auditory cortex, primary area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexPrimaryArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexPrimaryArea",
+    "name": "auditory cortex primary area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexRostralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuR",
+    "alternateName": [
+      "auditory cortex, rostral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexRostralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexRostralArea",
+    "name": "auditory cortex rostral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexRostralParabelt",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuRPB",
+    "alternateName": [
+      "auditory cortex, rostral parabelt"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexRostralParabelt"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexRostralParabelt",
+    "name": "auditory cortex rostral parabelt",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexRostromedialArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuRM",
+    "alternateName": [
+      "auditory cortex, rostromedial area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexRostromedialArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexRostromedialArea",
+    "name": "auditory cortex rostromedial area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexRostrotemporal",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuRT",
+    "alternateName": [
+      "auditory cortex, rostrotemporal"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexRostrotemporal"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexRostrotemporal",
+    "name": "auditory cortex rostrotemporal",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexRostrotemporalLateralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuRTL",
+    "alternateName": [
+      "auditory cortex, rostrotemporal lateral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexRostrotemporalLateralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexRostrotemporalLateralArea",
+    "name": "auditory cortex rostrotemporal lateral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortexRostrotemporalMedialArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "AuRTM",
+    "alternateName": [
+      "auditory cortex, rostrotemporal medial area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_auditoryCortexRostrotemporalMedialArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_auditoryCortexRostrotemporalMedialArea",
+    "name": "auditory cortex rostrotemporal medial area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_brain",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "Brain",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_brain",
+    "name": "Brain",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "DPal",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_pallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_dorsalPallium",
+    "name": "Dorsal pallium",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsolateralPrefrontalCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "DLP",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_dorsolateralPrefrontalCortex",
+    "name": "Dorsolateral prefrontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dysgranularInsularCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "DI",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_dysgranularInsularCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_dysgranularInsularCortex",
+    "name": "dysgranular insular cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_entorhinalCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "Ent",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_entorhinalCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_entorhinalCortex",
+    "name": "entorhinal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_fundusOfSuperiorTemporalSulcusAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "FST",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_fundusOfSuperiorTemporalSulcusAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_fundusOfSuperiorTemporalSulcusAreaOfCortex",
+    "name": "fundus of superior temporal sulcus area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_granularInsularCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "GI",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_granularInsularCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_granularInsularCortex",
+    "name": "granular insular cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_gustatoryCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "Gu",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_gustatoryCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_gustatoryCortex",
+    "name": "gustatory cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "INS",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_insularCortex",
+    "name": "Insular cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularProisocortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "IPro",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_insularProisocortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_insularProisocortex",
+    "name": "insular proisocortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "LIT",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_lateralAndInferiorTemporalCorticalRegion",
+    "name": "Lateral and inferior temporal cortical region",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralIntraparietalAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "LIP",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_lateralIntraparietalAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_lateralIntraparietalAreaOfCortex",
+    "name": "lateral intraparietal area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateropallialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "LatPal",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_pallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_lateropallialPart",
+    "name": "Lateropallial part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialIntraparietalAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "MIP",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_medialIntraparietalAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_medialIntraparietalAreaOfCortex",
+    "name": "medial intraparietal area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialPrefrontalCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "MPC",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_medialPrefrontalCortex",
+    "name": "Medial prefrontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_medialSuperiorTemporalAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "MST",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_medialSuperiorTemporalAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_medialSuperiorTemporalAreaOfCortex",
+    "name": "medial superior temporal area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_motorAndPremotorCorticalRegions",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PRM",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_motorAndPremotorCorticalRegions",
+    "name": "Motor and premotor cortical regions",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_occipito-parietalTransitionalAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "OPt",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_occipito-parietalTransitionalAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_occipito-parietalTransitionalAreaOfCortex",
+    "name": "occipito-parietal transitional area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "OFC",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_orbitalFrontalCortex",
+    "name": "Orbital frontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalPeriallocortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "OPAl",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_orbitalPeriallocortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_orbitalPeriallocortex",
+    "name": "orbital periallocortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalProisocortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "OPro",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_orbitalFrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_orbitalProisocortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_orbitalProisocortex",
+    "name": "orbital proisocortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_pallialAmygdala",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PalAmyg",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_pallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_pallialAmygdala",
+    "name": "Pallial amygdala",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_pallium",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "Pal",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_telencephalon"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_pallium",
+    "name": "Pallium",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parainsularCortexLateralPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PaIL",
+    "alternateName": [
+      "parainsular cortex, lateral part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parainsularCortexLateralPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parainsularCortexLateralPart",
+    "name": "parainsular cortex lateral part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parainsularCortexMedialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PaIM",
+    "alternateName": [
+      "parainsular cortex, medial part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parainsularCortexMedialPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parainsularCortexMedialPart",
+    "name": "parainsular cortex medial part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreaPE",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PE",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreaPE"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreaPE",
+    "name": "parietal area PE",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreaPECaudalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PEC",
+    "alternateName": [
+      "parietal area PE, caudal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreaPECaudalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreaPECaudalPart",
+    "name": "parietal area PE caudal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreaPF",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PF",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreaPF"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreaPF",
+    "name": "parietal area PF (cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreaPFG",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PFG",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreaPFG"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreaPFG",
+    "name": "parietal area PFG (cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreaPG",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PG",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreaPG"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreaPG",
+    "name": "parietal area PG",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreaPGMedialPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PGM",
+    "alternateName": [
+      "parietal area PG, medial part (cortex)"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreaPGMedialPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreaPGMedialPart",
+    "name": "parietal area PG medial part (cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_parietalAreasPGaAndIPa",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PGa/IPa(FSTv)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_parietalAreasPGaAndIPa"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_parietalAreasPGaAndIPa",
+    "name": "parietal areas PGa and IPa (fundus of superior temporal ventral area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_piriformCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "Pir",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralPallium"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_piriformCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_piriformCortex",
+    "name": "piriform cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PCR",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions",
+    "name": "Posterior cingulate medial and retrosplenial cortical regions",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "PPC",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_posteriorParietalCortex",
+    "name": "Posterior parietal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_primaryVisualCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V1",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_primaryVisualCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_primaryVisualCortex",
+    "name": "primary visual cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_proisocorticalMotorRegion",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "ProM(PrCO)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventrolateralPrefrontalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_proisocorticalMotorRegion"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_proisocorticalMotorRegion",
+    "name": "proisocortical motor region (precentral opercular cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_prosencephalon",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "ProCeph",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_brain"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_prosencephalon",
+    "name": "Prosencephalon",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_prostriateArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "ProSt",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorCingulateMedialAndRetrosplenialCorticalRegions"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_prostriateArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_prostriateArea",
+    "name": "prostriate area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_retroinsularArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "ReI",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_retroinsularArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_retroinsularArea",
+    "name": "retroinsular area (cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_secondarySomatosensoryCortexExternalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "S2E",
+    "alternateName": [
+      "secondary somatosensory cortex, external part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_secondarySomatosensoryCortexExternalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_secondarySomatosensoryCortexExternalPart",
+    "name": "secondary somatosensory cortex external part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_secondarySomatosensoryCortexInternalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "S2I",
+    "alternateName": [
+      "secondary somatosensory cortex, internal part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_secondarySomatosensoryCortexInternalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_secondarySomatosensoryCortexInternalPart",
+    "name": "secondary somatosensory cortex internal part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_secondarySomatosensoryCortexParietalRostralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "S2PR",
+    "alternateName": [
+      "secondary somatosensory cortex, parietal rostral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_secondarySomatosensoryCortexParietalRostralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_secondarySomatosensoryCortexParietalRostralArea",
+    "name": "secondary somatosensory cortex parietal rostral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_secondarySomatosensoryCortexParietalVentralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "S2PV",
+    "alternateName": [
+      "secondary somatosensory cortex, parietal ventral area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_secondarySomatosensoryCortexParietalVentralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_secondarySomatosensoryCortexParietalVentralArea",
+    "name": "secondary somatosensory cortex parietal ventral area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_somatosensoryCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "SSC",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_somatosensoryCortex",
+    "name": "Somatosensory cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_superiorTemporalRostralArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "STR",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_superiorTemporalRostralArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_superiorTemporalRostralArea",
+    "name": "superior temporal rostral area (cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_telencephalon",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TelCeph",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_prosencephalon"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_telencephalon",
+    "name": "Telencephalon",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTE1",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TE1",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTE1"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTE1",
+    "name": "temporal area TE1 (inferior temporal cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTE2",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TE2",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTE2"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTE2",
+    "name": "temporal area TE2 (inferior temporal cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTE3",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TE3",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTE3"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTE3",
+    "name": "temporal area TE3 (inferior temporal cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTEOccipitalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TEO",
+    "alternateName": [
+      "temporal area TE, occipital part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTEOccipitalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTEOccipitalPart",
+    "name": "temporal area TE occipital part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTF",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TF",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTF"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTF",
+    "name": "temporal area TF",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTFOccipitalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TFO",
+    "alternateName": [
+      "temporal area TF, occipital part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTFOccipitalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTFOccipitalPart",
+    "name": "temporal area TF occipital part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTH",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TH",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTH"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTH",
+    "name": "temporal area TH",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTL",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TL",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTL"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTL",
+    "name": "temporal area TL",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalAreaTLOccipitalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TLO",
+    "alternateName": [
+      "temporal area TL, occipital part"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalAreaTLOccipitalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalAreaTLOccipitalPart",
+    "name": "temporal area TL occipital part",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporalProisocortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TPro",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_insularCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporalProisocortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporalProisocortex",
+    "name": "temporal proisocortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporo-parieto-occipitalAssociationArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TPO(STP)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporo-parieto-occipitalAssociationArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporo-parieto-occipitalAssociationArea",
+    "name": "temporo-parieto-occipital association area (superior temporal polysensory cortex)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporoparietalTransitionalArea",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TPt",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_auditoryCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporoparietalTransitionalArea"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporoparietalTransitionalArea",
+    "name": "temporoparietal transitional area",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_temporopolarProisocortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "TPPro",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_lateralAndInferiorTemporalCorticalRegion"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_temporopolarProisocortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_temporopolarProisocortex",
+    "name": "temporopolar proisocortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralAreasOfTheTemporalLobe",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "VTC",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_ventralAreasOfTheTemporalLobe",
+    "name": "Ventral areas of the temporal lobe",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralIntraparietalAreaOfCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "VIP",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_posteriorParietalCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_ventralIntraparietalAreaOfCortex"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_ventralIntraparietalAreaOfCortex",
+    "name": "ventral intraparietal area of cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventralPallium",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "VPal",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_pallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_ventralPallium",
+    "name": "Ventral pallium",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_ventrolateralPrefrontalCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "VLP",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_ventrolateralPrefrontalCortex",
+    "name": "Ventrolateral prefrontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea2",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V2",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea2"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea2",
+    "name": "visual area 2",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea3",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V3(VLP)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea3"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea3",
+    "name": "visual area 3 (ventrolateral posterior area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea3A",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V3A(DA)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea3A"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea3A",
+    "name": "visual area 3A (dorsoanterior area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea4",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V4(VLA)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea4"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea4",
+    "name": "visual area 4 (ventrolatereral anterior area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea4TransitionalPart",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V4T(MTC)",
+    "alternateName": [
+      "visual area 4, transitional part (middle temporal crescent)"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea4TransitionalPart"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea4TransitionalPart",
+    "name": "visual area 4 transitional part (middle temporal crescent)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea5",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V5(MT)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea5"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea5",
+    "name": "visual area 5 (middle temporal area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea6",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V6(DM)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea6"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea6",
+    "name": "visual area 6 (dorsomedial area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualArea6A",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "V6A(PPM)",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex"
+      }
+    ],
+    "hasVersion": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/MarmosetNMA_v1_visualArea6A"
+      }
+    ],
+    "lookupLabel": "MarmosetNMA_visualArea6A",
+    "name": "visual area 6A (posterior parietal medial area)",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_visualCortex",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntity",
+    "abbreviation": "VIS",
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/MarmosetNMA_dorsalPallium"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "MarmosetNMA_visualCortex",
+    "name": "Visual cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  }
+]

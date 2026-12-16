@@ -1,0 +1,90 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/communicationProtocol/HTTP",
+    "@type": "https://openminds.om-i.org/types/CommunicationProtocol",
+    "definition": "A network communication protocol used for exchanging hypermedia documents, primarily between web servers and browsers.",
+    "description": "For more information please go to the [HTTP Documentation](https://httpwg.org/specs/).",
+    "name": "HTTP",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q8777",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Hypertext Transfer Protocol"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/communicationProtocol/HTTPS",
+    "@type": "https://openminds.om-i.org/types/CommunicationProtocol",
+    "definition": "A network communication protocol that secures HTTP traffic by encrypting it using SSL/TLS.",
+    "description": null,
+    "name": "HTTPS",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q44484",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Hypertext Transfer Protocol Secure"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/communicationProtocol/SSH",
+    "@type": "https://openminds.om-i.org/types/CommunicationProtocol",
+    "definition": "A network communication protocol that enables secure remote login and command execution over unsecured networks.",
+    "description": null,
+    "name": "SSH",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q170460",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Secure Shell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/communicationProtocol/TCP_IP",
+    "@type": "https://openminds.om-i.org/types/CommunicationProtocol",
+    "definition": "A network communication protocol suite that defines how data is transmitted across interconnected networks.",
+    "description": null,
+    "name": "TCP/IP",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q81414",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Internet Protocol suite",
+      "IP suite",
+      "TCP-IP",
+      "Transmission Control Protocol / Internet Protocol"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/communicationProtocol/WebSocket",
+    "@type": "https://openminds.om-i.org/types/CommunicationProtocol",
+    "definition": "A computer communications protocol, providing a bidirectional communication channel over a single Transmission Control Protocol (TCP) connection.",
+    "description": "For more information please go to the [WebSocket documentation](https://www.rfc-editor.org/rfc/rfc6455) provided by the Internet Engineering Task Force (IETF).",
+    "name": "WebSocket",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q859938",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "WebSocket protocol"
+    ]
+  }
+]

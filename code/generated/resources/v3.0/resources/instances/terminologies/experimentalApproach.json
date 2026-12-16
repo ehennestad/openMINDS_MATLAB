@@ -1,0 +1,594 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/anatomy",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the bodily structure of living organisms.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739411",
+    "knowledgeSpaceLink": null,
+    "name": "anatomy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Anatomy",
+    "synonym": [
+      "anatomical approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/behavior",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the mechanical activity or cognitive processes underlying mechanical activity of living organisms often in response to external sensory stimuli.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739413",
+    "knowledgeSpaceLink": null,
+    "name": "behavior",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Behavior",
+    "synonym": [
+      "behavioral approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/biophysics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach that is traditionally used in physics, but applied and modified to study biological phenomena. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Biophysics)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0793772",
+    "knowledgeSpaceLink": null,
+    "name": "biophysics",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/cellBiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on structure, function, multiplication, pathology, and life history of biological cells.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739391",
+    "knowledgeSpaceLink": null,
+    "name": "cell biology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Cellular",
+    "synonym": [
+      "cellular approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/cellMorphology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the shape and structure of individual cells.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739394",
+    "knowledgeSpaceLink": null,
+    "name": "cell morphology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/CellMorphology",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/cellPopulationCharacterization",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on biochemical, molecular and/or physiological characteristics of populations of cells as opposed to individual cells.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739408",
+    "knowledgeSpaceLink": null,
+    "name": "cell population characterization",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/CellPopulationCharachterization",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/cellPopulationImaging",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on imaging biochemical, molecular, or physiological characteristics of populations of cells.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739402",
+    "knowledgeSpaceLink": null,
+    "name": "cell population imaging",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/CellPopulationImaging",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/cellPopulationManipulation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on manipulation of biochemical, molecular, or physiological characteristics of populations of cells.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739398",
+    "knowledgeSpaceLink": null,
+    "name": "cell population manipulation",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/CellPopulationManipulation",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/chemogenetics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on using genetically encoded chemically sensitive proteins in combination with a specific agonist delivered systemically in order to manipulate the behavior of populations of cells.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "chemogenetics",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/clinicalResearch",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on medical observation, treatment, or testing of patients.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739401",
+    "knowledgeSpaceLink": null,
+    "name": "clinical research",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Clinical",
+    "synonym": [
+      "clinical approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/computationalModeling",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on creating or characterizing computational models or simulations of experimentally observed phenomena.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739414",
+    "knowledgeSpaceLink": null,
+    "name": "computational modeling",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/ComputationalModelling",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/developmentalBiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on life cycle, development, or developmental history of an organism.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739412",
+    "knowledgeSpaceLink": null,
+    "name": "developmental biology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Developmental",
+    "synonym": [
+      "developmental approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/ecology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on interrelationship of organisms and their environments, including causes and consequences.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739389",
+    "knowledgeSpaceLink": null,
+    "name": "ecology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Ecology",
+    "synonym": [
+      "ecological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/electrophysiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on electrical phenomena associated with living systems, most notably the nervous system, cardiac system, and musculoskeletal system.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741202",
+    "knowledgeSpaceLink": null,
+    "name": "electrophysiology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0741202",
+    "synonym": [
+      "ephys"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/epidemiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on incidence, distribution, and possible control of diseases and other factors relating to health.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739400",
+    "knowledgeSpaceLink": null,
+    "name": "epidemiology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Epidemiology",
+    "synonym": [
+      "epidemiological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/epigenomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on processes that modulate transcription but that do not directly alter the primary sequences of an organism's DNA.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741207",
+    "knowledgeSpaceLink": null,
+    "name": "epigenomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Epigenomics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/ethology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on natural unmanipulated human or animal behavior and social organization from a biological, life history, and often evolutionary perspective.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739388",
+    "knowledgeSpaceLink": null,
+    "name": "ethology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Ethology",
+    "synonym": [
+      "ethological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/evolutionaryBiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on heritable characteristics of biological populations and their variation through the modification of developmental process to produce new forms and species.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739392",
+    "knowledgeSpaceLink": null,
+    "name": "evolutionary biology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Evolution",
+    "synonym": [
+      "evolutionary approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/expression",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on driving or detecting expression of genes in cells or tissues.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739397",
+    "knowledgeSpaceLink": null,
+    "name": "expression",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Expression",
+    "synonym": [
+      "molecular expression approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/expressionCharacterization",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the cellular, anatomical, or morphological distribution of gene expression.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739409",
+    "knowledgeSpaceLink": null,
+    "name": "expression characterization",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/ExpressionCharachterization",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/genetics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach that measures or manipulates some aspect of the genetic material of an organism.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "genetics",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/genomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on structure, function, evolution, and mapping of genomes, the entiretiy of the genetic material of a single organism.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741204",
+    "knowledgeSpaceLink": null,
+    "name": "genomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Genomics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/histology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on structure of biological tissue.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739399",
+    "knowledgeSpaceLink": null,
+    "name": "histology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Histology",
+    "synonym": [
+      "histological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/informatics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on collection, classification, storage, retrieval, analysis, visualization, and dissemination of recorded knowledge in computational systems.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "informatics",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/metabolomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on chemical processes involving metabolites, the small molecule substrates, intermediates and products of cell metabolism.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741203",
+    "knowledgeSpaceLink": null,
+    "name": "metabolomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Metabolomics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/microscopy",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on using differential contrast of microscopic structures to form an image.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739404",
+    "knowledgeSpaceLink": null,
+    "name": "microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Microscopy",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/morphology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the shape and structure of living organisms or their parts.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739403",
+    "knowledgeSpaceLink": null,
+    "name": "morphology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Morphology",
+    "synonym": [
+      "morphological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/multimodalResearch",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach that employs multiple experimental approaches in significant ways.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739395",
+    "knowledgeSpaceLink": null,
+    "name": "multimodal research",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Multimodal",
+    "synonym": [
+      "multimodal approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/multiomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach that employs multiple omics approaches in significant ways.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739407",
+    "knowledgeSpaceLink": null,
+    "name": "multiomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Multiomics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/neuralConnectivity",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on functional or anatomical connections between single neurons or populations of neurons in defined anatomical regions.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739393",
+    "knowledgeSpaceLink": null,
+    "name": "neural connectivity",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Connectivity",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/neuroimaging",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the non-invasive direct or indirect imaging of the structure, function, or pharmacology of the nervous system.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741206",
+    "knowledgeSpaceLink": null,
+    "name": "neuroimaging",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Neuroimaging",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/omics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on characterization and quantification of biological molecules that give rise to the structure, function, and dynamics of organisms or their parts.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739405",
+    "knowledgeSpaceLink": null,
+    "name": "omics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Omics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/optogenetics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on using genetically encoded light-sensitive proteins in combination with targeted delivery of light in order to manipulate the behavior of populations of cells.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "optogenetics",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/pathology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach that aims to identify or classify the causes and effects of diseases, disorders, injuries, or other abnormal biology.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "pathology",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "pathological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/pharmacology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach in which the composition, properties, functions, sources, synthesis and design of drugs (any artificial, natural, or endogenous molecule) and their biochemical or physiological effect (normal or abnormal) on a cell, tissue, organ, or organism are studied. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Pharmacology)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0108784",
+    "knowledgeSpaceLink": null,
+    "name": "pharmacology",
+    "preferredOntologyIdentifier": "http://edamontology.org/topic_0202",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/physiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on normal functions of living organisms and their parts.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739410",
+    "knowledgeSpaceLink": null,
+    "name": "physiology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Physiology",
+    "synonym": [
+      "physiological approach"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/proteomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the composition, structure, and activity of an entire set of proteins in organisms or their parts.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741205",
+    "knowledgeSpaceLink": null,
+    "name": "proteomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Proteomics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/radiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on using non-invasive techniques that use intrinsic or induced contrast to form images. Also covers purely clinical domains such as nuclear medicine.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739390",
+    "knowledgeSpaceLink": null,
+    "name": "radiology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Radiology",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/spatialTranscriptomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on mapping the spatial location of gene activity in biological tissue.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739396",
+    "knowledgeSpaceLink": null,
+    "name": "spatial transcriptomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/SpatialTranscriptomics",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/experimentalApproach/transcriptomics",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ExperimentalApproach",
+    "definition": "Any experimental approach focused on the transcriptome (all RNA transcripts) of one or more cells, tissues, or organisms.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739406",
+    "knowledgeSpaceLink": null,
+    "name": "transcriptomics",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/modality/Transcriptomics",
+    "synonym": null
+  }
+]

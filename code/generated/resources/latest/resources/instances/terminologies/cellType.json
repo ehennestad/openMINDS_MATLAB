@@ -1,0 +1,1191 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/D1ReceptorExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses D1 receptors.",
+    "description": null,
+    "name": "D1 receptor expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "D1 dopamine receptor expressing cell",
+      "D1 dopamine receptor expressing neuron",
+      "D1 receptor expressing cell",
+      "D1R expressing cell",
+      "D1R expressing neuron",
+      "dopamine receptor D1 expressing cell",
+      "dopamine receptor D1 expressing neuron",
+      "DRD1 expressing cell",
+      "DRD1 expressing neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/D2ReceptorExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses D2 receptors.",
+    "description": null,
+    "name": "D2 receptor expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "D2 dopamine receptor expressing cell",
+      "D2 dopamine receptor expressing neuron",
+      "D2 receptor expressing cell",
+      "D2R expressing cell",
+      "D2R expressing neuron",
+      "dopamine receptor D2 expressing cell",
+      "dopamine receptor D2 expressing neuron",
+      "DRD2 expressing cell",
+      "DRD2 expressing neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/PurkinjeCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A class of GABAergic inhibitory neurons located in the cerebellum with pear-shape cell bodies arranged in a single layer, typically one primary dendrites and an elaborate dendritic tree heavily invested with dendritic spines.",
+    "description": null,
+    "name": "Purkinje cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://uri.neuinfo.org/nif/nifstd/sao471801888",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0101974",
+    "synonym": [
+      "cerebellar Punkinje cell",
+      "cerebellar Punkinje neuron",
+      "cerebellum Purkinje cell",
+      "cerebellum Purkinje neuron",
+      "Corpuscles of Purkinje",
+      "Purkinje neuron",
+      "Purkinje's corpuscles",
+      "Purkyne cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/aromataseExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses aromatase.",
+    "description": null,
+    "name": "aromatase expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "aromatase expressing cell",
+      "aromatase-positive cell",
+      "aromatase-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/astrocyte",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "'Astrocytes' are a class of large, star-shaped neuroglial (macroglial) cells in the central nervous system.",
+    "description": null,
+    "name": "astrocyte",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0100947"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0100947",
+    "synonym": [
+      "astroglial cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/basketCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An inhibitory GABAergic interneurons of the brain, enmeshing the cell body of another neuron with its terminal axon ramifications.",
+    "description": null,
+    "name": "basket cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/calbindinExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses calbindin.",
+    "description": null,
+    "name": "calbindin expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CALB+ cell",
+      "CALB+ neuron",
+      "CALB-expressing cell",
+      "CALB-expressing neuron",
+      "CALB-positive cell",
+      "CALB-positive neuron",
+      "calbindin expressing cell",
+      "calbindin-positive cell",
+      "calbindin-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/calretininExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses calretinin.",
+    "description": null,
+    "name": "calretinin expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "calretinin expressing cell",
+      "calretinin-positive cell",
+      "calretinin-positive neuron",
+      "CR+ cell",
+      "CR+ neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cerebellarInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": null,
+    "description": null,
+    "name": "cerebellar interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cerebellumBasketCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An inhibitory GABAergic interneurons of the cerebellum, enmeshing the cell body of another neuron with its terminal axon ramifications.",
+    "description": null,
+    "name": "cerebellum basket cell",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/sao666951243"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/SAO:666951243#cerebellum-basket-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0101964",
+    "synonym": [
+      "cerebellar basket cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cerebellumGolgiCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An inhibitory interneuron found within the granular layer of the cerebellum.",
+    "description": null,
+    "name": "cerebellum Golgi cell",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/sao1415726815"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:129#golgi-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0101966",
+    "synonym": [
+      "cerebellar Golgi cell",
+      "cerebellar Golgi neuron",
+      "cerebellum Golgi neuron",
+      "Golgi cell",
+      "Golgi neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cerebellumGranuleCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "'Cerebellum granule cells' form the thick granular layer of the cerebellar cortex and typically have small cell bodies but varying functions.",
+    "description": null,
+    "name": "cerebellum granule cell",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_128"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:128#cerebellum-granule-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0101967",
+    "synonym": [
+      "cerebellar granule cell",
+      "cerebellar granule neuron",
+      "cerebellum granule neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cerebellumStellateNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any cerebellar neuron that has a star-like shape formed by dendritic processes radiating from the cell body.",
+    "description": null,
+    "name": "cerebellum stellate neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_130"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:130#cerebellum-stellate-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0101975",
+    "synonym": [
+      "cerebellar stellate cell",
+      "cerebellar stellate neuron",
+      "cerebellum stellate cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cholecystokininExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses cholecystokinin.",
+    "description": null,
+    "name": "cholecystokinin expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CCK+ cell",
+      "CCK+ neuron",
+      "CCK-positive cell",
+      "CCK-positive neuron",
+      "cholecystokinin expressing cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cholineAcetyltransferaseExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses choline acetyltransferase.",
+    "description": null,
+    "name": "choline acetyltransferase expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ChAT+ cell",
+      "ChAT+ neuron",
+      "ChAT-expressing cell",
+      "ChAT-expressing neuron",
+      "ChAT-positive cell",
+      "ChAT-positive neuron",
+      "choline acetyltransferase expressing cell",
+      "choline acetyltransferase-positive cell",
+      "choline acetyltransferase-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cholinergicInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An inhibitory interneuron which mainly uses the neurotrasmitter acetylcholine (ACh).",
+    "description": null,
+    "name": "cholinergic interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CIN"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/cholinergicNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that releases some acetylcholine as a neurotransmitter",
+    "description": null,
+    "name": "cholinergic neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nlx_148005"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NLXNEURNT:090802#cholinergic-neuron",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0102131",
+    "synonym": [
+      "ACh neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/corticalBasketCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An inhibitory GABAergic interneurons of the cortex, enmeshing the cell body of another neuron with its terminal axon ramifications.",
+    "description": null,
+    "name": "cortical basket cell",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_56"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:56#neocortex-basket-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107351",
+    "synonym": [
+      "basket cell",
+      "cortical basket neuron",
+      "neocortex basket cell",
+      "neocortical basket cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/corticalInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": null,
+    "description": null,
+    "name": "cortical interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/dopaminergicNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that releases some dopamine as a neurotransmitter",
+    "description": null,
+    "name": "dopaminergic neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nlx_147835"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NLXNEURNT:090806#dopaminergic-neuron",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0103395",
+    "synonym": [
+      "DA neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/excitatoryNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An 'excitatory neuron' releases neurotransmitters (e.g. glutamate) that have a deperpolarizing effect on the post-synaptic neuron, facilitating the generation of an action potential.",
+    "description": null,
+    "name": "excitatory neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "excitatory cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/fastSpikingInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A parvalbumin positive GABAergic interneuron with a high-frequency firing pattern.",
+    "description": null,
+    "name": "fast spiking interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "FSI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/glialCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A 'glial cell' is a non-neuronal cell of the nervous system. Glial cells provide physical support, respond to injury, regulate the ionic and chemical composition of the extracellular milieu, guide neuronal migration during development, and exchange metabolites with neurons.",
+    "description": null,
+    "name": "glial cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0104634"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0104634",
+    "synonym": [
+      "neuroglial cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/granuleNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "The term 'granule neuron' refers to a set of neuron types typically found in granular layers across brain regions whose only common feature is that they all have very small cell bodies [[adapted from Wikipedia](https://en.wikipedia.org/wiki/Granule_cell)].",
+    "description": null,
+    "name": "granule neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "granular neuron",
+      "granule cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/hippocampusCA1PyramidalNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An excitatory neuron type with a pyramidal-shaped cell body that is located in the cornu ammonis 1 (CA1) of the hippocampus.",
+    "description": null,
+    "name": "hippocampus CA1 pyramidal neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/sao830368389"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/SAO:830368389#hippocampus-ca1-pyramidal-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0105031",
+    "synonym": [
+      "CA1 pyramidal neuron",
+      "cornu ammonis 1 pyramidal neuron",
+      "hippocampal CA1 pyramidal cell",
+      "hippocampus CA1 pyramidal cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/inhibitoryNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An 'inhibitory neuron' releases neurotransmitters (e.g. GABA) that have a hyperpolarizing effect on the post-synaptic neuron, making it difficult to generate an action potential.",
+    "description": null,
+    "name": "inhibitory neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "inhibitory cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/interneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An 'interneuron' is neuron that cannot be classified as sensory receptor or motor neuron.",
+    "description": null,
+    "name": "interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/macroglialCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "'Macroglial cells' are large glial cells in the central nervous system.",
+    "description": null,
+    "name": "macroglial cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0106438"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0106438",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbDeepTuftedNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A subclass of neurons situated in the innermost (deep) layer of the external plexiform layer of the main olfactory bulb.",
+    "description": null,
+    "name": "main olfactory bulb deep tufted neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "deep tufted cell of the main olfactory bulb",
+      "main olfactory bulb deep tufted cell",
+      "deep tufted neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbExternalTuftedNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An excitatory neuron type found predominately at the glomerular layer of the main olfactory bulb.",
+    "description": null,
+    "name": "main olfactory bulb external tufted neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://uri.neuinfo.org/nif/nifstd/nlx_82555",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107943",
+    "synonym": [
+      "olfactory bulb main tufted cell external",
+      "olfactory bulb external tufted cell",
+      "external tuftes cell of the main olfactory bulb",
+      "main olfactory bulb external tufted cell",
+      "external tuftes neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbGranuleNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Axonless inhibitory interneurons and form the majority of neurons in the vertebrate main olfactory bulb [adapted from [Egger et al. (2003)](https://doi.org/10.1523/JNEUROSCI.23-20-07551.2003)].",
+    "description": null,
+    "name": "main olfactory bulb granule neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_123"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:123#olfactory-bulb-main-granule-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107930",
+    "synonym": [
+      "granule cell of the olfactory bulb",
+      "olfactory bulb granule neuron",
+      "granule neuron of the olfactory bulb",
+      "olfactory bulb (main) granule cell",
+      "main olfactory bulb granule cell",
+      "granule cell of the main olfactory bulb",
+      "granule neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbMiddleTuftedNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A subclass of neurons situated in the middle layer of the external plexiform layer of the main olfactory bulb.",
+    "description": null,
+    "name": "main olfactory bulb middle tufted neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_121"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:121#olfactory-bulb-main-tufted-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107935",
+    "synonym": [
+      "olfactory bulb (main) tufted cell (middle)",
+      "middle tufted cell of the main olfactory bulb",
+      "main olfactory bulb middle tufted cell",
+      "middle tufted neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbMitralNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Neuronal cell type in the mammalian olfactory bulb, distinguished by the position of their somata located in an orderly row in the mitral cell layer of the bulb. [from [Wikipedia](https://en.wikipedia.org/wiki/Mitral_cell#Structure)]",
+    "description": null,
+    "name": "main olfactory bulb mitral neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_120"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:120#olfactory-bulb-main-mitral-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107933",
+    "synonym": [
+      "olfactory bulb (main) mitral cell",
+      "olfactory bulb (main) mitral neuron",
+      "mitral neuron",
+      "main olfactory bulb mitral cell",
+      "mitral neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbPeriglomerularNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Small intrinsic neurons in the glomerular layer of the main olfactory bulb, with cell bodies surrounding the olfactory glomerulus. [adapted from [InterLex](http://uri.interlex.org/base/ilx_0107934)]",
+    "description": null,
+    "name": "main olfactory bulb periglomerular neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nlx_cell_091202"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NLXCELL:091202#olfactory-bulb-main-periglomerular-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107934",
+    "synonym": [
+      "periglomerular neuron",
+      "PGC",
+      "PG cell",
+      "main olfactory bulb periglomerular cell",
+      "periglomerular cell of the main olfactory bulb",
+      "periglomerular neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbSuperficialTuftedNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A subclass of neurons situated in the outermost (superficial) layer of the external plexiform layer of the main olfactory bulb.",
+    "description": null,
+    "name": "main olfactory bulb superficial tufted neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "main olfactory bulb superficial tufted cell",
+      "superficial tufted neuron of the main olfactory bulb",
+      "superficial tufted cell of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/mainOlfactoryBulbTuftedNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Principle neurons of the mammalian main olfactory bulb.",
+    "description": null,
+    "name": "main olfactory bulb tufted neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "main olfactory bulb tufted cell",
+      "tufted cell of the main olfactory bulb",
+      "tufted neuron of the main olfactory bulb"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/microglialCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "'Microglial cells' are small, migratory, phagocytic, interstitial glial cells in the central nervous system.",
+    "description": null,
+    "name": "microglial cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0106919"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0106919",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/motorNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": null,
+    "description": null,
+    "name": "motor neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neocortexLayer2-3PyramidalNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An excitatory neuron type with a pyramidal-shaped cell body that is located in layer 2/3 of the neocortex.",
+    "description": null,
+    "name": "neocortex layer 2/3 pyramidal neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nifext_49"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NIFEXT:49#neocortex-pyramidal-cell-layer-2-3",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107387",
+    "synonym": [
+      "layer 2/3 pyramidal cell",
+      "layer 2/3 pyramidal neuron",
+      "neocortex layer 2/3 pyramidal neuron",
+      "neocortex pyramidal layer 2/3 cell",
+      "superficial pyramidal neuron",
+      "supericial pyramidal cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neocortexLayer5TuftedPyramidalNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An excitatory neuron type with a pyramidal-shaped cell body found in layer 5 of the neocortex and projects to subcortical areas.",
+    "description": null,
+    "name": "neocortex layer 5 tufted pyramidal neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/ilx_0738209"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0738209",
+    "synonym": [
+      "L5 TPC",
+      "L5 tufted pyramidal cell",
+      "layer 5 tufted pyramidal cell",
+      "layer 5 tufted pyramidal neuron",
+      "TL5 neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neostriatumCholinergicInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "An inhibitory interneuron in the caudate nucleus and putamen which mainly uses the neurotrasmitter acetylcholine (ACh).",
+    "description": null,
+    "name": "neostriatum cholinergic interneuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/sao1866881837"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/SAO:1866881837#neostriatum-cholinergic-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0107403",
+    "synonym": [
+      "cholinergic striatal neuron",
+      "CIN",
+      "giant cholinergic interneuron",
+      "large striatal aspiny neuron",
+      "neostriatial cholinergic interneuron",
+      "neostriatum cholinergic cell",
+      "neostriatum giant cell of Kolliker",
+      "striatal cholinergic interneuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neostriatumDirectPathwaySpinyNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "The principal projection neuron of the caudate and putamen that excite their output structure.",
+    "description": null,
+    "name": "neostriatum direct pathway spiny neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://uri.neuinfo.org/nif/nifstd/nlx_149135",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0107404",
+    "synonym": [
+      "direct pathway medium spiny neuron",
+      "direct pathway medium-sized spiny neuron",
+      "dMSN",
+      "neostriatial direct pathway spiny neuron",
+      "striatal direct pathway spiny neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neostriatumIndirectPathwaySpinyNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "The principal projection neuron of the caudate and putamen that inhibit their output structure.",
+    "description": null,
+    "name": "neostriatum indirect pathway spiny neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://uri.neuinfo.org/nif/nifstd/nlx_149136",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0107405",
+    "synonym": [
+      "iMSN",
+      "indirect pathway medium spiny neuron",
+      "indirect pathway medium-sized spiny neuron",
+      "neostriatial indirect pathway spiny neuron",
+      "striatal indirect pathway spiny neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A 'neuron' is a basic cellular unit of nervous tissue which can receive, conduct, and transmit electrical impulses.",
+    "description": null,
+    "name": "neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0107497"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0107497",
+    "synonym": [
+      "nerve cell",
+      "neurone"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/neuropeptideYExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses neuropeptide Y.",
+    "description": null,
+    "name": "neuropeptide Y expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "neuropeptide Y expressing cell",
+      "neuropeptide Y-positive cell",
+      "neuropeptide Y-positive neuron",
+      "NPY+ cell",
+      "NPY+ neuron",
+      "NPY-expressing cell",
+      "NPY-expressing neuron",
+      "NPY-positive cell",
+      "NPY-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/nitricOxideSynthaseExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses nitric oxide synthase.",
+    "description": null,
+    "name": "nitric oxide synthase expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "nitric oxide synthase expressing cell",
+      "nitric oxide synthase-positive cell",
+      "nitric oxide synthase-positive neuron",
+      "NOS+ cell",
+      "NOS+ neuron",
+      "NOS-expressing cell",
+      "NOS-expressing neuron",
+      "NOS-positive cell",
+      "NOS-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/parvalbuminExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses parvalbumin.",
+    "description": null,
+    "name": "parvalbumin expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "parvalbumin expressing cell",
+      "PV+ cell",
+      "PV+ neuron",
+      "PV-positive cell",
+      "PV-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/postmitoticCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A 'postmitotic cell' is a fully differentiated, non-dividing mature cell that no longer undergoes mitosis.",
+    "description": null,
+    "name": "postmitotic cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/progenitorCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A 'progenitor cell' is a descendent of a stem cell that further differentiate to create specialized cell types.",
+    "description": null,
+    "name": "progenitor cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/pyramidalNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A 'pyramidal neuron' is a type of multipolar neuron that is characterized by a pyramidal shaped cell body (soma) and two distinct dendritic trees.",
+    "description": null,
+    "name": "pyramidal neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "pyramidal cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/sensoryNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": null,
+    "description": null,
+    "name": "sensory neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/somatostatinExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses somatostatin.",
+    "description": null,
+    "name": "somatostatin expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "somatostatin expressing cell",
+      "somatostatin positive cell",
+      "somatostatin positive neuron",
+      "SST+ cell",
+      "SST+ neuron",
+      "SST-positive cell",
+      "SST-positive neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/spinalInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": null,
+    "description": null,
+    "name": "spinal interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/spinyNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron characterized by a high density of dendritic spines on the dendrites.",
+    "description": null,
+    "name": "spiny neuron",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/nlx_100601"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/NLXCELL:100601#spiny-neuron",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/stellateNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron in the central nervous system that has a star-like shape formed by dendritic processes radiating from the cell body.",
+    "description": null,
+    "name": "stellate neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/striatalInterneuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": null,
+    "description": null,
+    "name": "striatal interneuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/striatumMediumSpinyNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A special type of GABAergic neuron with large dendritic trees that is located in the striatum.",
+    "description": null,
+    "name": "striatum medium spiny neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/npo/uris/neurons/35"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0784362",
+    "synonym": [
+      "MSN",
+      "spiny projection neuron",
+      "SPN",
+      "striatal medium spiny neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/vascularEndothelialCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Cells that constitute the inner cellular lining of arteries, veins and capillaries.",
+    "description": null,
+    "name": "vascular endothelial cell",
+    "otherCrossReference": [
+      "http://uri.neuinfo.org/nif/nifstd/sao1543450574"
+    ],
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/SAO:1543450574#vascular-endothelial-cell",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/ilx_0112265",
+    "synonym": [
+      "endothelial cell"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/vascularSmoothMuscleCell",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "A smooth muscle cell assocatiated with the vasculature.",
+    "description": null,
+    "name": "vascular smooth muscle cell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/CL_0000359",
+    "synonym": [
+      "vascular associated smooth muscle cell",
+      "VSMC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/cellType/vasoactiveIntestinalPeptideExpressingNeuron",
+    "@type": "https://openminds.om-i.org/types/CellType",
+    "definition": "Any neuron that expresses vasoactive-intestinal peptide.",
+    "description": null,
+    "name": "vasoactive-intestinal peptide expressing neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "vasoactive-intestinal peptide expressing cell",
+      "VIP+ cell",
+      "VIP+ neuron",
+      "VIP-positive cell",
+      "VIP-positive neuron"
+    ]
+  }
+]

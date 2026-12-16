@@ -1,0 +1,89 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/learningResourceType/developerDocumentation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/LearningResourceType",
+    "definition": "Documentation for the developers of a resource.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "developer documentation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/learningResourceType/interactiveTutorial",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/LearningResourceType",
+    "definition": "A tutorial presented in an interactive format, for example a Jupyter notebook.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "interactive tutorial",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/learningResourceType/slideDeck",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/LearningResourceType",
+    "definition": "A set of slides for a visual presentation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "slide deck",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "slides",
+      "presentation slides"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/learningResourceType/userDocumentation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/LearningResourceType",
+    "definition": "Documentation for the users of a resource.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "user documentation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/learningResourceType/videoPresentation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/LearningResourceType",
+    "definition": "A video recorded presentation.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "video presentation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/learningResourceType/videoTutorial",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/LearningResourceType",
+    "definition": "A tutorial presented as a video.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "video tutorial",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

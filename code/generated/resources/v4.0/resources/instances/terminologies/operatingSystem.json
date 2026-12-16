@@ -1,0 +1,128 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Android",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Android",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q94",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Linux",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Linux",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q388",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/MacOS",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "MacOS",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q43627",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Solaris",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Solaris",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q14646",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Unix",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Unix",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q11368",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Windows",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Windows",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q1406",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/WindowsPhone",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Windows Phone",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q4885200",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/iOS",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "iOS",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q48493",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/platformIndependent",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "platform independent",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q174666",
+    "synonym": null
+  }
+]

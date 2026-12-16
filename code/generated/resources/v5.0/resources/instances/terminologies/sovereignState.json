@@ -1,0 +1,4685 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Afghanistan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central and South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q889)]",
+    "description": null,
+    "name": "Afghanistan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q889",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AF",
+      "Affghanistan",
+      "Affghanisthan",
+      "Affghaunistan",
+      "AFG",
+      "Afghania",
+      "Afghaunistan",
+      "Afghaunistaun"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Albania",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in southeastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q222)]",
+    "description": null,
+    "name": "Albania",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q222",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AL",
+      "ALB",
+      "People's Republic of Albania",
+      "People's Socialist Republic of Albania",
+      "Republic of Albania",
+      "Republika e Shqipërisë",
+      "Republika Popullore e Shqiperise",
+      "Republika Popullore Socialiste e Shqiperise",
+      "Shqipërisë"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Algeria",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in North Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q262)]",
+    "description": null,
+    "name": "Algeria",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q262",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ALG",
+      "Djazaïr",
+      "dz",
+      "DZ",
+      "DZA",
+      "Dzayer",
+      "People's Democratic Republic of Algeria"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Andorra",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign microstate between France and Spain, in Western Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q228)]",
+    "description": null,
+    "name": "Andorra",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q228",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AD",
+      "AND",
+      "Andorra",
+      "Principality of Andorra",
+      "Principality of the Valleys of Andorra"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Angola",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country on the west coast of Southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q916)]",
+    "description": null,
+    "name": "Angola",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q916",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AGO",
+      "ANG",
+      "Angola",
+      "AO",
+      "ao",
+      "Ngola",
+      "Republic of Angola",
+      "República de Angola"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/AntiguaAndBarbuda",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q781)]",
+    "description": null,
+    "name": "Antigua and Barbuda",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q781",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "A&B",
+      "Aanteega an' Baabyuuda",
+      "AG",
+      "ag",
+      "ANT",
+      "Antigua and Barbuda",
+      "ATG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Argentina",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q414)]",
+    "description": null,
+    "name": "Argentina",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q414",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AR",
+      "ARG",
+      "Argentine Republic",
+      "Republic of Argentina",
+      "Republica Argentina",
+      "República Argentina"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Armenia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in the South Caucasus region of Eurasia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q399)]",
+    "description": null,
+    "name": "Armenia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q399",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AM",
+      "ARM",
+      "Hayastan",
+      "Hayastani Hanrapetut’yun",
+      "Republic of Armenia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Australia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q408)]",
+    "description": null,
+    "name": "Australia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q408",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AU",
+      "AUS",
+      "Aussieland",
+      "Commonwealth of Australia",
+      "Down Under",
+      "New Holland",
+      "New Hollandia",
+      "Nova Hollandia",
+      "Oz",
+      "Stralia",
+      "Straya",
+      "Stria",
+      "The Commonwealth of Australia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Austria",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q40)]",
+    "description": null,
+    "name": "Austria",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q40",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AT",
+      "AUT",
+      "Republic of Austria",
+      "Republik Österreich",
+      "Österreich"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Azerbaijan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in the Caucasus in Eastern Europe and Western Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q227)]",
+    "description": null,
+    "name": "Azerbaijan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q227",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AZ",
+      "az",
+      "AZE",
+      "Azərbaycan",
+      "Azərbaycan Respublikası",
+      "Republic of Azerbaijan"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Bahrain",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in the Persian Gulf. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q398)]",
+    "description": null,
+    "name": "Bahrain",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q398",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BAH",
+      "Bahrein Islands",
+      "bh",
+      "BH",
+      "BHR",
+      "Dawlat al-Bahrain",
+      "Kingdom of Bahrain",
+      "Mamlakat al-Baḥrayn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Bangladesh",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q902)]",
+    "description": null,
+    "name": "Bangladesh",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q902",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BAN",
+      "Bangla Desh",
+      "BD",
+      "bd",
+      "BGD",
+      "Country of Bengal",
+      "Land of Bengal",
+      "People's Republic of Bangladesh"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Barbados",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island nation in the Caribbean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q244)]",
+    "description": null,
+    "name": "Barbados",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q244",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BAR",
+      "Barbadoes",
+      "bb",
+      "BB",
+      "BRB"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Belarus",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Eastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q184)]",
+    "description": null,
+    "name": "Belarus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q184",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Belorussia",
+      "Bielaruś",
+      "Bielorussia",
+      "BLR",
+      "BY",
+      "by",
+      "Byeloruss",
+      "Byelorussia",
+      "Republic of Belarus",
+      "Respublika Belarus'",
+      "Respublika Bielaruś",
+      "White Russia",
+      "White Ruthenia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Belgium",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in western Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q31)]",
+    "description": null,
+    "name": "Belgium",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q31",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "be",
+      "BE",
+      "BEL",
+      "Kingdom of Belgium",
+      "Koninkrijk België",
+      "Königreich Belgien",
+      "Royaume de Belgique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Belize",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q242)]",
+    "description": null,
+    "name": "Belize",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q242",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Belize",
+      "BLZ",
+      "bz",
+      "BZ"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Benin",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q962)]",
+    "description": null,
+    "name": "Benin",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q962",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BEN",
+      "BJ",
+      "Dahomey",
+      "Republic of Benin"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Bhutan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q917)]",
+    "description": null,
+    "name": "Bhutan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q917",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BHU",
+      "bt",
+      "BT",
+      "BTN",
+      "Kingdom of Bhutan"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Bolivia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q750)]",
+    "description": null,
+    "name": "Bolivia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q750",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BO",
+      "bo",
+      "bol",
+      "BOL",
+      "Buliwya Achka nasyunkunap Mama llaqta",
+      "Estado Plurinacional de Bolivia",
+      "Plurinational State of Bolivia",
+      "Republic of Bolivia",
+      "Tetã Volívia",
+      "Wuliwya Suyu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/BosniaAndHerzegovina",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q225)]",
+    "description": null,
+    "name": "Bosnia and Herzegovina",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q225",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "B&H",
+      "BA",
+      "ba",
+      "BIH",
+      "BiH",
+      "Bosna i Hercegovina",
+      "Bosnia",
+      "Bosnia & Herzegovina",
+      "Bosnia and Hercegovina",
+      "Bosnia-Herzegovina"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Botswana",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q963)]",
+    "description": null,
+    "name": "Botswana",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q963",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BOT",
+      "Botswana",
+      "bw",
+      "BW",
+      "BWA",
+      "Lefatshe la Botswana",
+      "Republic of Botswana"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Brazil",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q155)]",
+    "description": null,
+    "name": "Brazil",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q155",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "br",
+      "BR",
+      "BRA",
+      "Brasil",
+      "Federative Republic of Brazil",
+      "República Federativa do Brasil"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Brunei",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign country and sultanate on the island of Borneo in south-east Asia, member of the Commonwealth of Nations. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q921)]",
+    "description": null,
+    "name": "Brunei",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q921",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "bn",
+      "BN",
+      "BRN",
+      "BRU",
+      "Brunei Darussalam",
+      "Nation of Brunei, the Abode of Peace",
+      "Negara Brunei Darussalam"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Bulgaria",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q219)]",
+    "description": null,
+    "name": "Bulgaria",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q219",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BG",
+      "bg",
+      "BGR",
+      "BUL",
+      "Republic of Bulgaria"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/BurkinaFaso",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q965)]",
+    "description": null,
+    "name": "Burkina Faso",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q965",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BF",
+      "bf",
+      "BFA",
+      "Burkina Faso",
+      "Republic of Burkina Faso",
+      "Republic of Upper Volta (-1984)"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Burundi",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q967)]",
+    "description": null,
+    "name": "Burundi",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q967",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BDI",
+      "BI",
+      "bi",
+      "Gouvernement du Burundi",
+      "Republic of Burundi",
+      "Republika y'Uburundi",
+      "Uburundi"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Cambodia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q424)]",
+    "description": null,
+    "name": "Cambodia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q424",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Camboya",
+      "Campuchia",
+      "Kambodzha",
+      "Kamboja",
+      "Kampuchea",
+      "KH",
+      "kh",
+      "KHM",
+      "Kingdom of Cambodia",
+      "KKH"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Cameroon",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West-Central Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1009)]",
+    "description": null,
+    "name": "Cameroon",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1009",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CAM",
+      "CM",
+      "CMR",
+      "Republic of Cameroon",
+      "République du Cameroun"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Canada",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in North America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q16)]",
+    "description": null,
+    "name": "Canada",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q16",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CA",
+      "CAN",
+      "Canada"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/CapeVerde",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state comprising ten islands off the Western coast of Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1011)]",
+    "description": null,
+    "name": "Cape Verde",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1011",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Cabo Verde",
+      "Cape Verde Islands",
+      "CPV",
+      "cv",
+      "CV",
+      "Republic of Cabo Verde",
+      "Republic of Cape Verde",
+      "República de Cabo Verde"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/CentralAfricanRepublic",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q929)]",
+    "description": null,
+    "name": "Central African Republic",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q929",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CAF",
+      "CAR",
+      "Central Africa",
+      "CF",
+      "cf",
+      "Ködörösêse tî Bêafrîka",
+      "Republique Centrafricaine"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Chad",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in central Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q657)]",
+    "description": null,
+    "name": "Chad",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q657",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CHA",
+      "GUM",
+      "Republic of Chad",
+      "République du Tchad",
+      "TCD",
+      "TD",
+      "td"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Chile",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q298)]",
+    "description": null,
+    "name": "Chile",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q298",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CHI",
+      "Chile",
+      "CHL",
+      "cl",
+      "CL",
+      "Republic of Chile",
+      "República de Chile"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Colombia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q739)]",
+    "description": null,
+    "name": "Colombia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q739",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CO",
+      "COL",
+      "Colombiá",
+      "Republic of Colombia",
+      "The Republic of Colombia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Comoros",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state situated on an archipelago in the Indian Ocean off the eastern coast of Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q970)]",
+    "description": null,
+    "name": "Comoros",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q970",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "al-Ittiḥād al-Qumurī",
+      "COM",
+      "Juzur al-Qamar",
+      "Juzur al-Qumur",
+      "KM",
+      "km",
+      "Massiwa ya komori",
+      "ouvoimoja wakomori",
+      "the Comoros",
+      "Udzima wa Komori",
+      "Union des Comores",
+      "Union of the Comoros"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/CostaRica",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q800)]",
+    "description": null,
+    "name": "Costa Rica",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q800",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CR",
+      "cr",
+      "CRC",
+      "CRI",
+      "Republic of Costa Rica",
+      "República de Costa Rica"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Croatia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q224)]",
+    "description": null,
+    "name": "Croatia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q224",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CRO",
+      "HR",
+      "HRV",
+      "Hrvatska",
+      "Republic of Croatia",
+      "RH"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Cuba",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state situated on an island in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q241)]",
+    "description": null,
+    "name": "Cuba",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q241",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CU",
+      "cu",
+      "CUB",
+      "Republic of Cuba",
+      "República de Cuba"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Cyprus",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Mediterranean island country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q229)]",
+    "description": null,
+    "name": "Cyprus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q229",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CY",
+      "CYP",
+      "Greek Administration of Southern Cyprus",
+      "Greek Cypriot State",
+      "Kıbrıs Cumhuriyeti",
+      "Republic of Cyprus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/CzechRepublic",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q213)]",
+    "description": null,
+    "name": "Czech Republic",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q213",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CZ",
+      "CZE",
+      "Czechia",
+      "CZR",
+      "Česko",
+      "Česká republika"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/DemocraticRepublicOfTheCongo",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q974)]",
+    "description": null,
+    "name": "Democratic Republic of the Congo",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q974",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cd",
+      "CD",
+      "COD",
+      "Congo",
+      "Congo (Kinshasa)",
+      "Congo-Kinshasa",
+      "D.R.C.",
+      "Dem. Rep. Congo",
+      "Dem. Republic of Congo",
+      "Dem. Republic of the Congo",
+      "Democratic Republic of Congo",
+      "DR Congo",
+      "DRC",
+      "République démocratique du Congo",
+      "Zaire"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Djibouti",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q977)]",
+    "description": null,
+    "name": "Djibouti",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q977",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "dj",
+      "DJ",
+      "DJI",
+      "Gabuuti",
+      "Jabuuti",
+      "Jībūtī",
+      "Republic of Djibouti",
+      "République de Djibouti"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Dominica",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q784)]",
+    "description": null,
+    "name": "Dominica",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q784",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Commonwealth Dominica",
+      "Commonwealth of Dominica",
+      "dm",
+      "DM",
+      "DMA",
+      "DOM",
+      "Island of Dominica",
+      "The Commonwealth of Dominica",
+      "Wai'tu kubuli"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/DominicanRepublic",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q786)]",
+    "description": null,
+    "name": "Dominican Republic",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q786",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "DO",
+      "DOM",
+      "Dominicana",
+      "DomRep",
+      "DR",
+      "RD",
+      "Republica Dominicana",
+      "República Dominicana"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Ecuador",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q736)]",
+    "description": null,
+    "name": "Ecuador",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q736",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "EC",
+      "ec",
+      "ecu",
+      "ECU",
+      "Republic of Ecuador",
+      "Republic of Equator",
+      "Republic of the Equator",
+      "República del Ecuador",
+      "The Ecuadorian State"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Egypt",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northeast Africa and Southwest Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q79)]",
+    "description": null,
+    "name": "Egypt",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q79",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Arab Rep. Egypt",
+      "Arab Republic of Egypt",
+      "eg",
+      "EG",
+      "EGY",
+      "Egypt",
+      "Mesir",
+      "Misr",
+      "Rep. Egypt",
+      "Republic of Egypt",
+      "Republik Arab Mesir"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/ElSalvador",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q792)]",
+    "description": null,
+    "name": "El Salvador",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q792",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ESA",
+      "Republic of El Salvador",
+      "República de El Salvador",
+      "Salvador",
+      "SLV",
+      "SV",
+      "sv"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/EquatorialGuinea",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q983)]",
+    "description": null,
+    "name": "Equatorial Guinea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q983",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GEQ",
+      "GNQ",
+      "gq",
+      "GQ",
+      "Republic of Equatorial Guinea",
+      "República da Guiné Equatorial",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Eritrea",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in the Horn of Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q986)]",
+    "description": null,
+    "name": "Eritrea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q986",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "er",
+      "ER",
+      "ERI",
+      "Ertrā",
+      "IRI",
+      "Iritriyā",
+      "State of Eritrea"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Estonia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q191)]",
+    "description": null,
+    "name": "Estonia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q191",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "EE",
+      "ee",
+      "Eesti",
+      "Eesti Vabariik",
+      "EST",
+      "Estland",
+      "Republic of Estonia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Eswatini",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1050)]",
+    "description": null,
+    "name": "Eswatini",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1050",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "eSwatini",
+      "Kingdom of Eswatini",
+      "Kingdom of Swaziland",
+      "Swaziland",
+      "SWZ",
+      "SZ",
+      "sz",
+      "Umbuso weSwatini"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Ethiopia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in the Horn of Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q115)]",
+    "description": null,
+    "name": "Ethiopia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q115",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ET",
+      "et",
+      "ETH",
+      "Federaalawaa Dimokraatawaa Repabliikii Itoophiyaa",
+      "Federal Democratic Republic of Ethiopia",
+      "Toophphiya Federaalle Dimokkiraase Ripaabilike"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/FederatedStatesOfMicronesia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q702)]",
+    "description": null,
+    "name": "Federated States of Micronesia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q702",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Fed. Sts. Micronesia",
+      "Fed. Sts. of Micronesia",
+      "Federated States of Micronesia",
+      "fm",
+      "FM",
+      "FSM",
+      "Micronesia",
+      "Mikronesia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Fiji",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q712)]",
+    "description": null,
+    "name": "Fiji",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q712",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Fidźi Ganaradźja",
+      "Fijī",
+      "Fijī Gaṇarājya",
+      "FJ",
+      "fj",
+      "FJI",
+      "Matanitu Tugalala o Viti",
+      "Republic of Fiji",
+      "Republic of the Fiji Islands",
+      "Viti"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Finland",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q33)]",
+    "description": null,
+    "name": "Finland",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q33",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "fi",
+      "FI",
+      "FIN",
+      "Finland",
+      "Finnia",
+      "Land of Thousand Lakes",
+      "Republic of Finland",
+      "Republiken Finland",
+      "Suomen tasavalta",
+      "Suomi"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/France",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania). [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q142)]",
+    "description": null,
+    "name": "France",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q142",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "FR",
+      "FRA",
+      "French Republic",
+      "République française"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Gabon",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country on the Atlantic coast of Central Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1000)]",
+    "description": null,
+    "name": "Gabon",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1000",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ga",
+      "GA",
+      "GAB",
+      "Gabonese Republic",
+      "Republique Gabonaise",
+      "République Gabonaise",
+      "République gabonaise"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Georgia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in the Caucasus region of Europe and Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q230)]",
+    "description": null,
+    "name": "Georgia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q230",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GE",
+      "GEO",
+      "Republic of Georgia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Germany",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q183)]",
+    "description": null,
+    "name": "Germany",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q183",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BR Deutschland",
+      "BRD",
+      "Bundesrepublik Deutschland",
+      "DE",
+      "de",
+      "DEU",
+      "Deutschland",
+      "Federal Republic of Germany",
+      "GER"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Ghana",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q117)]",
+    "description": null,
+    "name": "Ghana",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q117",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Gaana",
+      "Gana",
+      "gh",
+      "GH",
+      "GHA",
+      "Republic of Ghana"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Greece",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q41)]",
+    "description": null,
+    "name": "Greece",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q41",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "el",
+      "Ellada",
+      "GR",
+      "gr",
+      "GRC",
+      "GRE",
+      "Greek Republic",
+      "Hellas",
+      "Hellas, Greece",
+      "Hellenic Republic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Grenada",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q769)]",
+    "description": null,
+    "name": "Grenada",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q769",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gd",
+      "GD",
+      "GRD",
+      "GRN",
+      "State of Grenada"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Guatemala",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q774)]",
+    "description": null,
+    "name": "Guatemala",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q774",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gt",
+      "GT",
+      "GTM",
+      "Republic of Guatemala",
+      "República de Guatemala"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Guinea",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1006)]",
+    "description": null,
+    "name": "Guinea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1006",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GIN",
+      "gn",
+      "GN",
+      "GUI",
+      "Guinea-Conakry",
+      "Republic of Guinea",
+      "République de Guinée"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Guinea-Bissau",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Western Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1007)]",
+    "description": null,
+    "name": "Guinea-Bissau",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1007",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GBS",
+      "GNB",
+      "GW",
+      "gw",
+      "Republic of Guinea-Bissau",
+      "República da Guiné-Bissau"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Guyana",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q734)]",
+    "description": null,
+    "name": "Guyana",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q734",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Co-operative Republic of Guyana",
+      "GUY",
+      "gy",
+      "GY",
+      "Republic of Guyana"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Haiti",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q790)]",
+    "description": null,
+    "name": "Haiti",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q790",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Ayiti",
+      "HAI",
+      "Haitian Republic",
+      "Hayti",
+      "HT",
+      "ht",
+      "HTI",
+      "Republic of Haiti"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Honduras",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q783)]",
+    "description": null,
+    "name": "Honduras",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q783",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HN",
+      "hn",
+      "HND",
+      "HON",
+      "Honduran Republic",
+      "Republic of Honduras",
+      "República de Honduras"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Hungary",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q28)]",
+    "description": null,
+    "name": "Hungary",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q28",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HU",
+      "HUN",
+      "Magyarország"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Iceland",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Nordic island country in the North Atlantic Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q189)]",
+    "description": null,
+    "name": "Iceland",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q189",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Icelandic republic",
+      "IS",
+      "ISL",
+      "Isl.",
+      "Republic of Iceland",
+      "Ysland",
+      "Ísland"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/India",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q668)]",
+    "description": null,
+    "name": "India",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q668",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Al Hind",
+      "Bharat",
+      "Bharat Ganarajya",
+      "Bharata",
+      "Bharatvarsh",
+      "Hindoostan",
+      "Hindustan",
+      "in",
+      "IN",
+      "IND",
+      "Indostan",
+      "Republic of India",
+      "Tenjiku",
+      "Tianzhu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Indonesia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island country in Southeast Asia and Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q252)]",
+    "description": null,
+    "name": "Indonesia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q252",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "id",
+      "ID",
+      "IDN",
+      "INA",
+      "Negara Kesatuan Republik Indonesia",
+      "Republic of Indonesia",
+      "Republik Indonesia",
+      "Unitary State of the Republic of Indonesia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Iran",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Western Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q794)]",
+    "description": null,
+    "name": "Iran",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q794",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ir",
+      "IR",
+      "IRI",
+      "IRN",
+      "Islamic Rep. Iran",
+      "Islamic Republic of Iran",
+      "Persia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Iraq",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Western Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q796)]",
+    "description": null,
+    "name": "Iraq",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q796",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "IQ",
+      "iq",
+      "IRQ",
+      "Republic of Iraq",
+      "Republik Iraq"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Ireland",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northwestern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q27)]",
+    "description": null,
+    "name": "Ireland",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q27",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Hibernia",
+      "IE",
+      "IR",
+      "Irish Republic",
+      "IRL",
+      "Republic of Ireland",
+      "Southern Ireland",
+      "Éire"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Israel",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q801)]",
+    "description": null,
+    "name": "Israel",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q801",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "il",
+      "IL",
+      "ISR",
+      "State of Israel",
+      "Yisrael"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Italy",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q38)]",
+    "description": null,
+    "name": "Italy",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q38",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "IT",
+      "ITA",
+      "Italia",
+      "Italian Republic",
+      "Repubblica Italiana",
+      "Republic of Italy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/IvoryCoast",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1008)]",
+    "description": null,
+    "name": "Ivory Coast",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1008",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ci",
+      "CI",
+      "CIV",
+      "Cote d'Ivoire",
+      "Cote d'lvoire",
+      "Cote Ivoire",
+      "Cote-d'Ivoire",
+      "Côte d'Ivoire",
+      "Côte d’Ivoire",
+      "Côte-d'Ivoire",
+      "Republic of Cote d'Ivoire",
+      "Republic of Côte d'Ivoire",
+      "Republic of Ivory Coast",
+      "Republic of the Ivory Coast",
+      "République de Côte d'Ivoire",
+      "The Ivory Coast"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Jamaica",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q766)]",
+    "description": null,
+    "name": "Jamaica",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q766",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Commonwealth of Jamaica",
+      "JA",
+      "JAM",
+      "JM",
+      "Jumieka",
+      "Xaymaca",
+      "Yamaye"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Japan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island country in East Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q17)]",
+    "description": null,
+    "name": "Japan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q17",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Iapan",
+      "Iapon",
+      "Ja",
+      "JA",
+      "Jap",
+      "JAP",
+      "JP",
+      "jp",
+      "JPN",
+      "Land of Rising Sun",
+      "Land of the Rising Sun",
+      "Nihon",
+      "Nihon-koku",
+      "Nippon",
+      "Nippon-koku",
+      "State of Japan"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Jordan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q810)]",
+    "description": null,
+    "name": "Jordan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q810",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Giordania",
+      "Hashemite Kingdom of Jordan",
+      "HKJ",
+      "JO",
+      "JOR",
+      "Kingdom of Jordan",
+      "State of Jordan",
+      "Yarden"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Kazakhstan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Eastern Europe and Central Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q232)]",
+    "description": null,
+    "name": "Kazakhstan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q232",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "KAZ",
+      "KZ",
+      "kz",
+      "Qazaqstan",
+      "Republic of Kazakhstan",
+      "Republic of Qazaqstan"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Kenya",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Eastern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q114)]",
+    "description": null,
+    "name": "Kenya",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q114",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ke",
+      "KE",
+      "KEN",
+      "Republic of Kenya"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/KingdomOfDenmark",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Transcontinental sovereign state and constitutional monarchy. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q756617)]",
+    "description": null,
+    "name": "Kingdom of Denmark",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q756617",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Danish Realm",
+      "Danmarkar Ríki",
+      "Danmarkip Naalagaaffik",
+      "Danmarks Rige",
+      "Denmark",
+      "Kongeriget Danmark",
+      "Kongsríki Danmarkar",
+      "Kunngeqarfik Danmarki",
+      "Realm of Denmark"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/KingdomOfTheNetherlands",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Transcontinental sovereign state and constitutional monarchy. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q29999)]",
+    "description": null,
+    "name": "Kingdom of the Netherlands",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q29999",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Koninkrijk der Nederlanden",
+      "NED",
+      "Nederlanden",
+      "Netherlands",
+      "NL",
+      "NLD",
+      "the Netherlands"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Kiribati",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the central Pacific Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q710)]",
+    "description": null,
+    "name": "Kiribati",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q710",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ki",
+      "KI",
+      "KIR",
+      "Republic of Kiribati",
+      "Ribaberiki ni Kiribati"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Kuwait",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Western Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q817)]",
+    "description": null,
+    "name": "Kuwait",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q817",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "KUW",
+      "KW",
+      "kw",
+      "KWT",
+      "State of Kuwait"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Kyrgyzstan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q813)]",
+    "description": null,
+    "name": "Kyrgyzstan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q813",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "KG",
+      "kg",
+      "KGZ",
+      "Kyrgyz Republic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Laos",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q819)]",
+    "description": null,
+    "name": "Laos",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q819",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "LA",
+      "la",
+      "LAO",
+      "Lao PDR",
+      "Lao People's Democratic Republic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Latvia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in northeastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q211)]",
+    "description": null,
+    "name": "Latvia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q211",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "LAT",
+      "Latveja",
+      "Latvejas Republika",
+      "Latvian Republic",
+      "Latvija",
+      "Latvijas Republika",
+      "lv",
+      "LV",
+      "LVA",
+      "Republic of Latvia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Lebanon",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q822)]",
+    "description": null,
+    "name": "Lebanon",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q822",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "LB",
+      "lb",
+      "LBN",
+      "Lebanese Republic",
+      "Lubnan",
+      "Republic of Lebanon",
+      "Republik Lubnan",
+      "State of Lebanon"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Lesotho",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1013)]",
+    "description": null,
+    "name": "Lesotho",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1013",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Kingdom of Lesotho",
+      "LES",
+      "LS",
+      "ls",
+      "LSO",
+      "The Mountain Kingdom"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Liberia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1014)]",
+    "description": null,
+    "name": "Liberia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1014",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "LBR",
+      "Liber",
+      "lr",
+      "LR",
+      "Republic of Liberia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Libya",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in North Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1016)]",
+    "description": null,
+    "name": "Libya",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1016",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "LBA",
+      "LBY",
+      "ly",
+      "LY",
+      "State of Libya"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Liechtenstein",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q347)]",
+    "description": null,
+    "name": "Liechtenstein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q347",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "FL",
+      "Fürstentum Liechtenstein",
+      "li",
+      "LI",
+      "LIE",
+      "Liechtenstein",
+      "Principality of Liechtenstein"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Lithuania",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in northeastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q37)]",
+    "description": null,
+    "name": "Lithuania",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q37",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Lietuva",
+      "Lietuvos Respublika",
+      "LT",
+      "LTU",
+      "Republic of Lithuania"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Luxembourg",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Western Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q32)]",
+    "description": null,
+    "name": "Luxembourg",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q32",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Grand Duchy of Luxembourg",
+      "LU",
+      "LUX",
+      "Luxembourg",
+      "Luxemburg",
+      "Lëtzebuerg"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Madagascar",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state off the coast of Southeast Africa, in the Indian Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1019)]",
+    "description": null,
+    "name": "Madagascar",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1019",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MAD",
+      "Malagascar",
+      "Malagaskar",
+      "MDG",
+      "MG",
+      "mg",
+      "Repoblikan'i Madagaskar",
+      "Republic of Madagascar",
+      "République de Madagascar"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Malawi",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1020)]",
+    "description": null,
+    "name": "Malawi",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1020",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Charu cha Malaŵi",
+      "MAW",
+      "mw",
+      "MW",
+      "MWI",
+      "Republic of Malawi"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Malaysia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q833)]",
+    "description": null,
+    "name": "Malaysia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q833",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Federation of Malaysia",
+      "Malaysia",
+      "Malaysia Federation",
+      "MAS",
+      "MY",
+      "my",
+      "MYS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Maldives",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South Asia, situated on an archipelago in the Arabian Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q826)]",
+    "description": null,
+    "name": "Maldives",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q826",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MDV",
+      "MV",
+      "mv",
+      "Republic of Maldives"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Mali",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q912)]",
+    "description": null,
+    "name": "Mali",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q912",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ml",
+      "ML",
+      "MLI",
+      "Republic of Mali"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Malta",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southern Europe situated on an archipelago in the Mediterranean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q233)]",
+    "description": null,
+    "name": "Malta",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q233",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Malta",
+      "MLT",
+      "MT",
+      "Republic of Malta"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/MarshallIslands",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country near the equator in the Pacific Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q709)]",
+    "description": null,
+    "name": "Marshall Islands",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q709",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Aolepān Aorōkin Ṃajeḷ",
+      "mh",
+      "MH",
+      "MHL",
+      "Republic of the Marshall Islands"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Mauritania",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa and North Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1025)]",
+    "description": null,
+    "name": "Mauritania",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1025",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Agawej",
+      "Gannaar",
+      "Gànnaar",
+      "Islamic Republic of Mauritania",
+      "Mauretania",
+      "Moritani",
+      "Moritani Silaamin Jamaane",
+      "MR",
+      "mr",
+      "MRT",
+      "MTN",
+      "Muritanya",
+      "Murutaane",
+      "Ndenndaandi Lislameeri Muritani",
+      "Réewu lislaam bu Muritani",
+      "République islamique de Mauritanie"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Mauritius",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state off of East Africa in the Indian Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1027)]",
+    "description": null,
+    "name": "Mauritius",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1027",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Maurice",
+      "Moris",
+      "MRI",
+      "MU",
+      "MUS",
+      "Republic of Mauritius",
+      "République de Maurice"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Mexico",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in North America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q96)]",
+    "description": null,
+    "name": "Mexico",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q96",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MEX",
+      "Mexican Republic",
+      "Mexican United States",
+      "Mexko",
+      "MX",
+      "mx",
+      "MXN",
+      "México",
+      "United Mexican States",
+      "US of M"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Moldova",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Eastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q217)]",
+    "description": null,
+    "name": "Moldova",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q217",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MD",
+      "MDA",
+      "Moldavia",
+      "Republic of Moldova",
+      "Republica Moldova"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Monaco",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Microstate in Western Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q235)]",
+    "description": null,
+    "name": "Monaco",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q235",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Fort-Hercule",
+      "mc",
+      "MC",
+      "MCO",
+      "MON",
+      "Mùnegu",
+      "Principality and Diocese of Monaco",
+      "Principality of Monaco",
+      "Principat de Mónegue",
+      "Principato di Monaco",
+      "Principauté de Monaco",
+      "Prinçipato de Mónego",
+      "Prinçipatu de Mùnegu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Mongolia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q711)]",
+    "description": null,
+    "name": "Mongolia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q711",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MN",
+      "MNG",
+      "Mongol State",
+      "State of Mongolia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Montenegro",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in southeastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q236)]",
+    "description": null,
+    "name": "Montenegro",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q236",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Crna Gora",
+      "ME",
+      "me",
+      "MNE"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Morocco",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in North Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1028)]",
+    "description": null,
+    "name": "Morocco",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1028",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "al-Maġrib",
+      "Kingdom of Morocco",
+      "Lmaġrib",
+      "ma",
+      "MA",
+      "MAR",
+      "Maroc",
+      "Marocco"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Mozambique",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeastern Africa; the current form of Mozambique since 1975. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1029)]",
+    "description": null,
+    "name": "Mozambique",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1029",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MOZ",
+      "Moçambique",
+      "MZ",
+      "mz",
+      "Republic of Mozambique",
+      "República de Moçambique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Myanmar",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q836)]",
+    "description": null,
+    "name": "Myanmar",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q836",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BUR",
+      "Burma",
+      "MM",
+      "MMR",
+      "MYA",
+      "Republic of the Union of Myanmar",
+      "Union of Burma"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Namibia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1030)]",
+    "description": null,
+    "name": "Namibia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1030",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "NA",
+      "na",
+      "NAM",
+      "Republic of Namibia",
+      "Republiek van Namibië",
+      "Republik Namibia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Nauru",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q697)]",
+    "description": null,
+    "name": "Nauru",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q697",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Naoero",
+      "NR",
+      "nr",
+      "NRU",
+      "Pleasant Island",
+      "Republic of Nauru",
+      "Ripublik Naoero"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Nepal",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q837)]",
+    "description": null,
+    "name": "Nepal",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q837",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Bal-bo",
+      "Bal-po'i yul",
+      "Bal-yul",
+      "Balbo",
+      "Balpo",
+      "Balpo-yul",
+      "Federal Democratic Republic of Nepal",
+      "Naipala",
+      "Naipál",
+      "Naipála",
+      "Ne-pel",
+      "Necbal",
+      "Nehpal",
+      "Nei-pal",
+      "Nekbal",
+      "Nekpal",
+      "NEP",
+      "Nepall",
+      "Nepaul",
+      "Nepál",
+      "Nercerri",
+      "Ni-po-lo",
+      "Ni-po-louo",
+      "Niepal",
+      "Nipal",
+      "NP",
+      "NPL",
+      "Népaal",
+      "Népál",
+      "Pa-eul-pou",
+      "Pa-le-pou",
+      "Pa-lo-pou",
+      "Pai-pou",
+      "Palpa",
+      "Palpou",
+      "Paï-pou"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/NewZealand",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island country in the southwest Pacific Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q664)]",
+    "description": null,
+    "name": "New Zealand",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q664",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Aotearoa",
+      "Aotearoa New Zealand",
+      "Dominion of New Zealand",
+      "New Zeeland",
+      "Niu Tīreni",
+      "Nova Zelandia",
+      "NZ",
+      "nz",
+      "NZL",
+      "Zeelandia Nova",
+      "Zelandia Nova"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Nicaragua",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q811)]",
+    "description": null,
+    "name": "Nicaragua",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q811",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "NCA",
+      "NI",
+      "ni",
+      "NIC",
+      "Republic of Nicaragua",
+      "República de Nicaragua"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Niger",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in western Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1032)]",
+    "description": null,
+    "name": "Niger",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1032",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Jamhuriyar Nijar",
+      "NE",
+      "ne",
+      "NER",
+      "Nijar",
+      "Republic Niger",
+      "Republic of Niger",
+      "Republic of the Niger",
+      "The Niger"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Nigeria",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1033)]",
+    "description": null,
+    "name": "Nigeria",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1033",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Federal Republic of Nigeria",
+      "FRN",
+      "Naigeria",
+      "Naija",
+      "NG",
+      "NGA",
+      "NGR",
+      "Nijeriya",
+      "Nàìjíríà",
+      "RFN"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/NorthKorea",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in East Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q423)]",
+    "description": null,
+    "name": "North Korea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q423",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Democratic People's Republic of Korea",
+      "DPR Korea",
+      "DPRK",
+      "KP",
+      "kp",
+      "N. Korea",
+      "NK",
+      "PRK"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/NorthMacedonia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in southeastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q221)]",
+    "description": null,
+    "name": "North Macedonia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q221",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Former Yugoslav Republic of Macedonia",
+      "FYR Macedonia",
+      "FYROM",
+      "Macedonia",
+      "MK",
+      "MKD",
+      "NM",
+      "Republic of Macedonia",
+      "Republic of North Macedonia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Norway",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q20)]",
+    "description": null,
+    "name": "Norway",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q20",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Kingdom of Norway",
+      "Kongeriket Noreg",
+      "Kongeriket Norge",
+      "NO",
+      "NOR",
+      "Noreg"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Oman",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in western Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q842)]",
+    "description": null,
+    "name": "Oman",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q842",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "om",
+      "OM",
+      "omn",
+      "OMN",
+      "Sultanate of Oman",
+      "Uman"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Pakistan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q843)]",
+    "description": null,
+    "name": "Pakistan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q843",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Islamic Republic of Pakistan",
+      "PAK",
+      "PK",
+      "pk",
+      "Pákistán",
+      "Republic of Pakistan"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Palau",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q695)]",
+    "description": null,
+    "name": "Palau",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q695",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Belau",
+      "Peeloo",
+      "Pelew",
+      "Pelew islands",
+      "Pellew",
+      "PLW",
+      "pw",
+      "PW",
+      "Republic of Belau",
+      "Republic of Palau"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Panama",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q804)]",
+    "description": null,
+    "name": "Panama",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q804",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PA",
+      "pa",
+      "PAN",
+      "Republic of Panama",
+      "República de Panamá"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/PapuaNewGuinea",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q691)]",
+    "description": null,
+    "name": "Papua New Guinea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q691",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Independen Stet bilong Papua Niugini",
+      "Independent State of Papua New Guinea",
+      "pg",
+      "PG",
+      "PNG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Paraguay",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q733)]",
+    "description": null,
+    "name": "Paraguay",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q733",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Heart of South America",
+      "PAR",
+      "Paraguái Tavakuairetã",
+      "pry",
+      "PRY",
+      "PY",
+      "py",
+      "Republic of Paraguay",
+      "República del Paraguay"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/PeoplesRepublicOfChina",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q148)]",
+    "description": null,
+    "name": "People's Republic of China",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q148",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "China",
+      "China PR",
+      "CHN",
+      "CN",
+      "cn",
+      "Communist China",
+      "P.R.C.",
+      "PR China",
+      "PRC",
+      "Red China",
+      "RPC",
+      "The PRC",
+      "Zhōngguó"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Peru",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q419)]",
+    "description": null,
+    "name": "Peru",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q419",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PE",
+      "pe",
+      "per",
+      "PER",
+      "Republic of Peru",
+      "Republica del Peru",
+      "República del Perú"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Philippines",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Archipelagic country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q928)]",
+    "description": null,
+    "name": "Philippines",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q928",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ph",
+      "PH",
+      "PHI",
+      "Philippine Islands",
+      "PHL",
+      "Pilipinas",
+      "Republic of the Philippines",
+      "RP",
+      "The Philippines"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Poland",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q36)]",
+    "description": null,
+    "name": "Poland",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q36",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PL",
+      "POL",
+      "Polska",
+      "Republic of Poland",
+      "Rzeczpospolita Polska"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Portugal",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southwestern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q45)]",
+    "description": null,
+    "name": "Portugal",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q45",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "POR",
+      "Portuguese Republic",
+      "PRT",
+      "PT",
+      "República Portuguesa"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Qatar",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q846)]",
+    "description": null,
+    "name": "Qatar",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q846",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "QA",
+      "qa",
+      "QAT",
+      "qat",
+      "State of Qatar"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/RepublicOfTheCongo",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Africa, capital Brazzaville. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q971)]",
+    "description": null,
+    "name": "Republic of the Congo",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q971",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cg",
+      "CG",
+      "CGO",
+      "COG",
+      "Congo",
+      "Congo Republic",
+      "Congo-Brazzaville",
+      "Rep. Congo",
+      "Repubilika ya Kongo",
+      "Republic of Congo",
+      "Republique du Congo",
+      "Republíki ya Kongó",
+      "République du Congo"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Romania",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q218)]",
+    "description": null,
+    "name": "Romania",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q218",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ro",
+      "RO",
+      "România",
+      "ROU",
+      "Roumania",
+      "Rumania"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Russia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Eastern Europe and Northern Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q159)]",
+    "description": null,
+    "name": "Russia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q159",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Federation of Russia",
+      "RF",
+      "RU",
+      "ru",
+      "RUS",
+      "Russian Federation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Rwanda",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1037)]",
+    "description": null,
+    "name": "Rwanda",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1037",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Jamhuri ya Rwanda",
+      "Republic of Rwanda",
+      "Repubulika y'u Rwanda",
+      "rw",
+      "RW",
+      "RWA",
+      "République du Rwanda",
+      "The Land of a Thousand Hills"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SaintKittsAndNevis",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q763)]",
+    "description": null,
+    "name": "Saint Kitts and Nevis",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q763",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Federation of Saint Christopher and Nevis",
+      "Federation of Saint Kitts and Nevis",
+      "Kitts & Nevis",
+      "Kitts and Nevis",
+      "KN",
+      "KNA",
+      "Saint Christopher and Nevis",
+      "SKN",
+      "St Kitts & Nevis",
+      "St Kitts and Nevis",
+      "St. Kitts & Nevis",
+      "St. Kitts and Nevis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SaintLucia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q760)]",
+    "description": null,
+    "name": "Saint Lucia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q760",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Hewanorra",
+      "Iyonola",
+      "lc",
+      "LC",
+      "LCA",
+      "lca",
+      "St Lucia",
+      "St. Lucia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SaintVincentAndTheGrenadines",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean Sea. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q757)]",
+    "description": null,
+    "name": "Saint Vincent and the Grenadines",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q757",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Saint Vincent",
+      "St Vincent",
+      "St Vincent and the Grenadines",
+      "St. Vincent",
+      "St. Vincent and the Grenadines",
+      "VC",
+      "vc",
+      "vct",
+      "VCT"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Samoa",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state made up of six islands in the Pacific Ocean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q683)]",
+    "description": null,
+    "name": "Samoa",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q683",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Independent State of Samoa",
+      "Malo Sa’oloto Tuto’atasi o Samoa",
+      "SAM",
+      "Sāmoa",
+      "Western Samoa",
+      "WS",
+      "ws",
+      "WSM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SanMarino",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in southern Europe, enclaved within Italy. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q238)]",
+    "description": null,
+    "name": "San Marino",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q238",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Most Serene Republic of San Marino",
+      "Repubblica di San Marino",
+      "San Marco",
+      "sm",
+      "SM",
+      "SMR"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SaoTomeAndPrincipe",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1039)]",
+    "description": null,
+    "name": "Sao Tome and Principe",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1039",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Democratic Republic of São Tomé and Príncipe",
+      "República Democrática de São Tomé e Príncipe",
+      "Sao Tome & Principe",
+      "ST",
+      "st",
+      "STP",
+      "São Tomé and Príncipe",
+      "São Tomé og Príncipe"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SaudiArabia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q851)]",
+    "description": null,
+    "name": "Saudi Arabia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q851",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Arab Saudi",
+      "Arabia",
+      "Kerajaan Arab Saudi",
+      "Kingdom of Saudi Arabia",
+      "KSA",
+      "SA",
+      "sa",
+      "SAU",
+      "Saudi",
+      "Saudi Arab Kingdom",
+      "Saudi Arabian Kingdom",
+      "Saudi Kingdom of Arabia",
+      "Saudia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Sauk-SuiattleIndianTribe",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Federally recognized Native American tribe in Washington state, USA. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1718707)]",
+    "description": null,
+    "name": "Sauk-Suiattle Indian Tribe",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1718707",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Sauk-Suiattle",
+      "Sauk-Suiattle Tribe"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Senegal",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country on the coast of West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1041)]",
+    "description": null,
+    "name": "Senegal",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1041",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Senegal",
+      "SEN",
+      "Senegaal",
+      "SN",
+      "sn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Serbia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q403)]",
+    "description": null,
+    "name": "Serbia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q403",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Serbia",
+      "Republika Srbija",
+      "RS",
+      "SRB",
+      "Srbija"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Seychelles",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state off the eastern coast of Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1042)]",
+    "description": null,
+    "name": "Seychelles",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1042",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Seychelles",
+      "République des Seychelles",
+      "sc",
+      "SC",
+      "SEY",
+      "SYC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SierraLeone",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1044)]",
+    "description": null,
+    "name": "Sierra Leone",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1044",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Sierra Leone",
+      "SL",
+      "sl",
+      "SLE"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Singapore",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign island country and city-state in maritime Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q334)]",
+    "description": null,
+    "name": "Singapore",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q334",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Garden City",
+      "Lion City",
+      "Republic of Singapore",
+      "Republik Singapura",
+      "S'pore",
+      "sg",
+      "SG",
+      "SGP",
+      "SIN",
+      "Singapore City"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Slovakia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q214)]",
+    "description": null,
+    "name": "Slovakia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q214",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SK",
+      "SKV",
+      "Slovak Republic",
+      "Slovenská republika",
+      "SR",
+      "SVK"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Slovenia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q215)]",
+    "description": null,
+    "name": "Slovenia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q215",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Slovenia",
+      "Republika Slovenija",
+      "SI",
+      "si",
+      "SLO",
+      "slo",
+      "Slovenija",
+      "svn",
+      "SVN"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SolomonIslands",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q685)]",
+    "description": null,
+    "name": "Solomon Islands",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q685",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "sb",
+      "SB",
+      "SLB",
+      "SOL"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Somalia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1045)]",
+    "description": null,
+    "name": "Somalia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1045",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Federal Republic of Somalia",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "SO",
+      "SOM",
+      "Soomaaliya"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SouthAfrica",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q258)]",
+    "description": null,
+    "name": "South Africa",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q258",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Aforika Borwa",
+      "Afrika Borwa",
+      "Afrika-Dzonga",
+      "Afurika Tshipembe",
+      "iNingizimu Afrika",
+      "iSewula Afrika",
+      "R.S.A.",
+      "Republic of South Africa",
+      "RSA",
+      "SA",
+      "Suid-Afrika",
+      "uMzantsi Afrika",
+      "za",
+      "ZA",
+      "ZAF",
+      "zaf"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SouthKorea",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q884)]",
+    "description": null,
+    "name": "South Korea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q884",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Choson",
+      "Daehan Minguk",
+      "Daehanminguk",
+      "Hanguk",
+      "KOR",
+      "Korea (South)",
+      "Korea Republic",
+      "KR",
+      "kr",
+      "Rep. Korea",
+      "Republic of Korea",
+      "ROK",
+      "S. Korea",
+      "Silla",
+      "SK"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SouthSudan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q958)]",
+    "description": null,
+    "name": "South Sudan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q958",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of South Sudan",
+      "Southern Sudan",
+      "SS",
+      "ss",
+      "SSD"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Spain",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in southwestern Europe with territories in Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q29)]",
+    "description": null,
+    "name": "Spain",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q29",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ES",
+      "ESP",
+      "Kingdom of Spain",
+      "Reino de España"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/SriLanka",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island country in South Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q854)]",
+    "description": null,
+    "name": "Sri Lanka",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q854",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ce",
+      "Ceylan",
+      "Ceylon",
+      "Democratic Socialist Republic of Sri Lanka",
+      "Lanka, Sri",
+      "LK",
+      "lk",
+      "LKA",
+      "lke",
+      "Serendib",
+      "sri",
+      "Sri",
+      "SRI",
+      "Srilanka",
+      "Taprobane"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/StateOfPalestine",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q219060)]",
+    "description": null,
+    "name": "State of Palestine",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q219060",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Palestine",
+      "Palestinian Authority",
+      "Palestinian National Authority",
+      "PS",
+      "PSE"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Sudan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northeast Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1049)]",
+    "description": null,
+    "name": "Sudan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1049",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "al-Sudan",
+      "as-Sudan",
+      "as-Sūdān",
+      "North Sudan",
+      "Republic of Sudan",
+      "Republic of the Sudan",
+      "sd",
+      "SD",
+      "SDN",
+      "Soudan",
+      "SUD",
+      "the Sudan"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Suriname",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q730)]",
+    "description": null,
+    "name": "Suriname",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q730",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Dutch Guiana",
+      "Republic of Surinam",
+      "Republic of Suriname",
+      "Republiek Suriname",
+      "Ripoliku Sranan",
+      "sr",
+      "SR",
+      "SUR",
+      "Surinam",
+      "Surrinam"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Sweden",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Northern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q34)]",
+    "description": null,
+    "name": "Sweden",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q34",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Kingdom of Sweden",
+      "SE",
+      "se",
+      "Sverige",
+      "SWE",
+      "Swedish Kingdom"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Switzerland",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q39)]",
+    "description": null,
+    "name": "Switzerland",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q39",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CH",
+      "CHE",
+      "Confederazione Svizzera",
+      "Confederaziun svizra",
+      "Confoederatio Helvetica",
+      "Confédération suisse",
+      "Schweizerische Eidgenossenschaft",
+      "SUI",
+      "Swiss",
+      "Swiss Confederation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Syria",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q858)]",
+    "description": null,
+    "name": "Syria",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q858",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Komara Erebî ya Sûriyê",
+      "Surya",
+      "sy",
+      "SY",
+      "SYR",
+      "Syrian Arab Republic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Taiwan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q865)]",
+    "description": null,
+    "name": "Taiwan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q865",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Blue China",
+      "China, Republic",
+      "Chinese Taipei",
+      "Chunghwa Minkuo",
+      "Chunghwa Minkwo",
+      "Chûng-fà Mìn-koet",
+      "Dài-uăng",
+      "Formosa",
+      "Free China",
+      "Ilaod",
+      "Nanasian",
+      "Nationalist China",
+      "Republic of China",
+      "Republic of China (Taiwan)",
+      "ROC",
+      "Taivang",
+      "Taivangʉ",
+      "taiwan",
+      "Taiwan ROC",
+      "Taywan",
+      "Taywang",
+      "Teywan",
+      "The ROC",
+      "Thoi-van",
+      "Tiong-hoâ Bîn-kok",
+      "Tiong-huâ-bîn-kok",
+      "TPE",
+      "TW",
+      "TWN",
+      "Tâi-oân"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Tajikistan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q863)]",
+    "description": null,
+    "name": "Tajikistan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q863",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Tajikistan",
+      "tj",
+      "TJ",
+      "TJK"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Tanzania",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in East Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q924)]",
+    "description": null,
+    "name": "Tanzania",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q924",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Jamhuri ya Muungano wa Tanzania",
+      "TZ",
+      "tz",
+      "tza",
+      "TZA",
+      "Tanzania, United Republic of",
+      "United Republic of Tanganyika and Zanzibar",
+      "United Republic of Tanzania"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Thailand",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q869)]",
+    "description": null,
+    "name": "Thailand",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q869",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Kingdom of Siam",
+      "Kingdom of Thailand",
+      "Prathet Thai",
+      "Ratcha-anachak Thai",
+      "Siam",
+      "TH",
+      "th",
+      "THA",
+      "Thai",
+      "The Kingdom of Siam",
+      "The Kingdom of Thailand"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/TheBahamas",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the West Indies. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q778)]",
+    "description": null,
+    "name": "The Bahamas",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q778",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BAH",
+      "Bahama Islands",
+      "Bahamas",
+      "BHS",
+      "BS",
+      "bs",
+      "Commonwealth of the Bahamas",
+      "Commonwealth of The Bahamas",
+      "The"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/TheGambia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1005)]",
+    "description": null,
+    "name": "The Gambia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1005",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GAM",
+      "Gambia",
+      "GM",
+      "GMB",
+      "Islamic Republic of the Gambia",
+      "Republic of the Gambia",
+      "Republic of The Gambia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Timor-Leste",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state situated on several islands in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q574)]",
+    "description": null,
+    "name": "Timor-Leste",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q574",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Democratic Republic of Timor-Leste",
+      "East Timor",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timor-Leste",
+      "Timor Leste",
+      "TL",
+      "TLS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Togo",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q945)]",
+    "description": null,
+    "name": "Togo",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q945",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "TG",
+      "tg",
+      "TGO",
+      "TOG",
+      "Togolese Republic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Tonga",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Oceania, situated on an archipelago. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q678)]",
+    "description": null,
+    "name": "Tonga",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q678",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Friendly Islands",
+      "Kingdom of Tonga",
+      "TGA",
+      "TO",
+      "to",
+      "TON",
+      "Tonga Islands"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/TrinidadAndTobago",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island sovereign state in the Caribbean. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q754)]",
+    "description": null,
+    "name": "Trinidad and Tobago",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q754",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Trinidad and Tobago",
+      "TRI",
+      "Trinidad & Tobago",
+      "TT",
+      "tt",
+      "TTO"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Tunisia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in North Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q948)]",
+    "description": null,
+    "name": "Tunisia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q948",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Tunisia",
+      "Republik Tunisia",
+      "tn",
+      "TN",
+      "TUN",
+      "Tunisian Republic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Turkey",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia and Southeast Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q43)]",
+    "description": null,
+    "name": "Turkey",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q43",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Turkey",
+      "Republic of Türkiye",
+      "TR",
+      "TUR",
+      "Türkiye",
+      "Türkiye Cumhuriyeti"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Turkmenistan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Central Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q874)]",
+    "description": null,
+    "name": "Turkmenistan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q874",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "TKM",
+      "tm",
+      "TM",
+      "Turkmenia",
+      "Türkmenistan",
+      "Türkmenistan Respublikasi"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Tuvalu",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q672)]",
+    "description": null,
+    "name": "Tuvalu",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q672",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Ellice Islands",
+      "TUV",
+      "TV",
+      "tv"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Uganda",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in east Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q1036)]",
+    "description": null,
+    "name": "Uganda",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q1036",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Jamhuri ya Uganda",
+      "Ouganda",
+      "Pearl of Africa",
+      "Republic of Uganda",
+      "The Republic of Uganda",
+      "UG",
+      "ug",
+      "UGA",
+      "Ugandah"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Ukraine",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Eastern Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q212)]",
+    "description": null,
+    "name": "Ukraine",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q212",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "UA",
+      "UKR",
+      "Ukr.",
+      "Ukraina",
+      "Ukrainia",
+      "Ukraïna"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/UnitedArabEmirates",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q878)]",
+    "description": null,
+    "name": "United Arab Emirates",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q878",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ae",
+      "AE",
+      "ARE",
+      "Emirates",
+      "the Emirates",
+      "the U.A.E.",
+      "the UAE",
+      "the United Arab Emirates",
+      "U.A.E.",
+      "UAE"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/UnitedKingdom",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in north-west Europe. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q145)]",
+    "description": null,
+    "name": "United Kingdom",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q145",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Britain",
+      "England",
+      "G B",
+      "G B R",
+      "G. B.",
+      "G. B. R.",
+      "G.B.",
+      "G.B.R.",
+      "GB",
+      "GBR",
+      "Great Britain",
+      "Great Britain and Northern Ireland",
+      "The UK",
+      "The United Kingdom of Great Britain and Northern Ireland",
+      "U K",
+      "U. K.",
+      "U.K.",
+      "UK",
+      "United Kingdom of Great Britain and Northern Ireland"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/UnitedStates",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country located primarily in North America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q30)]",
+    "description": null,
+    "name": "United States",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q30",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "America",
+      "Estados Unidos de América",
+      "Estados Unidus",
+      "Iunaite Sitete o Amerika",
+      "Merica",
+      "Murica",
+      "the States",
+      "the U.S.",
+      "the U.S. of A",
+      "the U.S. of America",
+      "the U.S.A.",
+      "the United States",
+      "the United States of America",
+      "the US",
+      "the US of A",
+      "the US of America",
+      "the USA",
+      "U. S.",
+      "U. S. A.",
+      "U.S.",
+      "U.S. of America",
+      "U.S.A.",
+      "United States of America",
+      "us",
+      "US",
+      "US of A",
+      "US of America",
+      "USA",
+      "usa",
+      "Wááshindoon Bikéyah Ałhidadiidzooígíí"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Uruguay",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q77)]",
+    "description": null,
+    "name": "Uruguay",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q77",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Eastern Republic of Uruguay",
+      "Oriental Republic of Uruguay",
+      "República Oriental del Uruguay",
+      "URU",
+      "URY",
+      "uy",
+      "UY"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Uzbekistan",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in Central Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q265)]",
+    "description": null,
+    "name": "Uzbekistan",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q265",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Oʻzbekiston",
+      "Oʻzbekiston Respublikasi",
+      "Republic of Uzbekistan",
+      "UZ",
+      "UZB"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Vanuatu",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Island country in Oceania. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q686)]",
+    "description": null,
+    "name": "Vanuatu",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q686",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Vanuatu",
+      "Ripablik blong Vanuatu",
+      "République du Vanuatu",
+      "VAN",
+      "van",
+      "vu",
+      "VU",
+      "vut",
+      "VUT"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/VaticanCity",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Holy See's independent state, an enclave within Rome, Italy. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q237)]",
+    "description": null,
+    "name": "Vatican City",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q237",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Città del Vaticano",
+      "Civitas Vaticana",
+      "Holy See",
+      "Papal State",
+      "State of Vatican City",
+      "Stato della Città del Vaticano",
+      "Status Civitatis Vaticanae",
+      "The Vatican",
+      "va",
+      "VA",
+      "VAT",
+      "vat",
+      "Vatican",
+      "Vatican City State"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Venezuela",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in northern South America. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q717)]",
+    "description": null,
+    "name": "Venezuela",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q717",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Bolivarian Republic of Venezuela",
+      "BR Venezuela",
+      "VE",
+      "VEN",
+      "Vzla"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Vietnam",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in Southeast Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q881)]",
+    "description": null,
+    "name": "Vietnam",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q881",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+      "Socialist Republic of Viet Nam",
+      "Socialist Republic of Vietnam",
+      "SRV",
+      "VIE",
+      "Viet Nam",
+      "Việt Nam",
+      "VN",
+      "VNM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Yemen",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country in West Asia. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q805)]",
+    "description": null,
+    "name": "Yemen",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q805",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Rep. Yemen",
+      "Republic of Yemen",
+      "ye",
+      "YE",
+      "YEM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Zambia",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Country at the crossroads of Central and Southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q953)]",
+    "description": null,
+    "name": "Zambia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q953",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Zambia",
+      "ZAM",
+      "ZED",
+      "Zed",
+      "ZM",
+      "zm",
+      "ZMB"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SovereignState/Zimbabwe",
+    "@type": "https://openminds.om-i.org/types/SovereignState",
+    "definition": "Sovereign state in southern Africa. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q954)]",
+    "description": null,
+    "name": "Zimbabwe",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q954",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Republic of Zimbabwe",
+      "Rhodesia",
+      "Southern Rhodesia",
+      "ZIM",
+      "Zimbabwe Rhodesia",
+      "ZW",
+      "ZWE"
+    ]
+  }
+]

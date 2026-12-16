@@ -1,0 +1,674 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/AIL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, inferior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "AIL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/AIR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, inferior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "AIR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ALI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, left and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ALI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ALS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, left and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ALS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ARI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, right and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ARI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ARS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, right and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ARS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ASL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, superior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ASL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ASR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards anterior, superior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ASR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/IAL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, anterior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IAL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/IAR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, anterior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IAR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ILA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, left and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ILA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/ILP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, left and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ILP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/IPL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, posterior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IPL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/IPR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, posterior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IPR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/IRA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, right and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IRA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/IRP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards inferior, right and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IRP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LAI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, anterior and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LAI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LAS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, anterior and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LAS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LIA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, inferior and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LIA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LIP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, inferior and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LIP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LPI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, posterior and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LPI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LPS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, posterior and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LPS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LSA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, superior and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LSA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/LSP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards left, superior and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "LSP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PIL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, inferior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PIL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PIR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, inferior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PIR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PLI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, left and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PLI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PLS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, left and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PLS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PRI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, right and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PRI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PRS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, right and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PRS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PSL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, superior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PSL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/PSR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards posterior, superior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PSR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RAI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, anterior and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RAI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RAS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, anterior and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RAS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RIA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, inferior and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RIA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RIP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, inferior and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RIP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RPI",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, posterior and inferior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RPI",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RPS",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, posterior and superior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RPS",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RSA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, superior and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RSA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/RSP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards right, superior and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "RSP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SAL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, anterior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SAL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SAR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, anterior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SAR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SLA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, left and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SLA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SLP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, left and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SLP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SPL",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, posterior and left, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SPL",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SPR",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, posterior and right, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SPR",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SRA",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, right and anterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SRA",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/anatomicalAxesOrientation/SRP",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation",
+    "definition": "X, Y, Z axes are oriented towards superior, right and posterior, respectively.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SRP",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

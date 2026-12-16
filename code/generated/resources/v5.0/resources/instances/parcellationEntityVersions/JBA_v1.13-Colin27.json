@@ -1,0 +1,5161 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-1_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_postcentralGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-1_PM-v8.2",
+    "name": "Area 1 (PostCG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-25_PM-v16.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_frontalCingulateGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-25"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-25_PM-v16.0",
+    "name": "Area 25 (sACC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v16.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-2_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_postcentralGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-2_PM-v3.2",
+    "name": "Area 2 (PostCS)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-33_PM-v16.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_frontalCingulateGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-33"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-33_PM-v16.0",
+    "name": "Area 33 (ACC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v16.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-3a_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_postcentralGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-3a"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-3a_PM-v8.2",
+    "name": "Area 3a (PostCG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-3b_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_postcentralGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-3b"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-3b_PM-v8.2",
+    "name": "Area 3b (PostCG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-44_PM-v7.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorFrontalGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-44"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-44_PM-v7.2",
+    "name": "Area 44 (IFG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v7.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-45_PM-v7.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorFrontalGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-45"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-45_PM-v7.2",
+    "name": "Area 45 (IFG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v7.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-4a_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_precentralGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-4a"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-4a_PM-v9.2",
+    "name": "Area 4a (PreCG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-4p_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_precentralGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-4p"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-4p_PM-v9.2",
+    "name": "Area 4p (PreCG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-5Ci_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-5Ci"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-5Ci_PM-v8.2",
+    "name": "Area 5Ci (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-5L_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-5L"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-5L_PM-v8.2",
+    "name": "Area 5L (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-5M_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-5M"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-5M_PM-v8.2",
+    "name": "Area 5M (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-7A_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-7A"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-7A_PM-v8.2",
+    "name": "Area 7A (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-7M_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-7M"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-7M_PM-v8.2",
+    "name": "Area 7M (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-7PC_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-7PC"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-7PC_PM-v8.2",
+    "name": "Area 7PC (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-7P_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-7P"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-7P_PM-v8.2",
+    "name": "Area 7P (SPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-FG1_PM-v1.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fusiformGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-FG1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-FG1_PM-v1.2",
+    "name": "Area FG1 (FusG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v1.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-FG2_PM-v1.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fusiformGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-FG2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-FG2_PM-v1.2",
+    "name": "Area FG2 (FusG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v1.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-FG3_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fusiformGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-FG3"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-FG3_PM-v6.0",
+    "name": "Area FG3 (FusG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-FG4_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fusiformGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-FG4"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-FG4_PM-v6.0",
+    "name": "Area FG4 (FusG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Fo1_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_medialOrbitofrontalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Fo1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Fo1_PM-v3.2",
+    "name": "Area Fo1 (OFC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Fo2_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_medialOrbitofrontalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Fo2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Fo2_PM-v3.2",
+    "name": "Area Fo2 (OFC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Fo3_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_medialOrbitofrontalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Fo3"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Fo3_PM-v3.2",
+    "name": "Area Fo3 (OFC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Fp1_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_frontalPole"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Fp1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Fp1_PM-v2.2",
+    "name": "Area Fp1 (FPole)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Fp2_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_frontalPole"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Fp2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Fp2_PM-v2.2",
+    "name": "Area Fp2 (FPole)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Id1_PM-v11.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_dysgranularInsula"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Id1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Id1_PM-v11.0",
+    "name": "Area Id1 (Insula)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Ig1_PM-v11.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_granularInsula"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Ig1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Ig1_PM-v11.0",
+    "name": "Area Ig1 (Insula)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-Ig2_PM-v11.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_granularInsula"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-Ig2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-Ig2_PM-v11.0",
+    "name": "Area Ig2 (Insula)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-OP1_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_parietalOperculum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-OP1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-OP1_PM-v9.2",
+    "name": "Area OP1 (POperc)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-OP2_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_parietalOperculum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-OP2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-OP2_PM-v9.2",
+    "name": "Area OP2 (POperc)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-OP3_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_parietalOperculum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-OP3"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-OP3_PM-v9.2",
+    "name": "Area OP3 (POperc)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-OP4_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_parietalOperculum"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-OP4"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-OP4_PM-v9.2",
+    "name": "Area OP4 (POperc)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PF_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PF"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PF_PM-v9.2",
+    "name": "Area PF (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PFcm_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PFcm"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PFcm_PM-v9.2",
+    "name": "Area PFcm (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PFm_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PFm"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PFm_PM-v9.2",
+    "name": "Area PFm (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PFop_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PFop"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PFop_PM-v9.2",
+    "name": "Area PFop (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PFt_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PFt"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PFt_PM-v9.2",
+    "name": "Area PFt (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PGa_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PGa"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PGa_PM-v9.2",
+    "name": "Area PGa (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-PGp_PM-v9.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_inferiorParietalLobule"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-PGp"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-PGp_PM-v9.2",
+    "name": "Area PGp (IPL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v9.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-TE-1.0_PM-v5.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_HeschlsGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-TE-1.0"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-TE-1.0_PM-v5.0",
+    "name": "Area TE 1.0 (HESCHL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v5.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-TE-1.1_PM-v5.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_HeschlsGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-TE-1.1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-TE-1.1_PM-v5.0",
+    "name": "Area TE 1.1 (HESCHL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v5.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-TE-1.2_PM-v5.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_HeschlsGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-TE-1.2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-TE-1.2_PM-v5.0",
+    "name": "Area TE 1.2 (HESCHL)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v5.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-TE-3_PM-v5.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_superiorTemporalGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-TE-3"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-TE-3_PM-v5.0",
+    "name": "Area TE 3 (STG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v5.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hIP1_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_intraparietalSulcus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hIP1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hIP1_PM-v6.0",
+    "name": "Area hIP1 (IPS)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hIP2_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_intraparietalSulcus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hIP2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hIP2_PM-v6.0",
+    "name": "Area hIP2 (IPS)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hIP3_PM-v8.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_intraparietalSulcus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hIP3"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hIP3_PM-v8.2",
+    "name": "Area hIP3 (IPS)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v8.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc1_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_occipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc1_PM-v2.2",
+    "name": "Area hOc1 (V1, 17, CalcS)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc2_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_occipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc2_PM-v2.2",
+    "name": "Area hOc2 (V2, 18)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc3d_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_dorsalOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc3d"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc3d_PM-v2.2",
+    "name": "Area hOc3d (Cuneus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc3v_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_ventralOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc3v"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc3v_PM-v3.2",
+    "name": "Area hOc3v (LingG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc4d_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_dorsalOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc4d"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc4d_PM-v2.2",
+    "name": "Area hOc4d (Cuneus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc4la_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_lateralOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc4la"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc4la_PM-v3.2",
+    "name": "Area hOc4la (LOC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc4lp_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_lateralOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc4lp"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc4lp_PM-v3.2",
+    "name": "Area hOc4lp (LOC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc4v_PM-v3.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_ventralOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc4v"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc4v_PM-v3.2",
+    "name": "Area hOc4v (LingG)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v3.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-hOc5_PM-v2.2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_lateralOccipitalCortex"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-hOc5"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-hOc5_PM-v2.2",
+    "name": "Area hOc5 (LOC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v2.2",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-s24_PM-v16.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_frontalCingulateGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-s24"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-s24_PM-v16.0",
+    "name": "Area s24 (sACC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v16.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Area-s32_PM-v16.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_frontalCingulateGyrus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Area-s32"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Area-s32_PM-v16.0",
+    "name": "Area s32 (sACC)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v16.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_CA1_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_CA1"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_CA1_PM-v11b.0",
+    "name": "CA1 (Hippocampus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_CA2_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_CA2"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_CA2_PM-v11b.0",
+    "name": "CA2 (Hippocampus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_CA3_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_CA3"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_CA3_PM-v11b.0",
+    "name": "CA3 (Hippocampus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_CM_PM-v6.1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_amygdaloidGroups"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_CM"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_CM_PM-v6.1",
+    "name": "CM (Amygdala)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.1",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Ch-123_PM-v4.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_magnocellularGroup"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Ch-123"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Ch-123_PM-v4.0",
+    "name": "Ch 123 (Basal Forebrain)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v4.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Ch-4_PM-v4.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_sublenticularBasalForebrain"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Ch-4"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Ch-4_PM-v4.0",
+    "name": "Ch 4 (Basal Forebrain)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v4.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_DG_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_DG"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_DG_PM-v11b.0",
+    "name": "DG (Hippocampus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Dorsal-Dentate-Nucleus_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_dentateNucleus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Dorsal-Dentate-Nucleus"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Dorsal-Dentate-Nucleus_PM-v6.0",
+    "name": "Dorsal Dentate Nucleus (Cerebellum)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Entorhinal-Cortex_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Entorhinal-Cortex"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Entorhinal-Cortex_PM-v11b.0",
+    "name": "Entorhinal Cortex",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Fastigial-Nucleus_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_cerebellarNuclei"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Fastigial-Nucleus"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Fastigial-Nucleus_PM-v6.0",
+    "name": "Fastigial Nucleus (Cerebellum)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_HATA_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_HATA"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_HATA_PM-v11b.0",
+    "name": "HATA (Hippocampus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_IF_PM-v6.1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fiberMasses"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_IF"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_IF_PM-v6.1",
+    "name": "IF (Amygdala)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.1",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Interposed-Nucleus_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_cerebellarNuclei"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Interposed-Nucleus"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Interposed-Nucleus_PM-v6.0",
+    "name": "Interposed Nucleus (Cerebellum)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_LB_PM-v6.1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_amygdaloidGroups"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_LB"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_LB_PM-v6.1",
+    "name": "LB (Amygdala)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.1",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_MF_PM-v6.1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fiberMasses"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_MF"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_MF_PM-v6.1",
+    "name": "MF (Amygdala)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.1",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_SF_PM-v6.1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_amygdaloidGroups"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_SF"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_SF_PM-v6.1",
+    "name": "SF (Amygdala)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.1",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Subiculum_PM-v11b.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_hippocampalFormation"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Subiculum"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Subiculum_PM-v11b.0",
+    "name": "Subiculum (Hippocampus)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v11b.0",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_VTM_PM-v6.1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_fiberMasses"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_VTM"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_VTM_PM-v6.1",
+    "name": "VTM (Amygdala)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.1",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntityVersion/JBA_v1.13-Colin27_Ventral-Dentate-Nucleus_PM-v6.0",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntityVersion",
+    "abbreviation": null,
+    "additionalRemarks": null,
+    "alternateName": null,
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.om-i.org/types/AtlasAnnotation",
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.om-i.org/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": {
+          "@id": "https://openminds.om-i.org/instances/annotationCriteriaType/probabalisticAnnotation"
+        },
+        "inspiredBy": null,
+        "internalIdentifier": null,
+        "laterality": [
+          {
+            "@id": "https://openminds.om-i.org/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_dentateNucleus"
+      }
+    ],
+    "isVersionOf": {
+      "@id": "https://openminds.om-i.org/instances/parcellationEntity/JBA_Ventral-Dentate-Nucleus"
+    },
+    "lookupLabel": "JBA_v1.13-Colin27_Ventral-Dentate-Nucleus_PM-v6.0",
+    "name": "Ventral Dentate Nucleus (Cerebellum)",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "v1.13-Colin27, PM-v6.0",
+    "versionInnovation": null
+  }
+]

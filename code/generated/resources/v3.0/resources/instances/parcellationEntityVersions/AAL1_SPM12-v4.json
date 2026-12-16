@@ -1,0 +1,2927 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_ACIN",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "ACIN",
+    "additionalRemarks": null,
+    "alternateName": [
+      "CIA",
+      "Cingulum_Ant"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4001",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4002",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_ACIN",
+    "name": "anterior cingulate and paracingulate gyri",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_AG",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "AG",
+    "additionalRemarks": null,
+    "alternateName": [
+      "GA",
+      "Angular"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6221",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6222",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_AG",
+    "name": "angular gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_AMYG",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "AMYG",
+    "additionalRemarks": null,
+    "alternateName": [
+      "AMYGD",
+      "Amygdala"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4201",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4202",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_AMYG",
+    "name": "amygdala",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_CAU",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "CAU",
+    "additionalRemarks": null,
+    "alternateName": [
+      "NC",
+      "Caudate"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7001",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7002",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_CAU",
+    "name": "caudate nucleus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F1",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F1",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F1",
+      "Frontal_Sup"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2101",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2102",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F1",
+    "name": "superior frontal gyrus, dorsolateral",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F1M",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F1M",
+    "additionalRemarks": null,
+    "alternateName": [
+      "FM",
+      "Frontal_Sup_Medial"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2601",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2602",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F1M",
+    "name": "superior frontal gyrus, medial",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F1MO",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F1MO",
+    "additionalRemarks": null,
+    "alternateName": [
+      "FMO",
+      "Frontal_Med_Orb"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2611",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2612",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F1MO",
+    "name": "superior frontal gyrus, medial orbital",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F1O",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F1O",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F1O",
+      "Frontal_Sup_Orb"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2111",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2112",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F1O",
+    "name": "superior frontal gyrus, orbital part",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F2",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F2",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F2",
+      "Frontal_Mid"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2201",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2202",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F2",
+    "name": "middle frontal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F2O",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F2O",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F2O",
+      "Frontal_Mid_Orb"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2211",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2212",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F2O",
+    "name": "middle frontal gyrus, orbital part",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F3O",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F3O",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F3O",
+      "Frontal_Inf_Orb"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2321",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2322",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F3O",
+    "name": "inferior frontal gyrus, orbital part",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F3OP",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F3OP",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F3OP",
+      "Frontal_Inf_Oper"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2301",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2302",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F3OP",
+    "name": "inferior frontal gyrus, opercular part",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_F3T",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "F3T",
+    "additionalRemarks": null,
+    "alternateName": [
+      "F3T",
+      "Frontal_Inf_Tri"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2311",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2312",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_F3T",
+    "name": "inferior frontal gyrus, triangular part",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_FUSI",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "FUSI",
+    "additionalRemarks": null,
+    "alternateName": [
+      "FUSI",
+      "Fusiform"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5401",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5402",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_FUSI",
+    "name": "fusiform gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_GR",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "GR",
+    "additionalRemarks": null,
+    "alternateName": [
+      "GR",
+      "Rectus"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2701",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2702",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_GR",
+    "name": "gyrus rectus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_HES",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "HES",
+    "additionalRemarks": null,
+    "alternateName": [
+      "HESCHL",
+      "Heschl"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8101",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8102",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_HES",
+    "name": "Heschl gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_HIP",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "HIP",
+    "additionalRemarks": null,
+    "alternateName": [
+      "HIPPO",
+      "Hippocampus"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4101",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4102",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_HIP",
+    "name": "hippocampus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_IN",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "IN",
+    "additionalRemarks": null,
+    "alternateName": [
+      "IN",
+      "Insula"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "3001",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "3002",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_IN",
+    "name": "insula",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_LING",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "LING",
+    "additionalRemarks": null,
+    "alternateName": [
+      "LING",
+      "Lingual"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5021",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5022",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_LING",
+    "name": "lingual gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_MCIN",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "MCIN",
+    "additionalRemarks": null,
+    "alternateName": [
+      "CINM",
+      "Cingulum_Mid"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4011",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4012",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_MCIN",
+    "name": "median cingulate and paracingulate gyri",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_O1",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "O1",
+    "additionalRemarks": null,
+    "alternateName": [
+      "O1",
+      "Occipital_Sup"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5101",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5102",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_O1",
+    "name": "superior occipital gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_O2",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "O2",
+    "additionalRemarks": null,
+    "alternateName": [
+      "O2",
+      "Occipital_Mid"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5201",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5202",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_O2",
+    "name": "middle occipital gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_O3",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "O3",
+    "additionalRemarks": null,
+    "alternateName": [
+      "O3",
+      "Occipital_Inf"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5301",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5302",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_O3",
+    "name": "inferior occipital gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_OC",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "OC",
+    "additionalRemarks": null,
+    "alternateName": [
+      "COB",
+      "Olfactory"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2501",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2502",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_OC",
+    "name": "olfactory cortex",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_P1",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "P1",
+    "additionalRemarks": null,
+    "alternateName": [
+      "P1",
+      "Parietal_Sup"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6101",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6102",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_P1",
+    "name": "superior parietal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_P2",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "P2",
+    "additionalRemarks": null,
+    "alternateName": [
+      "P2",
+      "Parietal_Inf"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6201",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6202",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_P2",
+    "name": "inferior parietal, but supramarginal and\nangular gyri",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PAL",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PAL",
+    "additionalRemarks": null,
+    "alternateName": [
+      "PALL",
+      "Pallidum"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7021",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7022",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PAL",
+    "name": "lenticular nucleus, pallidum",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PCIN",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PCIN",
+    "additionalRemarks": null,
+    "alternateName": [
+      "CIP",
+      "Cingulum_Post"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4021",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4022",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PCIN",
+    "name": "posterior cingulate gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PCL",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PCL",
+    "additionalRemarks": null,
+    "alternateName": [
+      "LPC",
+      "Paracentralobule"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6401",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6402",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PCL",
+    "name": "paracentral lobule",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PHIP",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PHIP",
+    "additionalRemarks": null,
+    "alternateName": [
+      "PARA_HIPPO",
+      "ParaHippocampal"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4111",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "4112",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PHIP",
+    "name": "parahippocampal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_POST",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "POST",
+    "additionalRemarks": null,
+    "alternateName": [
+      "PA",
+      "Postcentral"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6001",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6002",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_centralRegion"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_POST",
+    "name": "postcentral gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PQ",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PQ",
+    "additionalRemarks": null,
+    "alternateName": [
+      "PQ",
+      "Precuneus"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6301",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6302",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PQ",
+    "name": "precuneus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PRE",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PRE",
+    "additionalRemarks": null,
+    "alternateName": [
+      "FA",
+      "Precentral"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2001",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2002",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_centralRegion"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PRE",
+    "name": "precentral gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_PUT",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "PUT",
+    "additionalRemarks": null,
+    "alternateName": [
+      "NL",
+      "Putamen"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7011",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7012",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_PUT",
+    "name": "lenticular nucleus, putamen",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_Q",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "Q",
+    "additionalRemarks": null,
+    "alternateName": [
+      "Q",
+      "Cuneus"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5011",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5012",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_Q",
+    "name": "cuneus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_RO",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "RO",
+    "additionalRemarks": null,
+    "alternateName": [
+      "OR",
+      "Rolandic_Oper"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2331",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2332",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_centralRegion"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_RO",
+    "name": "rolandic operculum",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_SMA",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "SMA",
+    "additionalRemarks": null,
+    "alternateName": [
+      "SMA",
+      "Supp_Motor_Area"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2401",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "2402",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_SMA",
+    "name": "supplementary motor area",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_SMG",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "SMG",
+    "additionalRemarks": null,
+    "alternateName": [
+      "GSM",
+      "SupraMarginal"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6211",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "6212",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_SMG",
+    "name": "supramarginal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_T1",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "T1",
+    "additionalRemarks": null,
+    "alternateName": [
+      "T1",
+      "Temporal_Sup"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8111",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8112",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_T1",
+    "name": "superior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_T1P",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "T1P",
+    "additionalRemarks": null,
+    "alternateName": [
+      "T1A",
+      "Temporal_Pole_Sup"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8121",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8122",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_T1P",
+    "name": "temporal pole: superior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_T2",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "T2",
+    "additionalRemarks": null,
+    "alternateName": [
+      "T2",
+      "Temporal_Mid"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8201",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8202",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_T2",
+    "name": "middle temporal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_T2P",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "T2P",
+    "additionalRemarks": null,
+    "alternateName": [
+      "T2A",
+      "Temporal_Pole_Mid"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8211",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8212",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_T2P",
+    "name": "temporal pole: middle temporal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_T3",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "T3",
+    "additionalRemarks": null,
+    "alternateName": [
+      "T3",
+      "Temporal_Inf"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8301",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "8302",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_T3",
+    "name": "inferior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_THA",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "THA",
+    "additionalRemarks": null,
+    "alternateName": [
+      "THA",
+      "Thalamus"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7101",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "7102",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_THA",
+    "name": "thalamus",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/parcellationEntityVersion/AAL1_SPM12-v4_V1",
+    "@type": "https://openminds.ebrains.eu/sands/ParcellationEntityVersion",
+    "abbreviation": "V1",
+    "additionalRemarks": null,
+    "alternateName": [
+      "V1",
+      "Calcarine"
+    ],
+    "correctedName": null,
+    "hasAnnotation": [
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5001",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/left"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      },
+      {
+        "@type": "https://openminds.ebrains.eu/sands/AtlasAnnotation",
+        "anchorPoint": null,
+        "criteria": null,
+        "criteriaQualityType": {
+          "@id": "https://openminds.ebrains.eu/instances/criteriaQualityType/processive"
+        },
+        "criteriaType": null,
+        "inspiredBy": null,
+        "internalIdentifier": "5002",
+        "laterality": [
+          {
+            "@id": "https://openminds.ebrains.eu/instances/laterality/right"
+          }
+        ],
+        "preferredVisualization": null,
+        "specification": null,
+        "type": null
+      }
+    ],
+    "hasParent": [
+      {
+        "@id": "https://openminds.ebrains.eu/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SPM12-v4_V1",
+    "name": "calcarine fissure and surrounding cortex",
+    "ontologyIdentifier": null,
+    "relationAssessment": null,
+    "versionIdentifier": "SPM12, v4",
+    "versionInnovation": null
+  }
+]

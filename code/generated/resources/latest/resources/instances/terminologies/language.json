@@ -1,0 +1,137 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/dutch",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "Dutch",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/english",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "English",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/french",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "French",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/german",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "German",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/greek",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "Greek",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/italian",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "Italian",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/norwegian",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "Norwegian",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/spanish",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "Spanish",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/language/swedish",
+    "@type": "https://openminds.om-i.org/types/Language",
+    "definition": null,
+    "description": null,
+    "name": "Swedish",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

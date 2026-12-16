@@ -1,0 +1,3580 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/3DComputerGraphicModeling",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "3D computer graphic modeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/3DPolarizedLightImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'3D polarized light imaging' (synonym: 3D-PLI) is a 3D reconstruction process of high-resoluted image data originating from polorized light microscopy.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "3D polarized light imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/3DScanning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "3D scanning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/CLARITY_TDE",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "CLARITY/TDE",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/DABStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In a 'DAB staining', the organic compound DAB (3, 3'-diaminobenzidine) is oxidized in presence of peroxidase and hydrogen peroxide resulting in deposition of a brown, alcohol-insoluble precipitate which can be used in immunohistochemical and blotting applications.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "DAB staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "3,3′-Diaminobenzidine staining"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/DAPiStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A nuclear-specific staining technique where DAPi (4′,6-diamidino-2-phenylindole) is used as a dye.",
+    "description": "DAPi, or 4′,6-diamidino-2-phenylindole, is a blue fluorescent dye that bind strongly to adenine-thymine (AT) rich regions in DNA. It is used extensively in fluorescence microscopy and can be used on both fixated and living cells.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "DAPi staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "4′,6-diamidino-2-phenylindole staining",
+      "DAPi stain"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/DNAMethylationAnalysis",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A 'DNA methylation analysis' studies chromosomal patterns of DNA or histone modification by methyl groups ([modified from Nature.com](https://www.nature.com/subjects/methylation-analysis)).",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0779582",
+    "knowledgeSpaceLink": null,
+    "name": "DNA methylation analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "methylation analysis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/DNASequencing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'DNA sequencing' refers to a group of techniques that are used to determine the order of nucleotides (nucleic acid sequence) in DNA. [adapted from [wikipedia](https://en.wikipedia.org/wiki/DNA_sequencing)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0783031",
+    "knowledgeSpaceLink": null,
+    "name": "DNA sequencing",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/OBI_0000626",
+    "synonym": [
+      "deoxyribonucleic acid sequencing",
+      "deoxyribonucleic acid sequencing assay",
+      "DNA sequencing assay",
+      "DNA-Seq"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/GolgiStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Golgi staining' includes several silver staining techniques in which fixed tissue is impregnated with silver nitrate and potassium dichromate resulting in the complete staining of some nerve cells while other cells are not stained at all. [adapted from InterLex](http://uri.interlex.org/ilx_0104713)",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0104713",
+    "knowledgeSpaceLink": null,
+    "name": "Golgi staining",
+    "preferredOntologyIdentifier": "http://uri.neuinfo.org/nif/nifstd/birnlex_2243",
+    "synonym": [
+      "Golgi method",
+      "black reaction"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/HEStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An 'H&E staining' combines the two histological stains hematoxylin and eosin which highlight a large portion of microscopic anatomy in a tissue. It is therefore the most widely used stain in medical and histopathological diagnosis.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "H&E staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HE staining",
+      "hematoxylin and eosin staining",
+      "hematoxylin-eosin staining"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/HPCSimulation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "HPC simulation",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "High Performance Computing simulation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/HoechstStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A nuclear-specific staining technique where a Hoechst dye is used.",
+    "description": "Hoechst dyes are part of a family of blue fluorescent dye that bind to DNA. It acts similarly as DAPi and can also be used on both fixated and living cells.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Hoechst staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Hoechst stain"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/NisslStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "The term 'Nissl staining' refers to various basic dyes (e.g., aniline, thionine, cresyl violet) that selectively label negatively charged molecules (e.g., DNA, RNA) and are therefore typically used to highlight important structural features of cell bodies.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Nissl staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Nissl",
+      "Nissl method"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/PCRBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any genotyping technique that uses polymerase chain reaction (PCR) to amplify specific DNA regions and determine genetic variants through amplification-associated detection methods, potentially incorporating restriction enzyme digestion, fragment analysis, or sequencing.",
+    "description": null,
+    "name": "PCR-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PCR genotyping",
+      "polymerase chain reaction-based genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/RNASequencing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'RNA sequencing' refers to a group of techniques that are used to (directly or indirectly) determine the order of nucleotides (nucleic acid sequence) in RNA.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0782092",
+    "knowledgeSpaceLink": null,
+    "name": "RNA sequencing",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/OBI_0001177",
+    "synonym": [
+      "ribonucleic acid sequencing",
+      "ribonucleic acid sequencing assay",
+      "RNA sequencing assay",
+      "RNA-Seq"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/RamanSpectroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A spectroscopic technique where scattered light is used to measure the vibrational energy modes of a sample. It relies upon inelastic scattering of photons (Raman scattering) and can provide both chemical and structural information.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Raman spectroscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/SDSDigestedFreezeFractureReplicaLabeling",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SDS-digested freeze-fracture replica labeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/SWITCHImmunohistochemistry",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "SWITCH immunohistochemistry",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/TDEClearing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "TDE clearing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/TimmsStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A technique used to selectively visualize a variety of metals (e.g. zinc, copper, iron) in biological tissue based on sulphide-precipitation of metals in the tissue.",
+    "description": "The principle of this technique is that metals in the tissue can be transformed histochemically to metal sulphide. Subsequently, metal sulphide catalyze the reduction of silver ions by a reducing agent to metallic grains that are visible under a light or electron microscope.",
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0107265",
+    "knowledgeSpaceLink": null,
+    "name": "Timm's staining",
+    "preferredOntologyIdentifier": "http://uri.neuinfo.org/nif/nifstd/birnlex_2248",
+    "synonym": [
+      "Timm's stain",
+      "Timm's sulfide silver staining"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/activityModulationTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "activity modulation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/anaesthesiaAdministration",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anaesthesia administration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/anaesthesiaMonitoring",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anaesthesia monitoring",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/anaesthesiaTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anaesthesia technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/angiography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Imaging technique for anatomical and structural details of the vascular system [adapted from [National Library of Medicine](https://www.ncbi.nlm.nih.gov/books/NBK557477/)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739420",
+    "knowledgeSpaceLink": null,
+    "name": "angiography",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/87",
+    "synonym": [
+      "angiographic technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/anterogradeTracing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Anterograde tracing is a technique used to trace axonal projections from their source (the cell body or soma) to their point of termination (the synapse).",
+    "description": "Anterograde tracers are taken up by neuronal cell bodies at the injection site and travel to the axon terminals. Anterograde tracing techniques allow for a detailed assessment of neuronal connections between a target population of neurons and their outputs throughout the nervous system.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anterograde tracing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/anthropometry",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A measurement technique that involves systematically measuring the physical dimensions, size, weight, and proportions of the human or other primate body.",
+    "description": null,
+    "name": "anthropometry",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "anthropometric assessment",
+      "anthropometric measurement"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/archivalDataRetrieval",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A secondary data collection technique that involves systematically extracting information from existing records, documents, or datasets to investigate research questions.",
+    "description": null,
+    "name": "archival data retrieval",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "archival records retrieval"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/autoradiography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Autoradiography' is a photography technique that creates images of a radioactive source (e.g., molecules or fragments of molecules that have been radioactively labeled) by the direct exposure to an imaging media (e.g., X-ray film or nuclear emulsion)",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0439300",
+    "knowledgeSpaceLink": null,
+    "name": "autoradiography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/avidinBiotinComplexStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "avidin-biotin complex staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ABC staining"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/beta-galactosidaseStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "beta-galactosidase staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/biocytinStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In 'biocytin staining' the chemical compound biocytin is used to highlight morphological details of nerve cells.",
+    "description": "Biocytin staining is a technique commonly used in combination with intracellular electrophysiology for post-hoc recovery of morphological details of the studied neurons. For this, the chemical compound biocytin is included in the electrode in order to fill the studied cell. It allows for the visualisation of the dendritic arborization and the regions targeted by the axons of the studied neurons.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "biocytin staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "biocytin filling",
+      "biocytin labeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/bloodSampling",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Blood sampling' is the process of obtaining blood from a body for purpose of medical diagnosis and/or evaluation of an indication for treatment, further medical tests or other procedures.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0782225",
+    "knowledgeSpaceLink": null,
+    "name": "blood sampling",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/OBI_1110095",
+    "synonym": [
+      "blood collection",
+      "blood harvesting"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/brightfieldMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Brightfield microscopy is an optical microscopy techniques, in which illumination light is transmitted through the sample and the contrast is generated by the absorption of light in dense areas of the specimen.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739719",
+    "knowledgeSpaceLink": null,
+    "name": "brightfield microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/238",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/calciumImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "calcium imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/callosotomy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "callosotomy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/cartesianK-spaceSamplingTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A k-space sampling strategy that follows a rectilinear grid.",
+    "description": null,
+    "name": "cartesian k-space sampling technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/cellAttachedPatchClamp",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Cell-attached patch clamp' is an intracellular electrophysiology technique that fully preserves the intracellular integrity by forming a megaohm or gigaohm seal, leaving the cell membrane intact.",
+    "description": "Cell-attached patch clamp is a patch clamp recording technique used in electrophysiology in which the intracellular integrity of the cell is preserved. Patches are formed using either a ‘loose seal’ (mega ohm resistance) or a ‘tight seal’ (giga ohm resistance) without rupturing the cell membrane. A loose seal is used for recording action potential currents, whereas a tight seal is required for evoking action potentials in the attached cell and for recording resting and synaptic potentials.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cell attached patch clamp",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/chemiluminescenceImmunoassay",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An immunoassay that detects or quantifies a target substance by measuring light emitted from a chemical reaction associated with an antibody–antigen binding event.",
+    "description": null,
+    "name": "chemiluminescence immunoassay",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "chemiluminescent immunoassay",
+      "CLIA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/closedEndedQuestioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which respondents are presented with predefined questions using standardized wording and order, with answers restricted to predefined response options or categories without allowing free-text responses.",
+    "description": null,
+    "name": "closed-ended questioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "closed-response questioning",
+      "fixed-response questioning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/coherentAntiStokesRamanSpectroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A nonlinear Raman spectroscopy technique that employs multiple photons to address molecular vibrations, and produces a coherent signal. It uses a Stokes frequency stimulation beam and an anti-Stokes frequency beam is observed [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Coherent_anti-Stokes_Raman_spectroscopy)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "coherent anti-Stokes Raman spectroscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "coherent anti-Stokes Raman scattering spectroscopy",
+      "CARS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/coherentStokesRamanSpectroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A nonlinear Raman spectroscopy technique that employs multiple photons to address molecular vibrations, and produces a coherent signal. It uses an anti-Stokes frequency stimulation beam and a Stokes frequency beam is observed [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Coherent_anti-Stokes_Raman_spectroscopy)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "coherent Stokes Raman spectroscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CSRS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/computerTomography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Computer tomogoraphy' is a noninvasive medical imaging technique where a computer generates multiple X-ray scans to obtain detailed internal 3D image of the body.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "computer tomography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CAT",
+      "computed axial tomography",
+      "computed tomography",
+      "computertomography",
+      "CT"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/confocalMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Confocal microscopy is a specialized fluorescence microscopy technique that uses pinholes to reject out-of-focus light.",
+    "description": "Confocal microscopy focuses light onto a defined spot at a specific depth within a fluorescent sample to eliminate out-of-focus glare, and increase resolution and contrast in the micrographs.",
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739731",
+    "knowledgeSpaceLink": null,
+    "name": "confocal microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/157",
+    "synonym": [
+      "confocal microscopy technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/contrastAgentAdministration",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A 'contrast agent administration' is a (typically) oral or intraveneous administration of a chemical compound to improve the visibility of internal body structures of a subject in a subsequent imaging technique.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "contrast agent administration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/contrastEnhancement",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "contrast enhancement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/cortico-corticalEvokedPotentialMapping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Cortico-cortical evoked potential (CCEP) mapping is used to identify the effective connectivity between distinct neuronal populations based on multiple CCEP measurements across (parts of) the brain in response to direct electrical stimulation (typically at various locations).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cortico-cortical evoked potential mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CCEP mapping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/craniotomy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "craniotomy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/cryosectioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Cutting of specimen in cryo/freezing conditions typically resulting in micromillimeter thin slices.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cryosectioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cryosection procedure",
+      "frozen section procedure"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/currentClamp",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Current clamp is a technique in which the amount of current injected into the cell is controlled, which allows for the detection of changes in the transmembrane voltage resulting from ion channel activity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "current clamp",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/darkfieldMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Darkfield microscopy is an optical microscopy technique in which illumination light is transmitted through the sample so that it does not directly enter the optics and contrast is generated by the differential scattering of light within the specimen.",
+    "description": "Darkfield microscopy is an optical microscopy technique that generates contrast by differentially filtering scatter and unscattered light. Specifically it transmits scattered light and blocks unscattered light. The effect is to make the areas of a transparent sample that scatter light appear brighter than those that do not scatter light. A dark background is used (i.e. the light source is not directly behind the sample in the optical path) so that unscattered light does not overwhelm the scattered light.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "darkfield microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "dark-field microscopy",
+      "dark field microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/differentialInterferenceContrastMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An optical microscopy technique, used to enhance the contrast in unstained, transparent samples [taken from [Wikipedia](https://en.wikipedia.org/wiki/Differential_interference_contrast_microscopy)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739494",
+    "knowledgeSpaceLink": null,
+    "name": "differential interference contrast microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/IRDIC",
+    "synonym": [
+      "IR DIC video microscopy",
+      "IR-DIC",
+      "DIC microscopy",
+      "DIC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/diffusionFixationTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Diffusion fixation is a fixation technique to preserve specimen permanently as faithfully as possible compared to the living state by submerging specimen in a fixative.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "diffusion fixation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "drop fixation"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/diffusionSpectrumMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Advanced magnetic resonance imaging (MRI) and image processing technique that enhances the contrast of fiber crossings and complex intravoxel fiber orientation distributions [[Zhang et al., 2018](https://doi.org/10.1371/journal.pone.0203271), [Wedeen et al., 2008](https://doi.org/10.1016/j.neuroimage.2008.03.036), [Wedeen et al., 2000](https://cds.ismrm.org/ismrm-2000/PDF1/0082.pdf)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "diffusion spectrum magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "diffusion spectrum imaging",
+      "diffusion spectrum image processing",
+      "DSI",
+      "Fourier diffusion magnetic resonance imaging",
+      "Fourier diffusion MRI",
+      "Fourier-transform diffusion magnetic resonance imaging",
+      "Fourier-transform diffusion MRI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/diffusionTensorImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "diffusion tensor imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/diffusionWeightedImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "diffusion-weighted imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/dualViewInvertedSelectivePlaneIlluminationMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Dual-view inverted selective plane illumination microscopy is a specialized light sheet microscopy technique that allows for dual views of the samples while mounted on an inverted microscope.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "dual-view inverted selective plane illumination microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "diSPIM",
+      "dual-view inverted light sheet fluorescence microscopy",
+      "dual-view inverted light sheet microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electrocardiography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Electrocardiography is a non-invasive technique used to record the electrical activity of a heart using electrodes placed on the skin. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Electrocardiography)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "electrocardiography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ECG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electrocorticography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Electrocorticography', short ECoG, is an intracranial electroencephalography technique in which electrodes are placed (subdural or epidural) on the exposed surface of the brain to record electrical activity from the cerebral cortex.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "electrocorticography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ECoG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electroencephalography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "electroencephalography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "EEG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electrogastrography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A non-invasive technique for recording gastric myoelectrical activity using cutaneous electrodes placed on the abdominal skin over the stomach. [adapted from [Yin and Chen, 2013](https://doi.org/10.5056/jnm.2013.19.1.5 )]",
+    "description": null,
+    "name": "electrogastrography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "EGG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electromyography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "electromyography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "EMG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electronMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Electron microscopy describes any microscopy technique that uses electrons to generate contrast.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739513",
+    "knowledgeSpaceLink": null,
+    "name": "electron microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/electronMicroscopy",
+    "synonym": [
+      "EM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electronTomography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Electron tomography is a microscopy technique that takes a series of images of a thick sample at different angles (tilts) so that tomography can be applied to increase the resolution of the ticker sample.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0461087",
+    "knowledgeSpaceLink": null,
+    "name": "electron tomography",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0512939",
+    "synonym": [
+      "electron microscope tomography"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electrooculography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "electrooculography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/electroporation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A microbiology technique in which an electrical field is applied to cells in order to increase the permeability of the cell membrane.",
+    "description": "'Electroporation' is a process in which a significant increase in the electrical conductivity and permeability of the cell plasma membrane is caused by an externally applied electrical field. It is usually used in molecular biology as a way of introducing some substance into a cell, such as loading it with a molecular probe, a drug that can change the cell's function, or a piece of coding DNA.",
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739748",
+    "knowledgeSpaceLink": null,
+    "name": "electroporation",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/electroporation",
+    "synonym": [
+      "electropermeabilization"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/enzymeLinkedImmunosorbentAssay",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An immunoassay that detects or quantifies a target substance using antigen–antibody binding on a solid surface and an enzyme-linked reagent that generates a measurable signal upon reaction with a substrate.",
+    "description": "The enzyme-linked immunosorbent assay (ELISA) was independently developed in 1971 by Eva Engvall and Peter Perlmann and by Bauke van Weemen and Anton Schuurs as a non-radioactive alternative to radioimmunoassays ([Engvall & Perlmann, 1971](https://doi.org/10.1016/0019-2791(71)90454-X); [Van Weemen & Schuurs, 1971](https://doi.org/10.1016/0014-5793(71)80319-8)). The technique involves immobilizing an antigen or antibody on a solid surface, typically a microtiter plate, followed by sample incubation and washing steps to remove unbound components. Detection relies on an enzyme-linked reagent that produces a measurable signal, usually a color change, upon addition of a substrate. Several ELISA formats exist, including direct, indirect, sandwich, and competitive ELISA, which differ in their antigen–antibody binding arrangements. ELISA is widely used in clinical diagnostics, biomedical research, and biomarker quantification ([Tabatabaei & Ahmed, 2022](https://doi.org/10.1007/978-1-0716-2376-3_10)).",
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0484188",
+    "knowledgeSpaceLink": null,
+    "name": "enzyme-linked immunosorbent assay",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0007526",
+    "synonym": [
+      "ELISA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/epidermalElectrophysiologyTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "The term 'epidermal electrophysiology technique' describes a subclass of non-invasive electrophysiology techniques where one or several electrodes are placed on the outermost cell layer of an organism (epidermis) to measure electrical properties.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "epidermal electrophysiology technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "epidermal electrophysiology"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/epiduralElectrocorticography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "epidural electrocorticography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/epifluorescentMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Epifluorescent microscopy comprises all widefield microscopy techniques in which fluorescent molecules of an entire sample are excited through a permanent exposure of a light source of a specific wavelength.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739632",
+    "knowledgeSpaceLink": null,
+    "name": "epifluorescent microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/243",
+    "synonym": [
+      "epifluorescence microscopy",
+      "WFM",
+      "widefield epifluorescence microscopy",
+      "widefield fluorescence microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/expertReporting",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which an individual with specialized expertise provides information, evaluations, or judgments about a subject, system, or phenomenon based on professional knowledge or experience.",
+    "description": null,
+    "name": "expert-reporting",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "expert reporting"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/extracellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In 'extracellular electrophysiology' electrodes are inserted into living tissue, but remain outside the cells in the extracellular environment to measure or stimulate electrical activity coming from adjacent cells, usually neurons.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "extracellular electrophysiology",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ecephys"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/eyeMovementTracking",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Eye movement tracking' refers to a group of techniques used to record the eye movement and/or position of a living specimen over a given period of time.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0417680",
+    "knowledgeSpaceLink": null,
+    "name": "eye movement tracking",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0493574",
+    "synonym": [
+      "eye motion tracking",
+      "eye tracking"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/fixationTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Fixation is a technique to preserve specimen permanently as faithfully as possible compared to the living state.",
+    "description": "Fixation is a two-step process in which 1) all normal life functions are terminated and 2) the structure of the tissue is stabilized (preserved). The fixation of tissue can be achieved by chemical or physical (e.g. heating, freezing) means.",
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739717",
+    "knowledgeSpaceLink": null,
+    "name": "fixation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/fluorescenceMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Fluorescence microscopy comprises any type of microscopy where the specimen can be made to fluoresce (emit energy as visible light), typically by illuminating it with light of specific wavelengths.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0780848",
+    "knowledgeSpaceLink": null,
+    "name": "fluorescence microscopy",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/CHMO_0000087",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/fluorescencePolarizationImmunoassay",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An immunoassay that detects or quantifies a target substance by measuring changes in the polarization of fluorescence emitted by labeled molecules as their rotational mobility changes upon binding to antibodies.",
+    "description": null,
+    "name": "fluorescence polarization immunoassay",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0024787",
+    "synonym": [
+      "FPIA",
+      "polarization fluoroimmunoassay"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/focusedIonBeamScanningElectronMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Focused ion beam scanning electron microscopy is a serial section scanning electron microscopy technique where a focused ion beam is used to ablate the surface of a specimen.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739434",
+    "knowledgeSpaceLink": null,
+    "name": "focused ion beam scanning electron microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/245",
+    "synonym": [
+      "FIB-SEM",
+      "FIB/SEM",
+      "FIBSEM",
+      "focused ion beam scanning electron microscoscopy technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/functionalMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that generates multiple images over time of some physiological processes of a specimen.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "functional magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "fMRI",
+      "functional MRI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/geneExpressionMeasurement",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "gene expression measurement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/geneKnockin",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "gene knockin",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/geneKnockout",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "gene knockout",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/genomeWideAssociationStudy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A 'genome-wide association study' is an analysis technique comparing the allele frequencies of all available (or a whole genome representative set of) polymorphic markers in unrelated individuals with a specific symptom or disease condition, and those of healthy controls to identify markers associated with a specific disease or condition.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0104603",
+    "knowledgeSpaceLink": "https://knowledge-space.org/wiki/NLXINV:1005075#genome-association-studies",
+    "name": "genome-wide association study",
+    "preferredOntologyIdentifier": "http://edamontology.org/topic_3517",
+    "synonym": [
+      "genetic association study",
+      "genome association studies",
+      "GWAS",
+      "GWAS analysis",
+      "GWA study",
+      "whole genome association study",
+      "WGA study",
+      "WGAS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/genotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any experimental or computational method used to determine or infer the alleles or genetic variants present at one or more genomic loci in a biological organism or sample, based on molecular measurements or previously obtained genetic data.",
+    "description": null,
+    "name": "genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "genotype determination"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/heavyMetalNegativeStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In a 'heavy metal negative staining', a thin and amorphous film of heavy metal salts (e.g. uranyl acetate) is applied on a sample to reveal its structural details for electron microscopy.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "heavy metal negative staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "heavy metal salt staining",
+      "heavy metal staining",
+      "negative staining"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/high-resolutionScanning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-resolution scanning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/high-speedVideoRecording",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-speed video recording",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/highDensityElectroencephalography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-density electroencephalography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/highFieldFunctionalMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that generates multiple images over time of some physiological processes of a specimen typically employing a magnetic field strength of 3 Tesla (or higher but below 7 Tesla).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-field functional magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HF fMRI",
+      "HF functional magnetic resonance imaging",
+      "HF functional MRI",
+      "high-field fMRI",
+      "high-field functional MRI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/highFieldMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any medical imaging technique that typically uses a magnetic field strength of 3 Tesla (or higher but below 7 Tesla) to generate images of a specimen based on the principle of nuclear magnetic resonance.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-field magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HF MRI",
+      "high-field MRI",
+      "HF magnetic resonance imaging",
+      "HF unspecified magnetic resonance imaging",
+      "high-field unspecified magnetic resonance imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/highFieldStructuralMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that typically uses a magnetic field strength of 3 Tesla (or higher but below 7 Tesla) to generate images with static information of the scanned body.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-field structural magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "HF sMRI",
+      "HF structural MRI",
+      "HF structural magnetic resonance imaging",
+      "high-field structural MRI",
+      "HF MRI",
+      "high-field MRI",
+      "HF magnetic resonance imaging",
+      "high-field magnetic resonance imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/highThroughputScanning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'High-throughput scanning' is a technique for automatic creation of analog or digital images of a large number of samples.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "high-throughput scanning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "high throughput scanning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/histochemistry",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "histochemistry",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/immunoassay",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An analytical assay that uses the specific binding between antibodies and antigens to detect or quantify a target substance in a biological or chemical sample.",
+    "description": null,
+    "name": "immunoassay",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "immunochemical assay",
+      "immunological assay"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/immunohistochemistry",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In 'immunohistochemistry' antigens or haptens are detected and visualized in cells of a tissue sections by exploiting the principle of antibodies binding specifically to antigens in biological tissues.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "immunohistochemistry",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "IHC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/immunoprecipitation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "immunoprecipitation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/implantSurgery",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "implant surgery",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/inSituHybridisation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "in situ hybridisation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/informantReporting",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which an individual provides information about another individual or subject based on their observations, experiences, or knowledge.",
+    "description": null,
+    "name": "informant-reporting",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "informant reporting",
+      "other non-expert reporting"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/infraredDifferentialInterferenceContrastVideoMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739494",
+    "knowledgeSpaceLink": null,
+    "name": "infrared differential interference contrast video microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/IRDIC",
+    "synonym": [
+      "IR DIC video microscopy",
+      "IR-DIC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/injection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "injection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/intracellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A technique used to measure electrical properties of a single cell, e.g. a neuron.",
+    "description": "'Intracellular electrophysiology' describes a group of techniques used to measure with precision the voltage across, or electrical currents passing through, neuronal or other cellular membranes by inserting an electrode inside the neuron.",
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739521",
+    "knowledgeSpaceLink": null,
+    "name": "intracellular electrophysiology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/222",
+    "synonym": [
+      "intracellular recording"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/intracellularInjection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "intracellular injection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/intracranialElectroencephalography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "intracranial electroencephalography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "iEEG",
+      "intracranial EEG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/intraperitonealInjection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An 'intraperitoneal injection' is the administration of a substance into the peritoneum (abdominal cavity) via a needle or tube.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "intraperitoneal injection",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "i.p.",
+      "i.p. injection",
+      "IP",
+      "IP injection"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/intravenousInjection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An 'intravenous injection' is the administration of a substance into a vein or veins via a needle or tube.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "intravenous injection",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "i.v.",
+      "i.v. injection",
+      "IV",
+      "IV injection"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/iontophoresis",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "iontophoresis",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/iontophoreticMicroinjection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "iontophoretic microinjection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/lightMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Light microscopy, also referred to as optical microscopy, comprises any type of microscopy technique that uses visible light to generate magnified images of small objects.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0780269",
+    "knowledgeSpaceLink": null,
+    "name": "light microscopy",
+    "preferredOntologyIdentifier": "http://edamontology.org/topic_3385",
+    "synonym": [
+      "LM",
+      "optical microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/lightSheetFluorescenceMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Lightsheet fluorescence microscopy is a fluorescence microscopy technique that uses a thin sheet of light to excite only fluorophores within the plane of illumination.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739693",
+    "knowledgeSpaceLink": null,
+    "name": "light sheet fluorescence microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/lightSheetMicroscopyFluorescent",
+    "synonym": [
+      "light sheet microscopy",
+      "LSFM",
+      "selective plane illumination microscopy",
+      "SPIM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/magneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any medical imaging technique that uses strong magnetic fields, magnetic field gradients, and radio waves to generate images of a specimen based on the principle of nuclear magnetic resonance.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0741208",
+    "knowledgeSpaceLink": null,
+    "name": "magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MRI",
+      "unspecified magnetic resonance imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/magneticResonanceSpectroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "magnetic resonance spectroscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/magnetizationTransferImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that exploits the contrast between tissues where 1H protons are (i) bound to macromolecules, (ii) in free water, and (iii) in water of hydration layer between macromolecules and free water.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "magnetization transfer imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MTI",
+      "MT imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/magnetoencephalography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Magnetoencephalography' is a noninvasive neuroimaging technique for studying brain activity by recording magnetic fields produced by electrical currents occurring naturally in the brain, using very sensitive magnetometers. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Magnetoencephalography)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0741209",
+    "knowledgeSpaceLink": null,
+    "name": "magnetoencephalography",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/163",
+    "synonym": [
+      "MEG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/massSpectrometry",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "mass spectrometry",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/massSpectrometryBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any genotyping technique that identifies genetic variants by measuring mass differences between allele-specific nucleic acid products using mass spectrometry, often following PCR amplification or primer extension.",
+    "description": null,
+    "name": "mass spectrometry-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "mass spectrometric genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/microComputedTomography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Micro computed tomography' uses X-rays to create cross-sections of physical objects with resolution in the micrometer range that can be used to recreate 3-dimensional models [adapted from [Wikipedia](https://en.wikipedia.org/wiki/X-ray_microtomography)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0489243",
+    "knowledgeSpaceLink": null,
+    "name": "micro computed tomography",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0514122",
+    "synonym": [
+      "micro CT",
+      "microtomography",
+      "X-ray microtomography",
+      "X-ray micro computed tomography"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/microarrayBasedSNPGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any genotyping technique that uses DNA microarrays with predefined probes to determine single-nucleotide polymorphism (SNP) genotypes through allele-specific hybridization or associated detection reactions, potentially incorporating DNA amplification.",
+    "description": null,
+    "name": "microarray-based SNP genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "microarray-based single-nucleotide polymorphism genotyping",
+      "single-nucleotide polymorphism array genotyping",
+      "single-nucleotide polymorphism chip genotyping",
+      "single-nucleotide polymorphism microarray genotyping",
+      "SNP array genotyping",
+      "SNP chip genotyping",
+      "SNP microarray genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/microsatelliteGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any genotyping technique that determines allelic variation at microsatellite loci by analyzing differences in short tandem DNA repeats, typically using PCR amplification followed by fragment-length analysis or sequencing.",
+    "description": null,
+    "name": "microsatellite genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "short tandem repeat genotyping",
+      "simple sequence repeat genotyping",
+      "SSR genotyping",
+      "STR genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/microtomeSectioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A technique used to cut specimen in thin slices using a microtome.",
+    "description": "The microtome cutting thickness can range between 50 nanometer and 100 micrometer.",
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739422",
+    "knowledgeSpaceLink": null,
+    "name": "microtome sectioning",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/212",
+    "synonym": [
+      "microtomy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/mixedFormatQuestioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which respondents are presented with predefined questions using standardized wording and order, with answers collected through a combination of predefined response options or categories and unrestricted free-text responses.",
+    "description": null,
+    "name": "mixed-format questioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "mixed-response-format questioning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/motionCapture",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Motion capture' refers to a group of techniques used to measure the movement and/or position of an object, specimen, or anatomical parts of a specimen over a given period of time.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "motion capture",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "motion tracking",
+      "movement tracking"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/multi-compartmentModeling",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multi-compartment modeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "multicompartment modeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/multiElectrodeExtracellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multi-electrode extracellular electrophysiology",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/multiPhotonFluorescenceMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Multi photon fluorescence microscopy is a fluorescence microscopy technique for living tissue which is based on the simultaneous excitation by two or more photons with longer wavelength than the emitted light.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multi photon fluorescence microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "multi photon microscopy",
+      "multi-photon microscopy",
+      "MPM",
+      "multi-photon fluorescence microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/multipleWholeCellPatchClamp",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "multiple whole cell patch clamp",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/myelinStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A technique used to selectively alter the appearance of myelin (sheaths) that surround the nerve cell axons.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0107265",
+    "knowledgeSpaceLink": null,
+    "name": "myelin staining",
+    "preferredOntologyIdentifier": "http://uri.neuinfo.org/nif/nifstd/birnlex_2248",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/myelinWaterImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that provides in vivo measurement of myelin.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "myelin water imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MWI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/nearInfraredSpectroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A noninvasive technique that uses the differential absorption properties of hemoglobin and myoglobin to evaluate tissue oxygenation and indirectly can measure regional hemodynamics and blood flow [taken from [Interlex](http://uri.interlex.org/base/ilx_0488397)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0488397",
+    "knowledgeSpaceLink": null,
+    "name": "near infrared spectroscopy",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0028692",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/neuromorphicSimulation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "neuromorphic simulation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/nonlinearOpticalMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Microscopic imaging techniques that utilize nonlinear responses of light-matter interactions which occur with high-intensity illumination, such as from lasers, and specialized light signal detection instrumentation to produce images without the need for dyes or fluorescent labels. [taken from [Interlex](http://uri.interlex.org/base/ilx_0436517)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0436517",
+    "knowledgeSpaceLink": null,
+    "name": "nonlinear optical microscopy",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M000623844",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/nucleicAcidExtraction",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Nucleic acid extraction' refers to a group of techniques that all separate nucleic acids from proteins and lipids using three major processes: isolation, purification, and concentration.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "nucleic acid extraction",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/openEndedQuestioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which respondents are presented with predefined questions using standardized wording and order, with answers recorded exclusively as unrestricted free-text responses without predefined response options or categories.",
+    "description": null,
+    "name": "open-ended questioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "open-response questioning",
+      "free-response questioning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/opticalCoherenceTomography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Imaging technique that combines interferometry with short-coherence-length light to obtain micrometer-level depth resolution. Transverse scanning of the light beam is used to form two- and three-dimensional images, reflected from biological tissue or scattering media [Adapted from [Wikipedia](https://en.wikipedia.org/wiki/Optical_coherence_tomography)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "optical coherence tomography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "OCT"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/opticalCoherenceTomographyAngiography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Imaging technique that uses laser light reflectance of the surface from moving red blood cells to create detailed images of blood vessels over time [Adapted from [EyeWiki](https://eyewiki.aao.org/Optical_Coherence_Tomography_Angiography)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "optical coherence tomography angiography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "OCT-A"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/optogeneticInhibition",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Optogenetic inhibition is a genetic technique in which the activity of specific neuron populations is decreased using light of a particular wavelength. This can be achieved by expressing light-sensitive ion channels, pumps or enzymes specifically in the target neurons.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "optogenetic inhibition",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/oralAdministration",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In an 'oral administration' a substance is taken through the mouth.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "oral administration",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "p.o.",
+      "per os",
+      "PO"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/organExtraction",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "organ extraction",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/patchClamp",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "patch clamp",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/performanceBasedTesting",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An assessment technique that evaluates the abilities, skills, or functional performance of a subject through the direct observation and standardized measurement of performance on predefined tasks.",
+    "description": null,
+    "name": "performance-based testing",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "performance testing",
+      "performance-based assessment"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/perfusionFixationTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Perfusion fixation is a fixation technique to preserve specimen permanently as faithfully as possible compared to the living state by using the vascular system to distribute fixatives throughout the tissue.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "perfusion fixation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/perfusionTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Perfusion is a technique to distribute fluid through the circulatory system or lymphatic system to an organ or a tissue.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739602",
+    "knowledgeSpaceLink": null,
+    "name": "perfusion technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/perturbationalComplexityIndexMeasurement",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "perturbational complexity index measurement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/phaseContrastMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Optical microscopy technique that converts phase shifts in light passing through a transparent specimen to brightness changes in the image [taken from [Wikipedia](https://en.wikipedia.org/wiki/Phase-contrast_microscopy)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739510",
+    "knowledgeSpaceLink": null,
+    "name": "phase contrast microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/158",
+    "synonym": [
+      "phase-contrast microscopy",
+      "PCM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/phaseContrastXRayComputedTomography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Phase-contrast x-ray computed tomography' is a non-invasive x-ray imaging technique for three-dimensional observation of organic matter without application of a contrast medium ([Momose, Takeda, and Itai (1995)](https://doi.org/10.1063/1.1145931)).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "phase‐contrast x‐ray computed tomography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PCT",
+      "PCX‐CT",
+      "phase‐contrast computed tomography",
+      "phase‐contrast CT",
+      "x-ray phase-contrast computed tomography"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/phaseContrastXRayImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Phase-contrast x-ray imaging' is a general term for different x-ray techniques that use changes in the phase of an x-ray beam passing through an object leading to images with improved soft tissue contrast without the application of a contrast medium. (adapted from [Wikipedia](https://en.wikipedia.org/wiki/Phase-contrast_X-ray_imaging))",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "phase-contrast x-ray imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "phase-sensitive x-ray imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/photoactivation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "photoactivation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/photoinactivation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "photoinactivation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/photoplethysmography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Photoplethysmography is a non-invasive technique to optically detect blood volume changes in the micro-vascular bed of tissue by measuring the transmissive absorption and/or the reflection of light by the skin.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0487650",
+    "knowledgeSpaceLink": null,
+    "name": "photoplethysmography",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0026056",
+    "synonym": [
+      "PPG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/physiologicalMonitoring",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A measurement technique that involves continuously or repeatedly recording physiological parameters of a living organism to assess its physiological state and changes over time.",
+    "description": null,
+    "name": "physiological monitoring",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "physiologic monitoring"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/polarizedLightMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Polarized light microscopy comprises all optical microscopy techniques involving polarized light.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0485478",
+    "knowledgeSpaceLink": null,
+    "name": "polarized light microscopy",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0013816",
+    "synonym": [
+      "polarized-light microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/populationReceptiveFieldMapping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "population receptive field mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/positronEmissionTomography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "positron emission tomography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/pressureInjection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Pressure injection uses either air compression or mechanical pressure to eject a substance from a micropipette (from Veith et al., 2016; J.Vis.Exp. (109):53724; doi: 10.3791/53724).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "pressure injection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/primaryAntibodyStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "primary antibody staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/pseudoContinuousArterialSpinLabeling",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "pseudo-continuous arterial spin labeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/psychologicalTesting",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Psychological testing' is a psychometric measurement to evaluate a person's response to a psychological test according to carefully prescribed guidelines. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Psychological_testing)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "psychological testing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/pupillometry",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Pupillometry is the measurement of minute fluctuations in pupil diameter in response to a stimulus.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "pupillometry",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/quantification",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "quantification",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/quantitativeMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any magnetic resonance imaging technique that generates images of a specimen based on the physical parameters of the local tissue microstructural environment.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "quantitative magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "qMRI",
+      "quantitative MRI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/quantitativeSusceptibilityMapping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "MRI technique, where the voxel intensity is linear proportional to the underlying tissue [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Quantitative_susceptibility_mapping)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "quantitative susceptibility mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "QSM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/radialK-spaceSamplingTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A k-space sampling strategy that follows a radial pattern.",
+    "description": null,
+    "name": "radial k-space sampling technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/radioimmunoassay",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An immunoassay that detects or quantifies a target substance by measuring radioactivity associated with the binding of radiolabeled antigens or antibodies in an antigen–antibody reaction.",
+    "description": null,
+    "name": "radioimmunoassay",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0018419",
+    "synonym": [
+      "radioimmunological assay",
+      "RIA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/receptiveFieldMapping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In 'receptive field mapping' a distinct set of physiological stimuli is used to evoke a sensory neuronal response in specific organisms to define its respective sensory space (receptive field).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "receptive field mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "RF mapping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/reporterGeneBasedExpressionMeasurement",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "reporter gene based expression measurement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/reporterProteinBasedExpressionMeasurement",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "reporter protein based expression measurement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/restrictionEnzymeBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any genotyping technique that uses restriction enzymes to identify genetic variants through differences in DNA fragment patterns, potentially incorporating PCR amplification as in restriction fragment length polymorphism analysis.",
+    "description": null,
+    "name": "restriction enzyme-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/retinotopicMapping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In 'retinotopic mapping' the retina is repeatedly stimulated in such a way that the response of neurons, particularly within the visual stream, can be mapped to the location of the stimulus on the retina.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "retinotopic mapping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "retinal mapping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/retrogradeTracing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Retrograde tracing is a technique used to trace neural connections from their point of termination (the synapse) to their source (the cell body).",
+    "description": "In 'retrograde tracing' a tracer substance is taken up by synaptic terminals (and sometimes by axons) of neurons in the region where it is injected. Retrograde tracing techniques allow for a detailed assessment of neuronal connections between a target population of neurons and their inputs throughout the nervous system.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "retrograde tracing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/rule-basedModeling",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "rule-based modeling",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/scanningElectronMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Scanning electron microscopy is a microscopy technique to produce images of a specimen by scanning the surface with focused beam of electrons.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739710",
+    "knowledgeSpaceLink": null,
+    "name": "scanning electron microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/scanningElectronMicroscopy",
+    "synonym": [
+      "SEM",
+      "scanning electron microscopy technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/scatteredLightImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "scattered light imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/secondaryAntibodyStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "secondary antibody staining",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/selfReporting",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which individuals provide information about their own characteristics, behaviors, experiences, attitudes, or conditions through questionnaires, interviews, or other reporting instruments.",
+    "description": null,
+    "name": "self-reporting",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "self reporting"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/semiStructuredQuestioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which respondents are presented with questions guided by a predefined framework or set of topics, allowing flexibility in question wording, order, and follow-up questions to explore responses in greater depth.",
+    "description": null,
+    "name": "semi-structured questioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "semi structured questioning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/sequencingBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any genotyping technique that determines genetic variants through the analysis of DNA sequence data, encompassing targeted, whole-exome, and whole-genome approaches and potentially incorporating PCR-based amplification.",
+    "description": null,
+    "name": "sequencing-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "sequence-based genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/serialBlockFaceScanningElectronMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Serial block face scanning electron microscopy is a serial section scanning electron microscopy technique where an ultramicrotome is used to remove the surface layer of a specimen.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "serial block face scanning electron microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SB-SEM",
+      "SBEM",
+      "serial blockface SEM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/serialSectionTransmissionElectronMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Serial section transmission electron microscopy is a microscopy technique in which a beam of electrons is transmitted through multiple successive slices of a volumetric sample to produce images of the slices (e.g. for later 3D reconstruction).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "serial section transmission electron microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/sharpElectrodeIntracellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An intracellular electrophysiology technique where a microelectrode/micropipette is used to measure electrical properties of a single cell, e.g. a neuron.",
+    "description": "This technique uses a fine-tipped micropipette/microelectrode that is inserted into the neuron, allowing direct recording of electrical events generated by the neuron (membrane potential, resistance, time constant, synaptic potentials and action potentials).",
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739713",
+    "knowledgeSpaceLink": null,
+    "name": "sharp electrode intracellular electrophysiology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/readable/technique/sharpElectrodeEphys",
+    "synonym": [
+      "sharp electrode technique",
+      "sharp intracellular electrode technique",
+      "sharp electrode recording",
+      "sharp intracellular electrode recording"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/silverStaining",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A technique where the appearance of biological subcellular targets (e.g. proteins, RNA or DNA) is selectively alter by use of silver.",
+    "description": "Silver can be used to stain subcellular targets such as proteins, peptide, carbohydrates, RNA or DNA. This techniques is typically used on histological sections prior to light microscopy, for the detection of proteins and peptides in polyacrylamide gels or gel electrophoresis.",
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0110626",
+    "knowledgeSpaceLink": null,
+    "name": "silver staining",
+    "preferredOntologyIdentifier": "http://uri.neuinfo.org/nif/nifstd/nlx_152217",
+    "synonym": [
+      "silver stain"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/simulation",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "simulation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/singleCellRNASequencing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "single cell RNA sequencing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/singleElectrodeExtracellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "single electrode extracellular electrophysiology",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/singleElectrodeJuxtacellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "single electrode juxtacellular electrophysiology",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/singleGeneAnalysis",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A 'single gene analysis' is a genetic test (sequencing technique) to check for any genetic changes in a specific gene.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "single gene analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "single gene sequencing",
+      "single gene test"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/singleNucleotidePolymorphismDetection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Single nucleotide polymorphism detection' refers to a group of techniques that are used to scan for new polymorphisms and to determine the allele(s) of a known polymorphism in target sequences (adapted from [Kwok and Chen, 2003](https://doi.org/10.21775/cimb.005.043)).",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0780321",
+    "knowledgeSpaceLink": null,
+    "name": "single nucleotide polymorphism detection",
+    "preferredOntologyIdentifier": "http://edamontology.org/operation_0484",
+    "synonym": [
+      "SNP calling",
+      "SNP detection",
+      "SNP discovery"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/sodiumMRI",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Sodium MRI' is a specialised magnetic resonance imaging technique that uses strong magnetic fields, magnetic field gradients, and radio waves to generate images of the distribution of sodium in the body. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Sodium_MRI)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "sodium MRI",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Na MRI",
+      "Na-MRI",
+      "Sodium-MRI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/sonography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "sonography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/spiral-inK-spaceSamplingTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A k-space sampling strategy that follows a pattern that spirals into the centre of k-space.",
+    "description": null,
+    "name": "spiral-in k-space sampling technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "spiral in k-space sampling technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/spiral-outK-spaceSamplingTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A k-space sampling strategy that follows a pattern that spirals out from the centre of k-space.",
+    "description": null,
+    "name": "spiral-out k-space sampling technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "spiral out k-space sampling technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/spiralK-spaceSamplingTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A k-space sampling strategy that follows a spiral pattern.",
+    "description": null,
+    "name": "spiral k-space sampling technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/standardization",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Standardization' is the process of providing (meta)data according to a consensus of different parties (e.g., firms, users, interest groups, organizations and governments).",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0479520",
+    "knowledgeSpaceLink": null,
+    "name": "standardization",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0018674",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/stereoelectroencephalography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "In 'stereoelectroencephalography' depth electrodes (typically linear electrode arrays) are stereotactically implanted in the brain of a subject in order to record or stimulate electrographic activity of otherwise inaccessible brain regions. [cf. [wikipedia](https://en.wikipedia.org/wiki/Stereoelectroencephalography), or [Gholipour et al. 2020](https://doi.org/10.1016/j.clineuro.2019.105640)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "stereoelectroencephalography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "sEEG",
+      "SEEG",
+      "stereo-EEG",
+      "stereotactic-EEG",
+      "stereo electroencephalogaphy",
+      "stereotactic electroencephalogaphy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/stereology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An imaging assay that is used for the three-dimensional interpretation of planar sections of materials or tissues.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0739729",
+    "knowledgeSpaceLink": null,
+    "name": "stereology",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/79",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/stereotacticSurgery",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "stereotactic surgery",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/structuralMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that uses strong magnetic fields, magnetic field gradients, and radio waves to generate images with static information of the scanned body.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "structural magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "sMRI",
+      "structural MRI",
+      "MRI",
+      "magnetic resonance imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/structuralNeuroimaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "structural neuroimaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/structuredQuestioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which respondents are presented with a predetermined set of questions using standardized wording and order, ensuring consistency and comparability of questions across respondents.",
+    "description": null,
+    "name": "structured questioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "standardized questioning"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/subcutaneousInjection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An 'subcutenous injection' is the administration of a substance under all the layers of the skin via a needle or tube.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "subcutaneous injection",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "s.c.",
+      "s.c. injection",
+      "SC",
+      "SC injection"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/subduralElectrocorticography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "subdural electrocorticography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/superResolutionMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Techniques in optical microscopy that allow images to have resolutions higher than those imposed by the diffraction limit, due to the diffraction of light [taken from [Wikipedia](https://en.wikipedia.org/wiki/Super-resolution_microscopy)].",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739445",
+    "knowledgeSpaceLink": null,
+    "name": "super resolution microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/218",
+    "synonym": [
+      "super-resolution microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/susceptibilityWeightedImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "MRI sequence, used with fully flow compensated, long echo, gradient recalled echo (GRE) pulse sequence. Acquires images sensitive to venous blood, hemorrhage and iron storage. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Susceptibility_weighted_imaging)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "susceptibility weighted imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SWI",
+      "BOLD venographic imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/targetedSequencingBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any sequencing-based genotyping technique that determines genetic variants within predefined genomic regions using targeted amplification or enrichment followed by DNA sequencing, encompassing whole-exome sequencing-based genotyping.",
+    "description": null,
+    "name": "targeted sequencing-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "targeted sequencing genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/tetrodeExtracellularElectrophysiology",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tetrode extracellular electrophysiology",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/time-of-flightMagneticResonanceAngiography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Time-of-flight magnetic resonance angiography' is a non-invasive, non-contrast-enhanced technique used to visualize both arterial and venous vessels with high spatial resolution. Note: it provides no information regarding directionality nor flow velocity quantification. [adapted from:  [Ferreira and Ramalho, 2013](https://doi.org/10.1002/9781118434550.ch7)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "time-of-flight magnetic resonance angiography",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "time-of-flight",
+      "time-of-flight angiography",
+      "time-of-flight MR angiography",
+      "time-of-flight MRA",
+      "TOF",
+      "TOF angiography",
+      "TOF magnetic resonance angiography",
+      "TOF MRA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/tissueClearing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tissue clearing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/tractTracing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tract tracing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/transcardialPerfusionFixationTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Transcardial perfusion fixation is a technique to distribute fixatives throughout tissue via the heart.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "transcardial perfusion fixation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "intracardiac perfusion fixation technique",
+      "intracardial perfusion fixation technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/transcardialPerfusionTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Transcardial perfusion is a technique to distribute fluid throughout tissue via the heart.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739695",
+    "knowledgeSpaceLink": null,
+    "name": "transcardial perfusion technique",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/tgbugs/uris/indexes/ontologies/methods/167",
+    "synonym": [
+      "intracardiac perfusion technique",
+      "intracardial perfusion technique"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/transmissionElectronMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Transmission electron microscopy is a microscopy technique in which a beam of electrons is transmitted through a specimen to produce an image.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "transmission electron microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "TEM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/twoPhotonFluorescenceMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A deep-tissue microscopy technique in which two low-energy, long-wavelength (typically near-infrared) photons excite a fluorophore simultaneously at a laser's focal point to emit a single higher-energy, shorter-wavelength fluorescent photon.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0739658",
+    "knowledgeSpaceLink": null,
+    "name": "two-photon fluorescence microscopy",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0739658",
+    "synonym": [
+      "2-photon excitation microscopy",
+      "2-photon fluorescence microscopy",
+      "2PEF",
+      "TPEF",
+      "two-photon excitation fluorescence microscopy",
+      "two-photon excitation microscopy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/twoPhotonImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "An optical imaging technique that involves two-photon microscopy and subsequent processing to produce images.",
+    "description": null,
+    "name": "two-photon imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "2-photon imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/twoPhotonMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A light microscopy technique in which image contrast is generated by nonlinear optical processes resulting from the simultaneous interaction of two photons with matter.",
+    "description": null,
+    "name": "two-photon microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "2-photon microscopy",
+      "TPM"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/ultraHighFieldFunctionalMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that generates multiple images over time of some physiological processes of a specimen typically employing a magnetic field strength of 7 Tesla (or higher).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ultra high-field functional magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "UHF fMRI",
+      "UHF functional magnetic resonance imaging",
+      "UHF functional MRI",
+      "ultra high-field fMRI",
+      "ultra high-field functional MRI"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/ultraHighFieldMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any medical imaging technique that typically uses a magnetic field strength of 7 Tesla (or higher) to generate images of a specimen based on the principle of nuclear magnetic resonance.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ultra high-field magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "UHF MRI",
+      "UHF-MRI",
+      "UHF magnetic resonance imaging",
+      "UHF unspecified magnetic resonance imaging",
+      "ultra high-field MRI",
+      "ultra high-field unspecified magnetic resonance imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/ultraHighFieldMagneticResonanceSpectroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Ultra high-field magnetic resonance spectroscopy' comprises all MRS techniques conducted with a MRI scanner with a magnetic field strength equal or above 7 Tesla.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ultra high-field magnetic resonance spectroscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/ultraHighFieldStructuralMagneticResonanceImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A magnetic resonance imaging technique that typically uses a magnetic field strength of 7 Tesla (or higher) to generate images with static information of the scanned body.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ultra high-field structural magnetic resonance imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "UHF sMRI",
+      "UHF structural MRI",
+      "ultra high-field structural MRI",
+      "UHF structural magnetic resonance imaging",
+      "UHF MRI",
+      "ultra high-field MRI",
+      "UHF magnetic resonance imaging",
+      "ultra high-field magnetic resonance imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/unstructuredQuestioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A data collection technique in which questions are formulated and adapted flexibly during the interaction without a predetermined wording or order, allowing respondents' answers to guide the development of subsequent questions.",
+    "description": null,
+    "name": "unstructured questioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/vibratomeSectioning",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "vibratome sectioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/video-oculography",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "video-oculography",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/videoTracking",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "video tracking",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/virus-mediatedTransfection",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "virus-mediated transfection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/voltageClamp",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Voltage clamp' comprises all experimental techniques in which the membrane potential (voltage) is constantly changed to a desired value by adding the necessary current to the cell.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "voltage clamp",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/voltageSensitiveDyeImaging",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Voltage sensitive dye imaging' is an experimental technique to measure neuronal population activity from in vivo brains or live brain slices by transducing changes in the cell membrane potential into changes of fluorescence emission by an employed exogenous chemical agent.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "voltage sensitive dye imaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/weightedCorrelationNetworkAnalysis",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Weighted correlation network analysis is a widely used data mining method for studying networks based on pairwise correlations between variables. While it can be applied to most high-dimensional data sets, it has been most widely used in genomic applications. [adopted from: [wikipedia](https://en.wikipedia.org/wiki/Weighted_correlation_network_analysis)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "weighted correlation network analysis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "weighted gene co-expression network analysis",
+      "WGCNA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/wholeCellPatchClamp",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Whole cell patch clamp' is a patch clamp technique where the pipette is sealed onto a cell membrane applying enough suction to rupture the membrane patch in order to provide access from the interior of the pipette to the intracellular space of the cell.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "whole cell patch clamp",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/wholeExomeSequencingBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any targeted sequencing-based genotyping technique that determines genetic variants primarily within protein-coding genomic regions through the analysis of whole-exome sequencing data.",
+    "description": null,
+    "name": "whole-exome sequencing-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "WES genotyping",
+      "WES-based genotyping",
+      "whole-exome sequencing genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/wholeGenomeSequencing",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Whole genome sequencing' is a genetic test (sequencing technique) to determine the entire, or nearly the entire, DNA sequence of an organism's genome at a single time. [adapted from [wikipedia](https://en.wikipedia.org/wiki/Whole_genome_sequencing)]",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0492452",
+    "knowledgeSpaceLink": null,
+    "name": "whole genome sequencing",
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M000621306",
+    "synonym": [
+      "complete genome sequencing",
+      "entire genome sequencing",
+      "full genome sequencing",
+      "WGS"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/wholeGenomeSequencingBasedGenotyping",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "Any sequencing-based genotyping technique that determines genetic variants across coding and non-coding genomic regions through the analysis of whole-genome sequencing data, without restricting sequencing to predefined genomic targets.",
+    "description": null,
+    "name": "whole-genome sequencing-based genotyping",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "WGS genotyping",
+      "WGS-based genotyping",
+      "whole-genome sequencing genotyping"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/widefieldFluorescenceMicroscopy",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "'Widefield fluorescence microscopy' comprises all microscopy techniques in which fluorescent molecules of an entire sample are excited through a permanent exposure of a light source of a specific wavelength.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "widefield fluorescence microscopy",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/technique/zigzagK-spaceSamplingTechnique",
+    "@type": "https://openminds.om-i.org/types/Technique",
+    "definition": "A k-space sampling strategy that follows a zigzag pattern.",
+    "description": null,
+    "name": "zigzag k-space sampling technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "zig-zag k-space sampling technique"
+    ]
+  }
+]

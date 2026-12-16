@@ -1,0 +1,300 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/AMPL",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "AMPL",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q295250",
+    "synonym": [
+      "A Mathematical Programming Language"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Bash",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Bash",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q189248",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/C",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "C",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q15777",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/C#",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "C#",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q2370",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/C++",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "C++",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q2407",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Fortran",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Fortran",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q83303",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/GLSL",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "GLSL",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q779819",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/HTML",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "HTML",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q8811",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/IGORPro",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": "C-like programming language of the correspondent scientific data analysis software and numerical computing environment IGOR Pro available for Windows or Mac operating systems.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "IGOR Pro",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "IGOR Pro programming language"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Java",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Java",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q251",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/JavaScript",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "JavaScript",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q2005",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/MATLAB",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "MATLAB",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q37805571",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/PHP",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "PHP",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q59",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Pascal",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Pascal",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q81571",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Python",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Python",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q28865",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/R",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "R",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q206904",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Ruby",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Ruby",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q161053",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Scala",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Scala",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q460584",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/T-SQL",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "T-SQL",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q1411245",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/TypeScript",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "TypeScript",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q978185",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/shell",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "Shell",
+    "preferredOntologyIdentifier": "https://www.wikidata.org/entity/Q14663",
+    "synonym": null
+  }
+]

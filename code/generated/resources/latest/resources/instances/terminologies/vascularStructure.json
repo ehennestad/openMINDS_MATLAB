@@ -1,0 +1,1042 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/anteriorCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001672)]",
+    "description": null,
+    "name": "anterior cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001672#anterior-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001672",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/anteriorMesencephalicCentralArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a central artery. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005052)]",
+    "description": "Arteries that irrigate rostral regions of the midbrain. They extend between the Basial communicating artery to the anterior cerebral vein. Isogai et al. 2001. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005052)]",
+    "name": "anterior mesencephalic central artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005052#anterior-mesencephalic-central-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005052",
+    "synonym": [
+      "AMCtA",
+      "rostral mesencephalic central artery"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/arachnoidBarrierLayer",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the endothelial blood brain barrier and the arachnoid mater. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0000437)]",
+    "description": "The arachnoid barrier layer is a part of the arachnoid meningeal layer. It is formed by tight junctions between the endothelial cells of cerebral capillaries in the arachnoid mater. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0000437)]",
+    "name": "arachnoid barrier layer",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0000437#arachnoid-barrier-layer",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0000437",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/basalVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a deep cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035530)]",
+    "description": "The basal vein is formed at the anterior perforated substance by the union of (a) a small anterior cerebral vein which accompanies the anterior cerebral artery and supplies the medial surface of the frontal lobe by the fronto-basal vein. (b) the deep middle cerebral vein (deep Sylvian vein), which receives tributaries from the insula and neighboring gyri, and runs in the lower part of the lateral cerebral fissure, and (c) the inferior striate veins, which leave the corpus striatum through the anterior perforated substance. The basal vein passes backward around the cerebral peduncle, and ends in the internal cerebral vein; it receives tributaries from the interpeduncular fossa, the inferior horn of the lateral ventricle, the hippocampal gyrus, and the mid-brain. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035530)]",
+    "name": "basal vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035530#basal-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035530",
+    "synonym": [
+      "basal vein of rosenthal",
+      "rosenthal's vein"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/brainBloodVessel",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the vasculature of brain. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0003499)]",
+    "description": "A blood vessel that is part of a brain. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0003499)]",
+    "name": "brain blood vessel",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0726967"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0003499#brain-blood-vessel",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0003499",
+    "synonym": [
+      "blood vessel of brain"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/canalOfSchlemm",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the cavernous sinus. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0004029)]",
+    "description": "The vascular structure encircling the anterior chamber of the eye, through which the aqueous humor is returned to the blood circulation. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0004029)]",
+    "name": "canal of Schlemm",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0004029#canal-of-schlemm",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0004029",
+    "synonym": [
+      "Schlemm's canal",
+      "scleral sinus",
+      "scleral venous sinus",
+      "sinus venosus of sclera",
+      "sinus venosus sclerae"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/cavernousSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0003712)]",
+    "description": "The cavernous sinus (or lateral sellar compartment), within the human head, is a large collection of thin-walled veins creating a cavity bordered by the temporal bone of the skull and the sphenoid bone, lateral to the sella turcica. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0003712)]",
+    "name": "cavernous sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0003712#cavernous-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0003712",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/centralArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain blood vessel. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005020)]",
+    "description": "Arteries that irrigate the forebrain and midbrain Isogai et al. 2001. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005020)]",
+    "name": "central artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005020#central-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005020",
+    "synonym": [
+      "CtA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/centralRetinalArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a retina blood vessel. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001620)]",
+    "description": "The central retinal artery (retinal artery) branches off the ophthalmic artery, running inferior to the optic nerve within its dural sheath to the eyeball. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001620)]",
+    "name": "central retinal artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001620#central-retinal-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001620",
+    "synonym": [
+      "central artery of retina",
+      "retinal artery",
+      "Zinn's artery"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/centralRetinalVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the cavernous sinus. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001673)]",
+    "description": "The central retinal vein (retinal vein) is a short vein that runs through the optic nerve and drains blood from the capillaries of the retina into the larger veins outside the eye. The anatomy of the veins of the orbit of the eye varies between individuals, and in some the central retinal vein drains into the superior ophthalmic vein, and in some it drains directly into the cavernous sinus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001673)]",
+    "name": "central retinal vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001673#central-retinal-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001673",
+    "synonym": [
+      "retinal vein"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/cerebellarCentralArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a central artery. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005021)]",
+    "description": "Extend upward from the PCS, branch to provide an arterial feed to the hindbrain, then drain back down into the PHBC Isogai et al. 2001. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005021)]",
+    "name": "cerebellar central artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005021#cerebellar-central-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005021",
+    "synonym": [
+      "CCtA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/cerebellumVasculature",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a vasculature of central nervous system. Is part of the cerebellum. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0006694) ('is_a' and 'relationship')]",
+    "description": "A vasculature that is part of a cerebellum. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0006694)]",
+    "name": "cerebellum vasculature",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0729550"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0006694#cerebellum-vasculature",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006694",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/cerebralBloodVessel",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain blood vessel. Is part of the cerebellum. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0016565) ('is_a' and 'relationship')]",
+    "description": "A blood vessel that is part of a cerebellum. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0016565)]",
+    "name": "cerebral blood vessel",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0732836"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0016565#cerebral-blood-vessel",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0016565",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/cerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain blood vessel. Is part of the telencephalon. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001663) ('is_a' and 'relationship')]",
+    "description": "The cerebral veins are divisible into external and internal groups according to the outer surfaces or the inner parts of the hemispheres they drain into. The external veins are the superior cerebral veins, inferior cerebral veins, and middle cerebral vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001663)]",
+    "name": "cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001663#cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001663",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain ventricle/choroid plexus and vasculature of central nervous system. Is part of the brain ventricle and the tela choroidea. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001886) ('is_a' and 'relationship')]",
+    "description": "A network formed by blood vessels and the tela choroidea which secretes CSF into the ventricular spaces. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001886)]",
+    "name": "choroid plexus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0102142"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001886#choroid-plexus-1",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001886",
+    "synonym": [
+      "chorioid plexus",
+      "plexus choroideus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexusCorporaArenacea",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a calcified structure of brain. Is part of the choroid plexus. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017633) ('is_a' and 'relationship')]",
+    "description": "A calcified structure of brain that is part of a choroid plexus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017633)]",
+    "name": "choroid plexus corpora arenacea",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0728330"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0017633#choroid-plexus-corpora-arenacea",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0017633",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexusOfFourthVentricle",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a choroid plexus and cerebellum vasculature. Is part of the fourth ventricle. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002290) ('is_a' and 'relationship')]",
+    "description": "Choroid plexus of the fourth ventricle. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002290)]",
+    "name": "choroid plexus of fourth ventricle",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0102143"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0002290#choroid-plexus-of-fourth-ventricle",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0002290",
+    "synonym": [
+      "chorioid plexus of cerebral hemisphere of fourth ventricle",
+      "chorioid plexus of fourth ventricle",
+      "choroid plexus fourth ventricle",
+      "fourth ventricle chorioid plexus of cerebral hemisphere",
+      "fourth ventricle choroid plexus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexusOfLateralVentricle",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a choroid plexus. Is part of the telencephalic ventricle. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002307) ('is_a' and 'relationship')]",
+    "description": "Part of choroid plexus contained in the lateral ventricle. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002307)]",
+    "name": "choroid plexus of lateral ventricle",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0102144"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0002307#choroid-plexus-of-lateral-ventricle",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0002307",
+    "synonym": [
+      "chorioid plexus of cerebral hemisphere of lateral ventricle",
+      "chorioid plexus of lateral ventricle",
+      "choroid plexus telencephalic ventricle",
+      "lateral ventricle chorioid plexus of cerebral hemisphere",
+      "lateral ventricle choroid plexus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexusOfTectalVentricle",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a choroid plexus. Is part of the midbrain cerebral aqueduct. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0007299) ('is_a' and 'relationship')]",
+    "description": "A choroid plexus that is part of a cerebral aqueduct. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0007299)]",
+    "name": "choroid plexus of tectal ventricle",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0007299#choroid-plexus-of-tectal-ventricle",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0007299",
+    "synonym": [
+      "choroid plexus tectal ventricle"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexusOfThirdVentricle",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a choroid plexus. Is part of the third ventricle. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002288) ('is_a' and 'relationship')]",
+    "description": "Part of choroid plexus contained in the third ventricle. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002288)]",
+    "name": "choroid plexus of third ventricle",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0102145"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0002288#choroid-plexus-of-third-ventricle",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0002288",
+    "synonym": [
+      "chorioid plexus of cerebral hemisphere of third ventricle",
+      "chorioid plexus of third ventricle",
+      "choroid plexus third ventricle",
+      "diencephalic choroid plexus",
+      "third ventricle chorioid plexus of cerebral hemisphere",
+      "third ventricle choroid plexus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/choroidPlexusVascularCircuit",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a vasculature of brain. Is part of the choroid plexus. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005219) ('is_a' and 'relationship')]",
+    "description": "Cranial vasculature where the posterior cerebral veins and the trans-choroid plexus branch form a circuit around the 4th ventricle choroid plexus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005219)]",
+    "name": "choroid plexus vascular circuit",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005219#choroid-plexus-vascular-circuit",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005219",
+    "synonym": [
+      "CVC"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/deepCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0016564)]",
+    "description": "The deep cerebral veins are a group of veins in the head. This group includes the superior thalamostriate vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0016564)]",
+    "name": "deep cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0016564#deep-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0016564",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/deepMiddleCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. Is part of the basal vein. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035532) ('is_a' and 'relationship')]",
+    "description": "The blood vessel that receives deoxygenated blood from the insula and gyri and drains into the basal vein of Rosenthal deep in the lateral sulcus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035532)]",
+    "name": "deep middle cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035532#deep-middle-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035532",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/dorsalCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035151)]",
+    "description": null,
+    "name": "dorsal cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035151#dorsal-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035151",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/dorsalLongitudinalVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain blood vessel. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005031)]",
+    "description": "Vessel that connects to the primitive hindbrain channel and the basilar artery at the caudal end of the medulla oblongata. Isogai et al. 2001. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005031)]",
+    "name": "dorsal longitudinal vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005031#dorsal-longitudinal-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005031",
+    "synonym": [
+      "DLV"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/duraMaterLymphVessel",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the meningeal cluster. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035608)]",
+    "description": "Any lymph vessel that is located in the dura mater of the brain. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035608)]",
+    "name": "dura mater lymph vessel",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035608#dura-mater-lymph-vessel",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035608",
+    "synonym": [
+      "dural lymph vessel"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/greatCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0006666)]",
+    "description": "The great cerebral vein is one of the large blood vessels in the skull draining the cerebrum (brain) [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0006666)]",
+    "name": "great cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0006666#great-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0006666",
+    "synonym": [
+      "great cerebral vein of Galen",
+      "vein of Galen"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/hindbrainVenousSystem",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the hindbrain. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005720)]",
+    "description": "A venous system that is part of a hindbrain. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005720)]",
+    "name": "hindbrain venous system",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0735731"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0005720#hindbrain-venous-system",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0005720",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/hyaloidArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain blood vessel. Is part of the optic stalk. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002270) ('is_a' and 'relationship')]",
+    "description": "An artery that is part of the optic stalk of the eye and extends from the optic disc through the vitreous humor to the lens. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0002270)]",
+    "name": "hyaloid artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0002270#hyaloid-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0002270",
+    "synonym": [
+      "arteria hyaloidea"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/inferiorCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001664)]",
+    "description": "The inferior cerebral veins, of small size, drain the under surfaces of the hemispheres. Those on the orbital surface of the frontal lobe join the superior cerebral veins, and through these open into the superior sagittal sinus. Those of the temporal lobe anastomose with the middle cerebral and basal veins, and join the cavernous, sphenoparietal, and superior petrosal sinuses. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001664)]",
+    "name": "inferior cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001664#inferior-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001664",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/inferiorPetrosalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a paired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0007160)]",
+    "description": "The inferior petrosal sinus, within the human head, is an area beneath the brain, which allows blood veins to span the area, from the center of the head downward. It drains from the cavernous sinus (beneath the brain) to the sigmoid sinuses above the internal jugular vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0007160)]",
+    "name": "inferior petrosal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0007160#inferior-petrosal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0007160",
+    "synonym": [
+      "sinus petrosal inferior"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/inferiorSagittalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a sagittal sinus. Is part of the tentorial sinus. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0007152) ('is_a' and 'relationship')]",
+    "description": "An intracranial venous sinus that lies in a midline location along the lower free border of the falx cerebri of the brain. The sinus receives blood from the great cerebral vein and joins the superior sagittal sinus posteriorly. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0007152)]",
+    "name": "inferior sagittal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0007152#inferior-sagittal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0007152",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/internalCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035152)]",
+    "description": "The internal cerebral veins (veins of Galen; deep cerebral veins) drain the deep parts of the hemisphere and are two in number; each is formed near the interventricular foramen by the union of the terminal and choroid veins. They run backward parallel with one another, between the layers of the tela chorioidea of the third ventricle, and beneath the splenium of the corpus callosum, where they unite to form a short trunk, the great cerebral vein; just before their union each receives the corresponding basal vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035152)]",
+    "name": "internal cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035152#internal-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035152",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/marginalVenousSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a paired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017637)]",
+    "description": "A paired dural venous sinus at the rim of the foramen magnum. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017637)]",
+    "name": "marginal venous sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0017637#marginal-venous-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0017637",
+    "synonym": [
+      "intracranial marginal sinus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/middleMesencephalicCentralArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a central artery. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005078)]",
+    "description": "Project rostrally and dorsally from the AMCtA to to irrigate the midportion of the midbrain Isogai et al. 2001. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005078)]",
+    "name": "middle mesencephalic central artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005078#middle-mesencephalic-central-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005078",
+    "synonym": [
+      "MMCtA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/nasoFrontalVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the cavernous sinus. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0004689)]",
+    "description": "The nasofrontal vein is a vein in the eye which drains to the superior ophthalmic vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0004689)]",
+    "name": "naso-frontal vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0004689#naso-frontal-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0004689",
+    "synonym": [
+      "nasofrontal vein"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/pairedVenousDuralSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017635)]",
+    "description": null,
+    "name": "paired venous dural sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0017635#paired-venous-dural-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0017635",
+    "synonym": [
+      "paired dural venous sinus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/perineuralVascularPlexus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the nervous system. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0015189)]",
+    "description": "The capillary bed that initially surrounds the relative avascular brain and spinal cord; the perineural vascular plexus (PNVP) is the precursor to the blood brain barrier formed by angioblasts which migrate away from somites and is recruited to surround the neural tube in response to VEGF; vascularization of the brain and spinal cord occurs via angiogenesis as sprouting vessels from the PNVP invade the neuroepithelium and grow inward toward the ventricular lumen. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0015189)]",
+    "name": "perineural vascular plexus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0015189#perineural-vascular-plexus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0015189",
+    "synonym": [
+      "PNVP"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/posteriorMesencephalicCentralArtery",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a central artery. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005079)]",
+    "description": "Project dorsally from BCA to irrigate the caudal part of midbrain Isogai et al. 2001. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005079)]",
+    "name": "posterior mesencephalic central artery",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005079#posterior-mesencephalic-central-artery",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005079",
+    "synonym": [
+      "caudal mesencephalic central artery",
+      "PMCtA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/primitiveMarginalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a paired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017638)]",
+    "description": "The primitive marginal sinuses (PMS) are embryonic sinuses forming the later superior sagittal sinus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017638)]",
+    "name": "primitive marginal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0017638#primitive-marginal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0017638",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/primitiveSuperiorSagittalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the venous dural sinus. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0009968)]",
+    "description": null,
+    "name": "primitive superior sagittal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0009968#primitive-superior-sagittal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0009968",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/retinaBloodVessel",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the vasculature of retina. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0003501)]",
+    "description": "A blood vessel that is part of a retina. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0003501)]",
+    "name": "retina blood vessel",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0003501#retina-blood-vessel",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0003501",
+    "synonym": [
+      "blood vessel of inner layer of eyeball",
+      "blood vessel of retina",
+      "blood vessel of tunica interna of eyeball",
+      "inner layer of eyeball blood vessel",
+      "retinal blood vessel",
+      "tunica interna of eyeball blood vessel"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/sagittalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is an unpaired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0015704)]",
+    "description": "Either the inferior or superior sagittal sinus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0015704)]",
+    "name": "sagittal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0015704#sagittal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0015704",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/sigmoidSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a paired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005475)]",
+    "description": "A portion of the lateral venous sinus, bulging prominently into the mastoid cavity, that serves as a principal conduit by which blood leaves the cranium. The sigmoid is drained by the internal jugular vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005475)]",
+    "name": "sigmoid sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0005475#sigmoid-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0005475",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/sphenoparietalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a paired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035338)]",
+    "description": "The cavernous sinus receives the superior ophthalmic vein through the superior orbital fissure, some of the cerebral veins, and also the small sphenoparietal sinus, which courses along the under surface of the small wing of the sphenoid. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035338)]",
+    "name": "sphenoparietal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035338#sphenoparietal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035338",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/superficialCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0016559)]",
+    "description": "The superficial cerebral veins are a group of veins in the head. This group includes the superior cerebral veins. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0016559)]",
+    "name": "superficial cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0016559#superficial-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0016559",
+    "synonym": [
+      "cortical cerebral vein"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/superficialMiddleCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a cerebral vein. Is part of the cavernous sinus. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035231) ('is_a' and 'relationship')]",
+    "description": "A vein that runs along the fissure of Sylvius to the cavernous sinus on the lateral surface of the brain and connects to the superior sagittal and transverse sinuses. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035231)]",
+    "name": "superficial middle cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035231#superficial-middle-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035231",
+    "synonym": [
+      "Sylvian vein",
+      "vein of Labbe"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/superiorCerebralVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a superficial cerebral vein. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035150)]",
+    "description": "The Superior Cerebral Veins, eight to twelve in number, drain the superior, lateral, and medial surfaces of the hemispheres, and are mainly lodged in the sulci between the gyri, but some run across the gyri. They open into the superior sagittal sinus; the anterior veins runs nearly at right angles to the sinus; the posterior and larger veins are directed obliquely forward and open into the sinus in a direction more or less opposed to the current of the blood contained within it. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0035150)]",
+    "name": "superior cerebral vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0035150#superior-cerebral-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035150",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/superiorSagittalSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a sagittal sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001642)]",
+    "description": "The superior sagittal sinus (also known as the superior longitudinal sinus), within a human cranium, is an area above/behind the brain, which allows blood veins to span the area, from the top of the head towards the back. It is believed that the cerebrospinal fluid drains through the arachnoid granulations into the dural venous sinuses of the superior sagittal sinus. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001642)]",
+    "name": "superior sagittal sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001642#superior-sagittal-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001642",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/tentorialSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is an unpaired venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005481)]",
+    "description": "An unpaired venous dural sinus that receives blood from the superior cerebellar veins and inferior sagittal sinus and drains into the confluence of sinuses. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005481)]",
+    "name": "tentorial sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0005481#tentorial-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0005481",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/transChoroidPlexusBranch",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a brain blood vessel. Is part of the choroid plexus vascular circuit. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_2005248) ('is_a' and 'relationship')]",
+    "description": null,
+    "name": "trans-choroid plexus branch",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:2005248#trans-choroid-plexus-branch",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_2005248",
+    "synonym": [
+      "TCB"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/transverseSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a paired venous dural sinus. Is part of the sigmoid sinus. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001641) ('is_a' and 'relationship')]",
+    "description": "One of the dural venous sinuses and drains the superior sagittal sinus the occipital sinus and the straight sinus, and empties into the sigmoid sinus which in turn reaches the jugular bulb. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0001641)]",
+    "name": "transverse sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0001641#transverse-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0001641",
+    "synonym": [
+      "sinus transversus durae matris"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/tributaryOfCentralRetinalVein",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the central retinal vein. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0036300)]",
+    "description": null,
+    "name": "tributary of central retinal vein",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0036300#tributary-of-central-retinal-vein",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0036300",
+    "synonym": [
+      "central retinal venous tributary"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/unpairedVenousDuralSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a venous dural sinus. [auto-generated from 'is_a' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0017640)]",
+    "description": null,
+    "name": "unpaired venous dural sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0017640#unpaired-venous-dural-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0017640",
+    "synonym": [
+      "unpaired dural venous sinus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/vasculatureOfBrain",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is a vasculature of central nervous system. Is part of the brain. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0008998) ('is_a' and 'relationship')]",
+    "description": "System pertaining to blood vessels in the brain. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0008998)]",
+    "name": "vasculature of brain",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0735625"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0008998#vasculature-of-brain",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0008998",
+    "synonym": [
+      "brain vasculature",
+      "cerebrovascular system",
+      "intracerebral vasculature"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/vasculatureOfCentralNervousSystem",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is an anatomical entity. Is part of the central nervous system. [auto-generated from properties of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0036303) ('is_a' and 'relationship')]",
+    "description": null,
+    "name": "vasculature of central nervous system",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0036303#vasculature-of-central-nervous-system",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0036303",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/vasculatureOfRetina",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the retina. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0004864)]",
+    "description": "A vasculature that is part of a retina. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0004864)]",
+    "name": "vasculature of retina",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0004864#vasculature-of-retina",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0004864",
+    "synonym": [
+      "retina vasculature",
+      "retina vasculature of camera-type eye",
+      "retinal blood vessels",
+      "retinal blood vessels set",
+      "retinal vasculature",
+      "set of blood vessels of retina",
+      "set of retinal blood vessels",
+      "vasa sanguinea retinae"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/veinOfVestibularAqueduct",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the transverse sinus and the inferior petrosal sinus. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0036074)]",
+    "description": "A vein that leaves the vestibule through an individual bone canal running parallel to the vestibular aqueduct up to the dura of the posterior side of the petrosa in the area of the endolymphatic sac. It then opens in the inferior petrosal sinus or the jugular bulb. The vein receives other branches from the bone, dura and sac. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0036074)]",
+    "name": "vein of vestibular aqueduct",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0036074#vein-of-vestibular-aqueduct",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0036074",
+    "synonym": [
+      "vena aqueductus vestibuli",
+      "vestibular aqueduct vein"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/venousDuralSinus",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the meningeal cluster. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005486)]",
+    "description": "A venous channel found between layers of dura mater in the brain. Receives blood from internal and external veins of the brain, receive cerebrospinal fluid (CSF) from the subarachnoid space, and ultimately empty into the internal jugular vein. [definition of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0005486)]",
+    "name": "venous dural sinus",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0005486#venous-dural-sinus",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0005486",
+    "synonym": [
+      "cranial dural venous sinus",
+      "dural sinus",
+      "dural vein",
+      "dural venous sinus",
+      "venous dural"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/vascularStructure/venousSystemOfBrain",
+    "@type": "https://openminds.om-i.org/types/VascularStructure",
+    "definition": "Is part of the brain. [auto-generated from 'relationship' property of the [UBERON ontology term](http://purl.obolibrary.org/obo/UBERON_0013146)]",
+    "description": null,
+    "name": "venous system of brain",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0733246"
+    ],
+    "preferredCrossReference": "https://knowledge-space.org/wiki/UBERON:0013146#venous-system-of-brain",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0013146",
+    "synonym": [
+      "brain venous system"
+    ]
+  }
+]

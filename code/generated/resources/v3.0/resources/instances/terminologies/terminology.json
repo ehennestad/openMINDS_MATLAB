@@ -1,0 +1,1084 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/MRIPulseSequence",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "An 'MRI pulse sequence' is a particular setting of pulse sequences and pulsed field gradients, resulting in a particular image appearance [adapted from [Wikipedia](https://en.wikipedia.org/wiki/MRI_pulse_sequence)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "MRI pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/MRIWeighting",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Class of imaging techniques where the image contrast is generated from a specific intrinsic tissue parameter (T1, T2, etc.).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "MRI weighting",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/UBERONParcellation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "UBERON parcellation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/actionStatusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "action status type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/ageCategory",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The age category describes a specific spatiotemporal part of the life cycle of an organism.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "age category",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0000105",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/analysisTechnique",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "analysis technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/anatomicalAxesOrientation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anatomical axes orientation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/anatomicalIdentificationType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The type of identiciation that was used to determine an anatomical location.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "anatomical identification type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/anatomicalPlane",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A flat anatomical 2D surface that bisects an anatomical structure or an anatomical space.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/ilx_0725051",
+    "knowledgeSpaceLink": null,
+    "name": "anatomical plane",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0035085",
+    "synonym": [
+      "fiat anatomical surface"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/annotationCriteriaType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "General classification of how data were annotated.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "annotation criteria type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/annotationType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Geometrical classification of annotations into types.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "annotation type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/atlasType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "atlas type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/auditoryStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "An 'auditory stimulus type' groups similar auditory stimuli used across auditory stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "auditory stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/biologicalOrder",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "biological order",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/biologicalSex",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "biological sex",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/breedingType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The breeding type describes how plants or animals have been sexually propagated.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "breeding type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/cellCultureType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The type of a cell culture (e.g. primary, secondary)",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cell culture type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/cellType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cell type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/chemicalMixtureType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A 'chemical mixture type' groups all mixtures with the same chemical and physical characteristics under a general term.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "chemicalMixtureType",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/colormap",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A colormap is a lookup table specifying the colors to be used in rendering a palettized image, [adapted from [Wiktionary](https://en.wiktionary.org/wiki/colormap)].",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "colormap",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/contributionType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A functional role characterized by a specific activity or responsibility realized by a role-bearing entity in relation to a target entity and its life cycle.",
+    "description": "A contribution type denotes a functional role realized by a role-bearing entity, which may be a person, organization, consortium, hardware system, software system, service, or another entity capable of performing an activity or assuming a responsibility. The activity or responsibility is directed toward a target entity, which may represent a wide range of entities such as a person, specimen, dataset, software system, model, document, infrastructure component, or another resource.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "contribution type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/cranialWindowConstructionType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The construction type of a cranial window.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cranial window construction type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/cranialWindowReinforcementType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The reinforcement type of a cranial window.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cranial window reinforcement type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/criteriaQualityType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "criteria quality type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/dataType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/deviceType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "device type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/differenceMeasure",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A measure of the difference between two things",
+    "description": "This may be a numerical or physical quantity, a set of categories, etc. Examples include 'mean squared error', 't-statistic', 'p-value'.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "difference measure",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/disease",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "disease",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/diseaseModel",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "disease model",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/educationalLevel",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "An 'educational level' defines the developmental stage of a student and how learning environments are structured. ",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "educational level",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/electricalStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "An 'electrical stimulus type' groups similar electrical stimuli used across electrical stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "electrical stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/ethicsAssessment",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ethics assessment",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/experimentalApproach",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "experimental approach",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/fileBundleGrouping",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "file bundle grouping",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/fileRepositoryType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "file repository type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/fileUsageRole",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "file usage role",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/geneticStrainType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The genetic strain type describes the genetic background type of a strain.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "genetic strain type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/gustatoryStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A 'gustatory stimulus type' groups similar gustatory stimuli used across gustatory stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "gustatory stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/handedness",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "handedness",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/language",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "language",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/laterality",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "laterality",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/learningResourceType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A 'learning resource type' groups persistent resources that explicitly entail learning activities or learning experiences in a certain format (e.g., in a physical or digital presentation).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "learning resource type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/measuredQuantity",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A qualified physical quantity that was measured/recorded",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "measured quantity",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/measuredSignalType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The types of biological electrical and non-electrical signals that vary in time and/or space and can be measured.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "measured signal type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/metaDataModelType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "(meta)data model type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/modelAbstractionLevel",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "model abstraction level",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/modelScope",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "model scope",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/molecularEntity",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Any constitutionally or isotopically distinct atom, molecule, ion, ion pair, radical, radical ion, complex, conformer etc., identifiable as a separately distinguishable entity.",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0107064",
+    "knowledgeSpaceLink": "https://knowledge-space.org/wiki/CHEBI:23367#molecular-entity",
+    "name": "molecular entity",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/CHEBI_23367",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/olfactoryStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "An 'olfactory stimulus type' groups similar olfactory stimuli used across olfactory stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "olfactory stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/operatingDevice",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "operating device",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/operatingSystem",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "operating system",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/opticalStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "An 'optical stimulus type' groups similar optical stimuli used across optical stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "optical stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/organ",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Terminology defining whole anatomical organs that function as discrete structural and functional units within an organism.",
+    "description": "This terminology includes complete organs composed of multiple coordinated tissue types organized into a distinct anatomical entity. Only whole organs are included, excluding internal parts or subdivisions of organs. Examples include the heart, liver, lung, and kidney. These entities represent the primary functional units within many biological systems. The terminology provides a standardized reference set for complete organs across species.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "organ",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0000062",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/organismSubstance",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Terminology defining biological substances produced by or contained within an organism.",
+    "description": "This terminology includes naturally occurring materials or substances that exist within anatomical contexts of an organism. These may include fluids, secreted substances, or other biological materials associated with tissues or organs. The terms represent substances rather than structural anatomical entities. Examples may include biological fluids or mineralized materials produced by tissues. The terminology enables representation of organism-derived substances in anatomical datasets.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "organism substance",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/organismSystem",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Terminology defining biological systems composed of multiple interacting anatomical structures that together perform a major physiological function.",
+    "description": "This terminology includes coordinated groups of organs and structures that operate collectively to carry out essential biological processes. Examples include the nervous system, digestive system, and circulatory system. These systems organize anatomical structures into functional frameworks. The terminology represents high-level biological organization within the body. It supports cross-species representation of major physiological systems.",
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "organism system",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/patchClampVariation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A variation of the patch clamp technique",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "patch clamp variation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/preparationType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "preparation type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/productAccessibility",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "product accessibility",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/programmingLanguage",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "programming language",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/qualitativeOverlap",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "qualitative overlap",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/semanticDataType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "semantic data type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/service",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "service",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/setupType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "The setup type describes the overall purpose of arranging equipment in a certain way (setup).",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "setup type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/softwareApplicationCategory",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "software application category",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/softwareFeature",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "software feature",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/species",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "species",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/stimulationApproach",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "stimulation approach",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/stimulationTechnique",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "stimulation technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/subcellularEntity",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "Entity derived from a cell or cells. The anatomical scale of these objects roughly corresponds to that which would be visible in high resolution light microscopy or conventional electron microscopy, e.g., nanometers to microns",
+    "description": null,
+    "interlexIdentifier": "http://uri.interlex.org/base/ilx_0111157",
+    "knowledgeSpaceLink": "https://knowledge-space.org/wiki/GO:0005575#iJ6UjX8BxpaxvvQA_2ri",
+    "name": "subcellular entity",
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/GO_0005575",
+    "synonym": [
+      "cellular component"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/subjectAttribute",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "subject attribute",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/tactileStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A 'tactile stimulus type' groups similar tactile stimuli used across tactile stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tactile stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/technique",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "technique",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/tissueSampleAttribute",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tissue sample attribute",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/tissueSampleType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "tissue sample type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/typeOfUncertainty",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "type of uncertainty",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/unitOfMeasurement",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": null,
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "unit of measurement",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/terminology/visualStimulusType",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Terminology",
+    "definition": "A 'visual stimulus type' groups similar visual stimuli used across visual stimulation techniques.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "visual stimulus type",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

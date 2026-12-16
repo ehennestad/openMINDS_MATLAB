@@ -1,0 +1,110 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/biologicalOrder/carnivora",
+    "@type": "https://openminds.om-i.org/types/BiologicalOrder",
+    "definition": "The biological order *Carnivora* (carnivore) belongs to the class *Mammalia* (mammals).",
+    "description": null,
+    "name": "Carnivora",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0101675"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/NCBITaxon_33554",
+    "synonym": [
+      "carnivore"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/biologicalOrder/cypriniformes",
+    "@type": "https://openminds.om-i.org/types/BiologicalOrder",
+    "definition": "The biological order *Cypriniformes* belongs to the class *Actinopterygii* (ray-finned fishes).",
+    "description": null,
+    "name": "Cypriniformes",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0737279"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0005508",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/biologicalOrder/didelphimorphia",
+    "@type": "https://openminds.om-i.org/types/BiologicalOrder",
+    "definition": "The biological order *Didelphimorphia* (opossums) belongs to the class *Mammalia* (mammals).",
+    "description": null,
+    "name": "Didelphimorphia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "opossums"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/biologicalOrder/nudibranchia",
+    "@type": "https://openminds.om-i.org/types/BiologicalOrder",
+    "definition": "The biological order *Nudibranchia* (nudibranchs) belongs to the class *Gastropoda* (gastropods).",
+    "description": null,
+    "name": "Nudibranchia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0107805"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/NCBITaxon_70849",
+    "synonym": [
+      "nudibranchs"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/biologicalOrder/primates",
+    "@type": "https://openminds.om-i.org/types/BiologicalOrder",
+    "definition": "The biological order *Primates* belongs to the class *Mammalia* (mammals).",
+    "description": null,
+    "name": "Primates",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0486298"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://id.nlm.nih.gov/mesh/2018/M0017579",
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/biologicalOrder/rodentia",
+    "@type": "https://openminds.om-i.org/types/BiologicalOrder",
+    "definition": "The biological order *Rodentia* (rodents) belongs to the class *Mammalia* (mammals).",
+    "description": null,
+    "name": "Rodentia",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": [
+      "http://uri.interlex.org/base/ilx_0110175"
+    ],
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/NCBITaxon_9989",
+    "synonym": [
+      "rodents"
+    ]
+  }
+]

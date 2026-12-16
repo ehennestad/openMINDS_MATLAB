@@ -1,0 +1,189 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/ArabMaghrebUnion",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Trade agreement among Arab countries. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q370862)]",
+    "description": null,
+    "name": "Arab Maghreb Union",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q370862",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "AMU"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/COVAX",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Global vaccine alliance regarding the COVID-19 pandemic. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q99360983)]",
+    "description": null,
+    "name": "COVAX",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q99360983",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "COVAX Facility",
+      "COVAX Global Vaccines Facility",
+      "COVAX initiative",
+      "COVID-19 Vaccines Global Access",
+      "Covid-19 vaccine allocation plan",
+      "COVAX programma"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/EuropeanEconomicArea",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Area of the European Union's internal market and some of EFTA states established in 1994. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q8932)]",
+    "description": null,
+    "name": "European Economic Area",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q8932",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "EEA"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/EuropeanUnion",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Political and economic union of 27 European states. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q458)]",
+    "description": null,
+    "name": "European Union",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q458",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "An tAontas Eorpach",
+      "Den Europæiske Union",
+      "E.U.",
+      "Eiropas Savienība",
+      "EU",
+      "eu",
+      "Euroopa Liit",
+      "Euroopan unioni",
+      "Europeiska unionen",
+      "Europese Unie",
+      "Europos Sąjunga",
+      "Europska unija",
+      "Europäische Union",
+      "Európai Unió",
+      "Európska únia",
+      "Evropska unija",
+      "Evropská unie",
+      "Unia Europejska",
+      "Union européenne",
+      "Unione Europea",
+      "Uniunea Europeană",
+      "União Europeia",
+      "Unión Europea",
+      "Unjoni Ewropea"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/NordicCouncil",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Geo-political inter-parliamentary forum for co-operation between the Nordic countries. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q146165)]",
+    "description": null,
+    "name": "Nordic Council",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q146165",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Nordic cooperation",
+      "The Nordic Council"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/ProvisionalWorldGovernment",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "World Government in Provisional stage. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q119439372)]",
+    "description": null,
+    "name": "Provisional World Government",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q119439372",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Provisional World Government for the Federation of Earth",
+      "Transitional World Government",
+      "World Government for the Federation of Earth"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/TheMahdiServantsUnion",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "International non-governmental organization. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q96979217)]",
+    "description": null,
+    "name": "The Mahdi Servants Union",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q96979217",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Khoddam Al-Mahdi",
+      "MSU"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/UnionState",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Supranational entity consisting of the Russian Federation and the Republic of Belarus. [auto-generated from 'schema:description' property of the [Wikidata entity](http://www.wikidata.org/entity/Q166110)]",
+    "description": null,
+    "name": "Union State",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q166110",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Union State of Russia and Belarus"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/SupranationalBody/WestAfricanExaminationsCouncil",
+    "@type": "https://openminds.om-i.org/types/SupranationalBody",
+    "definition": "Is an examination board established in the public interest to conduct exams and award certificates in English-speaking West African countries. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/West_African_Examinations_Council)]",
+    "description": null,
+    "name": "West African Examinations Council",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "http://www.wikidata.org/entity/Q2993835",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "WAEC",
+      "West African Examination Council",
+      "West African Exams Council"
+    ]
+  }
+]

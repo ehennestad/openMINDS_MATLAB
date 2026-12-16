@@ -1,0 +1,270 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/algorithm",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling of a neural structure or process as an algorithm",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "algorithm",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/cognitiveModelling",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling of cognitive processes",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "cognitive modelling",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cognitive model",
+      "cognitive modeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/populationModelling",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling of neural circuits at the population level",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "population modelling",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "population model"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/populationModelling-neuralField",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling neural populations using the approximation of a neural field",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "population modelling: neural field",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "neural field population model",
+      "neural field population modeling",
+      "neural field population modelling",
+      "neural-field population model",
+      "neural-field population modeling",
+      "neural-field population modelling",
+      "population modeling: neural field",
+      "population modeling: neural-field",
+      "population modelling: neural-field"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/populationModelling-neuralMass",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling neural populations using the approximation of neural masses",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "population modelling: neural mass",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "neural mass model",
+      "neural mass modeling",
+      "neural mass modelling",
+      "neural mass population model",
+      "neural mass population modeling",
+      "neural mass population modelling",
+      "neural-mass model",
+      "neural-mass modeling",
+      "neural-mass modelling",
+      "neural-mass population model",
+      "neural-mass population modeling",
+      "neural-mass population modelling",
+      "population modeling: neural mass",
+      "population modeling: neural-mass",
+      "population modelling: neural-mass"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/proteinStructure",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling of protein structure",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "protein structure",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/rateNeurons",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which individual neurons are represented by their firing rate",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "rate neurons",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/spikingNeurons",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which the action potentials of individual neurons are represented",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "spiking neurons",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SNN",
+      "spiking network",
+      "spiking neural network"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/spikingNeurons-biophysical",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which individual neurons are represented by models with detailed morphology and biophysical models of ion channels",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "spiking neurons: biophysical",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "biophysical SNN",
+      "biophysical spiking network",
+      "biophysical spiking neural network",
+      "biophysical spiking neurons",
+      "SNN: biophysical",
+      "spiking network: biophysical",
+      "spiking neural network: biophysical"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/spikingNeurons-pointNeuron",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which individual neurons are represented by point neuron models",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "spiking neurons: point neuron",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "point neuron SNN",
+      "point neuron spiking network",
+      "point neuron spiking neural network",
+      "point neuron spiking neurons",
+      "point-neuron SNN",
+      "point-neuron spiking network",
+      "point-neuron spiking neural network",
+      "point-neuron spiking neurons",
+      "SNN: point neuron",
+      "spiking network: point neuron",
+      "spiking neural network: point neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/statisticalModelling",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Statistical modelling of neural data generation",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "statistical modelling",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "statistical model",
+      "statistical modeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/systemsBiology",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Modelling of neural systems below the level of individual neurons",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "systems biology",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/systemsBiology-continuous",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Systems biology modelling using concentrations",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "systems biology: continuous",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/systemsBiology-discrete",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Systems biology modelling using representations of individual particles",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "systems biology: discrete",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/modelAbstractionLevel/systemsBiology-fluxBalance",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel",
+    "definition": "Systems biology modelling using flux balance analysis",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "systems biology: flux balance",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

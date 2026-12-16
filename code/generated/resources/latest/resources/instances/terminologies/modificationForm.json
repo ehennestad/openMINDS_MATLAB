@@ -1,0 +1,96 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationForm/boardApprovedModification",
+    "@type": "https://openminds.om-i.org/types/ModificationForm",
+    "definition": "Modification is approved through a formal resolution of the governing body.",
+    "description": null,
+    "name": "board approved modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationForm/directedModification",
+    "@type": "https://openminds.om-i.org/types/ModificationForm",
+    "definition": "Modification is issued through a formal contractual or operational change directive.",
+    "description": null,
+    "name": "directed modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationForm/electronicallySignedModification",
+    "@type": "https://openminds.om-i.org/types/ModificationForm",
+    "definition": "Modification is executed using legally recognized electronic signature systems.",
+    "description": null,
+    "name": "electronically signed modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "e-signed modification"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationForm/notarizedModification",
+    "@type": "https://openminds.om-i.org/types/ModificationForm",
+    "definition": "Modification is authenticated by a licensed notary or equivalent public officer.",
+    "description": null,
+    "name": "notarized modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationForm/physicallySignedModification",
+    "@type": "https://openminds.om-i.org/types/ModificationForm",
+    "definition": "Modification is executed by physical signatures of the required parties.",
+    "description": null,
+    "name": "physically signed modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "signed modification"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationForm/registeredModification",
+    "@type": "https://openminds.om-i.org/types/ModificationForm",
+    "definition": "Modification becomes effective upon registration in an official public or regulatory registry.",
+    "description": null,
+    "name": "registered modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

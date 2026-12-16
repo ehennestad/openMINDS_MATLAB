@@ -1,0 +1,218 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/AMB-CCF",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "AMB CCF",
+    "description": "The 'Allen Mouse Brain Common Coordinate Framework' is a 3D reconstruction of an averaged adult mouse brain.",
+    "digitalIdentifier": null,
+    "fullName": "Allen Mouse Brain Common Coordinate Framework",
+    "homepage": "https://portal.brain-map.org/",
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "Allen Mouse Brain CCF",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/musMusculus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/BigBrain",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "BigBrain",
+    "description": "The 'BigBrain Whole-Brain Model' is a 3D reconstruction of a human brain in extremely high resolution.",
+    "digitalIdentifier": null,
+    "fullName": "BigBrain Whole-Brain Model",
+    "homepage": "https://bigbrainproject.org/",
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "BigBrain Model",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/homoSapiens"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/MEBRAINStemplate",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "MEBRAINStemplate",
+    "description": "The 'MEBRAINS population-based monkey brain template' is a multi-subject based, multi-modal, volume and surface brain template for macaque monkeys.",
+    "digitalIdentifier": null,
+    "fullName": "MEBRAINS population-based monkey brain template",
+    "homepage": null,
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "MEBRAINS brain template",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/macacaMulatta"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/MNI-Colin27",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "MNI-Colin27",
+    "description": "The 'MNI Colin 27 Average Brain Stereotaxic Registration Model' is a stereotaxic average of 27 T1-weighted MRI scans of the same individual. It was created at the Montreal Neurological Institute (MNI) in a two step process: (1) each of the 27 T1-weighted scans were registered to stereotaxic space using MRITOTAL (an automated volumetric registration procedure) and resampled onto a 1mm grid. All 27 scans were averaged together to create an initial average. (2) The initial average volume was used as a target for a second phase of registration where each original T1-weighted MRI was re-registered in stereotaxic space. This two-step procedure has the advantage of removing the small variance in intra-subject mapping in stereotaxic space associated with the use of a multi-subject average resulting in an average brain stereotaxic registration model with high signal-to-noise ratio and structure definition.",
+    "digitalIdentifier": null,
+    "fullName": "MNI Colin27 Average Brain Stereotaxic Registration Model",
+    "homepage": "https://www.mcgill.ca/bic/software/tools-data-analysis/anatomical-mri/atlases",
+    "howToCite": "Holmes CJ, Hoge R, Collins L, Woods R, Toga AW, and Evans AC; 'Enhancement of MR images using registration for signal averaging.'; J Comput Assist Tomogr; 1998 Mar-Apr; 22(2):324–333. [doi: 10.1097/00004728-199803000-00032](http://dx.doi.org/10.1097/00004728-199803000-00032)\nAubert-Broche B, Evans AC, and Collins DL; 'A new improved version of the realistic digital brain phantom'; NeuroImage; 2006 Aug;32(1):138–145. [doi: 10.1016/j.neuroimage.2006.03.052](https://doi.org/10.1016/j.neuroimage.2006.03.052)",
+    "ontologyIdentifier": null,
+    "shortName": "MNI Colin27 Average Brain",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/homoSapiens"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/MNI-ICBM152",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "ICBM152",
+    "description": "The 'MNI ICBM152 Average Brain Stereotaxic Registration Model' is an average of T1-weighted magnetic resonance imaging (MRI) scans from 152 normative young adults.",
+    "digitalIdentifier": null,
+    "fullName": "MNI ICBM152 Average Brain Stereotaxic Registration Model",
+    "homepage": "https://www.mcgill.ca/bic/software/tools-data-analysis/anatomical-mri/atlases",
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "MNI ICBM152",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/homoSapiens"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/MarmosetNMT",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "MarmosetNMT",
+    "description": "Stereotactic coordinate space of the coronal plane generated using computational average of histology sections.",
+    "digitalIdentifier": null,
+    "fullName": "The Marmoset Nencki-Monash Template in Stereotaxic Coordinates",
+    "homepage": "https://www.marmosetbrain.org/nencki_monash_template",
+    "howToCite": "Please refer to the template by its RRID:SCR_018367, and cite the publication of the version of the template you have used.",
+    "ontologyIdentifier": null,
+    "shortName": "Marmoset Nencki-Monash Template",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/callithrixJacchus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/P-MarmosetBSC-corT",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "P-MarmosetBSC-corT",
+    "description": "Stereotactic coordinate space of the coronal plane.",
+    "digitalIdentifier": null,
+    "fullName": "Paxinos et al. Coronal Template of the Marmoset Brain in Stereotaxic Coordinates",
+    "homepage": "http://www.neura.edu.au/research/themes/paxinos-group",
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "Paxinos et al. Stereotaxic Coronal Template (Marmoset Brain)",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/callithrixJacchus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/PW-RBSC-corT",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "PW-RBSC-corT",
+    "description": "Stereotactic coordinate space of the coronal plane.",
+    "digitalIdentifier": null,
+    "fullName": "Paxinos and Watson's Coronal Template of the Rat Brain in Stereotaxic Coordinates",
+    "homepage": null,
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "Paxinos and Watson's Stereotaxic Coronal Template (Rat Brain)",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/rattusNorvegicus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/SwansonSRB",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "SwansonSRB",
+    "description": "Stereotactic coordinate system derived from the atlas by Paxinos and Watson (1986; ISBN: 0-12-547621-3).",
+    "digitalIdentifier": null,
+    "fullName": "Swanson's Stereotactic Brain of the Sprague Dawley Rat",
+    "homepage": null,
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "Swanson's Stereotactic Rat Brain",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/rattusNorvegicus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/WHSSD",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "WHSSD",
+    "description": "The 'Waxholm Space of the Sprague Dawley Rat Brain (coordinate space)' employs a continuous three- dimensional Cartesian coordinate system, with its origin set at the decussation of the anterior commissure.",
+    "digitalIdentifier": null,
+    "fullName": "Waxholm Space of the Sprague Dawley Rat Brain (coordinate space)",
+    "homepage": "https://www.nitrc.org/projects/whs-sd-atlas",
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "WHS of the SD Rat Brain",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/rattusNorvegicus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/fsLR",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "fsLR",
+    "description": "The 'Unbiased FsAverage Left–Right Hybrid Surface Space' (fsLR) brings the left and right fsaverage surfaces into geographic correspondence using Landmark-SBR ([Van Essen et al. 2011](https://doi.org/10.1093/cercor/bhr291)).",
+    "digitalIdentifier": null,
+    "fullName": "Unbiased FsAverage Left–Right Hybrid Surface Space",
+    "homepage": null,
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "fsLR Surface Space",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/homoSapiens"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/commonCoordinateFramework/fsaverage",
+    "@type": "https://openminds.om-i.org/types/CommonCoordinateFramework",
+    "abbreviation": "fsaverage",
+    "description": null,
+    "digitalIdentifier": null,
+    "fullName": "FsAverage Surface Space",
+    "homepage": null,
+    "howToCite": null,
+    "ontologyIdentifier": null,
+    "shortName": "FsAverage Surface Space",
+    "usedTaxon": {
+      "@id": "https://openminds.om-i.org/instances/species/homoSapiens"
+    }
+  }
+]

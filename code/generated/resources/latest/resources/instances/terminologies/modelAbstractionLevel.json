@@ -1,0 +1,285 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/algorithm",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling of a neural structure or process as an algorithm",
+    "description": null,
+    "name": "algorithm",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/cognitiveModelling",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling of cognitive processes",
+    "description": null,
+    "name": "cognitive modelling",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cognitive model",
+      "cognitive modeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/populationModelling",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling of neural circuits at the population level",
+    "description": null,
+    "name": "population modelling",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "population model"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/populationModelling-neuralField",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling neural populations using the approximation of a neural field",
+    "description": null,
+    "name": "population modelling: neural field",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "neural field population model",
+      "neural field population modeling",
+      "neural field population modelling",
+      "neural-field population model",
+      "neural-field population modeling",
+      "neural-field population modelling",
+      "population modeling: neural field",
+      "population modeling: neural-field",
+      "population modelling: neural-field"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/populationModelling-neuralMass",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling neural populations using the approximation of neural masses",
+    "description": null,
+    "name": "population modelling: neural mass",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "neural mass model",
+      "neural mass modeling",
+      "neural mass modelling",
+      "neural mass population model",
+      "neural mass population modeling",
+      "neural mass population modelling",
+      "neural-mass model",
+      "neural-mass modeling",
+      "neural-mass modelling",
+      "neural-mass population model",
+      "neural-mass population modeling",
+      "neural-mass population modelling",
+      "population modeling: neural mass",
+      "population modeling: neural-mass",
+      "population modelling: neural-mass"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/proteinStructure",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling of protein structure",
+    "description": null,
+    "name": "protein structure",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/rateNeurons",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which individual neurons are represented by their firing rate",
+    "description": null,
+    "name": "rate neurons",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/spikingNeurons",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which the action potentials of individual neurons are represented",
+    "description": null,
+    "name": "spiking neurons",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SNN",
+      "spiking network",
+      "spiking neural network"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/spikingNeurons-biophysical",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which individual neurons are represented by models with detailed morphology and biophysical models of ion channels",
+    "description": null,
+    "name": "spiking neurons: biophysical",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "biophysical SNN",
+      "biophysical spiking network",
+      "biophysical spiking neural network",
+      "biophysical spiking neurons",
+      "SNN: biophysical",
+      "spiking network: biophysical",
+      "spiking neural network: biophysical"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/spikingNeurons-pointNeuron",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling neural networks in which individual neurons are represented by point neuron models",
+    "description": null,
+    "name": "spiking neurons: point neuron",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "point neuron SNN",
+      "point neuron spiking network",
+      "point neuron spiking neural network",
+      "point neuron spiking neurons",
+      "point-neuron SNN",
+      "point-neuron spiking network",
+      "point-neuron spiking neural network",
+      "point-neuron spiking neurons",
+      "SNN: point neuron",
+      "spiking network: point neuron",
+      "spiking neural network: point neuron"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/statisticalModelling",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Statistical modelling of neural data generation",
+    "description": null,
+    "name": "statistical modelling",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "statistical model",
+      "statistical modeling"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/systemsBiology",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Modelling of neural systems below the level of individual neurons",
+    "description": null,
+    "name": "systems biology",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/systemsBiology-continuous",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Systems biology modelling using concentrations",
+    "description": null,
+    "name": "systems biology: continuous",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/systemsBiology-discrete",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Systems biology modelling using representations of individual particles",
+    "description": null,
+    "name": "systems biology: discrete",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modelAbstractionLevel/systemsBiology-fluxBalance",
+    "@type": "https://openminds.om-i.org/types/ModelAbstractionLevel",
+    "definition": "Systems biology modelling using flux balance analysis",
+    "description": null,
+    "name": "systems biology: flux balance",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

@@ -1,0 +1,321 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/AMPL",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "AMPL",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q295250",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "A Mathematical Programming Language"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Bash",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Bash",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q189248",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/C",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "C",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q15777",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/C#",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "C#",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q2370",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/C++",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "C++",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q2407",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Fortran",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Fortran",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q83303",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/GLSL",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "GLSL",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q779819",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/HTML",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "HTML",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q8811",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/IGORPro",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": "C-like programming language of the correspondent scientific data analysis software and numerical computing environment IGOR Pro available for Windows or Mac operating systems.",
+    "description": null,
+    "name": "IGOR Pro",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "IGOR Pro programming language"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Java",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Java",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q251",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/JavaScript",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "JavaScript",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q2005",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/MATLAB",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "MATLAB",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q37805571",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/PHP",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "PHP",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q59",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Pascal",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Pascal",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q81571",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Python",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Python",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q28865",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/R",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "R",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q206904",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Ruby",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Ruby",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q161053",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/Scala",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Scala",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q460584",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/T-SQL",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "T-SQL",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q1411245",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/TypeScript",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "TypeScript",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q978185",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/programmingLanguage/shell",
+    "@type": "https://openminds.om-i.org/types/ProgrammingLanguage",
+    "definition": null,
+    "description": null,
+    "name": "Shell",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q14663",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

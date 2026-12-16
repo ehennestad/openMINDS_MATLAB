@@ -1,0 +1,226 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/T1PulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A family of MRI pulse sequences intended to enhance the contrast of differences in the longitudinal (T1) relaxation times across tissues.",
+    "description": null,
+    "name": "T1 pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/T2-starPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence that is optimized to measure the effective spin-spin relaxation time (T2-star).",
+    "description": null,
+    "name": "T2-star pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "T2* pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/T2PulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence that is optimized to measure the spin-spin relaxation time (T2).",
+    "description": null,
+    "name": "T2 pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/echoPlanarPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance image pulse sequence that is composed of multiple echoes at different phase steps (often collected blocks of 64 or 128 phase steps), which are acquired using rephasing gradients where rephasing is achieved by rapidly reversing the readout or frequency-encoding gradient.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "echo planar pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "echo-planar imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/fastLowAngleShotPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A gradient echo pulse sequence that combines a low-flip angle radio-frequency excitation of the nuclear magnetic resonance signal (recorded as a spatially encoded gradient echo) with a short repetition time. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Fast_low_angle_shot_magnetic_resonance_imaging)]",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "fast low angle shot pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "FLASH",
+      "FLASH pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/fastSpinEchoPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance image pulse sequence that collects multiple echos instead of a single echo during a spin echo pulse sequence, multiple echos are recorded for each 90-degree pulse by using multiple 180-degree inversion pulses with slightly different phase encoding gradients.",
+    "description": null,
+    "name": "fast spin echo pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "turbo spin echo",
+      "TSE",
+      "FSE",
+      "fast spin-echo imaging",
+      "FSE pulse sequence",
+      "FSE imaging",
+      "TSE pulse sequence",
+      "TSE imaging",
+      "turbo spin-echo imaging"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/fluidAttenuatedInversionRecoveryPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A special inversion recovery pulse sequence where the inversion time is adjusted such that at equilibrium there is no net transverse magnetization of fluid in order to null the signal from fluid in the resulting image.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "fluid attenuated inversion recovery pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "FLAIR",
+      "FLAIR pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/gradientEchoPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence composed of one or more radio frequency pulses that are usually less than 90 degrees interleaved with the application of a spatial magnetic field gradient.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "gradient-echo pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GRE pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/inversionRecoveryPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence composed of a 180-degree radiofrequency pulse, followed by a spin echo pulse sequence.",
+    "description": null,
+    "name": "inversion recovery pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/magnetizationTransferPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A combination of two radiofrequency pulses, the first off-resonance, the second in resonance with the Larmor frequency of free-water protons.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "magnetization transfer pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "MT pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/multi-echoPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence composed of multiple gradient reversals following a single radiofrequency pulse.",
+    "description": null,
+    "name": "multi-echo pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/protonDensityPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A family of MRI pulse sequences intended to enhance the contrast of differences in proton density across tissues.",
+    "description": null,
+    "name": "proton density pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PD pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/saturationRecoveryPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence composed of multiple slice selective 90-degree radiofrequency pulses at regular intervals delayed to allow the recovery of all the longitudinal magnetization before another pulse is applied.",
+    "description": null,
+    "name": "saturation recovery pulse sequence",
+    "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0110354",
+    "synonym": [
+      "SR pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/spinEchoPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A magnetic resonance imaging pulse sequence composed of a slice selective 90-degree pulse followed by one or more (for fast spin echo sequences) 180-degree refocusing pulses.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "spin echo pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "SE pulse sequence"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/MRIPulseSequence/stimulatedEchoPulseSequence",
+    "@type": "https://openminds.om-i.org/types/MRIPulseSequence",
+    "definition": "A family of magnetic resonance imaging pulse sequences that use three or more radiofrequency (RF) pulses to generate stimulated echoes by temporarily storing transverse magnetization as longitudinal magnetization and subsequently converting it back into transverse magnetization for signal formation.",
+    "description": null,
+    "name": "stimulated echo pulse sequence",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "STE pulse sequence"
+    ]
+  }
+]

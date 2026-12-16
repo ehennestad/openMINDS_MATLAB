@@ -1,0 +1,137 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Android",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "Android",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q94",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Linux",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "Linux",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q388",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/MacOS",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "MacOS",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q43627",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Solaris",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "Solaris",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q14646",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Unix",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "Unix",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q11368",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/Windows",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "Windows",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q1406",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/WindowsPhone",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "Windows Phone",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q4885200",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/iOS",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "iOS",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q48493",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/operatingSystem/platformIndependent",
+    "@type": "https://openminds.om-i.org/types/OperatingSystem",
+    "definition": null,
+    "description": null,
+    "name": "platform independent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": "https://www.wikidata.org/entity/Q174666",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

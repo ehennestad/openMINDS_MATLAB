@@ -1,0 +1,1330 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Accent",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Accent' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Accent",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Accent"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Blues",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Blues' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Blues",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Blues"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.BrBG",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'BrBG' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.BrBG",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BrBG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.BuGn",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'BuGn' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.BuGn",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BuGn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.BuPu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'BuPu' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.BuPu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "BuPu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.CMRmap",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'CMRmap' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.CMRmap",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "CMRmap"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Dark2",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Dark2' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Dark2",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Dark2"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.GnBu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'GnBu' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.GnBu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "GnBu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Greens",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Greens' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Greens",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Greens"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Greys",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Greys' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Greys",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Greys"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.OrRd",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'OrRd' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.OrRd",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "OrRd"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Oranges",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Oranges' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Oranges",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Oranges"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.PRGn",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'PRGn' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.PRGn",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PRGn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Paired",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Paired' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Paired",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Paired"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Pastel1",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Pastel1' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Pastel1",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Pastel1"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Pastel2",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Pastel2' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Pastel2",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Pastel2"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.PiYG",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'PiYG' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.PiYG",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PiYG"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.PuBu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'PuBu' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.PuBu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PuBu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.PuBuGn",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'PuBuGn' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.PuBuGn",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PuBuGn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.PuOr",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'PuOr' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.PuOr",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PuOr"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.PuRd",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'PuRd' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.PuRd",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "PuRd"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Purples",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Purples' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Purples",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Purples"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.RdBu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'RdBu' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.RdBu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "RdBu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.RdGy",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'RdGy' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.RdGy",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "RdGy"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.RdPu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'RdPu' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.RdPu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "RdPu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.RdYlBu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'RdYlBu' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.RdYlBu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "RdYlBu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.RdYlGn",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'RdYlGn' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.RdYlGn",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "RdYlGn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Reds",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Reds' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Reds",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Reds"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Set1",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Set1' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Set1",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Set1"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Set2",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Set2' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Set2",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Set2"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Set3",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Set3' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Set3",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Set3"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Spectral",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Spectral' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Spectral",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Spectral"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.Wistia",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'Wistia' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.Wistia",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "Wistia"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.YlGn",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'YlGn' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.YlGn",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "YlGn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.YlGnBu",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'YlGnBu' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.YlGnBu",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "YlGnBu"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.YlOrBr",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'YlOrBr' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.YlOrBr",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "YlOrBr"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.YlOrRd",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'YlOrRd' is a sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.YlOrRd",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "YlOrRd"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.afmhot",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'afmhot' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.afmhot",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "afmhot"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.autumn",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'autumn' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.autumn",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "autumn"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.binary",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'binary' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.binary",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "binary"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.bone",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'bone' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.bone",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "bone"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.brg",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'brg' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.brg",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "brg"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.bwr",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'bwr' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.bwr",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "bwr"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.cividis",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'cividis' is a perceptually uniform sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.cividis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cividis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.cool",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'cool' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.cool",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cool"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.coolwarm",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'coolwarm' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.coolwarm",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "coolwarm"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.copper",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'copper' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.copper",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "copper"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.cubehelix",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'cubehelix' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.cubehelix",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "cubehelix"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.flag",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'flag' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.flag",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "flag"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_earth",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_earth' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_earth",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_earth"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_gray",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_gray' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_gray",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_gray"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_heat",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_heat' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_heat",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_heat"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_ncar",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_ncar' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_ncar",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_ncar"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_rainbow",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_rainbow' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_rainbow",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_rainbow"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_stern",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_stern' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_stern",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_stern"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gist_yarg",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gist_yarg' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gist_yarg",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gist_yarg"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gnuplot",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gnuplot' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gnuplot",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gnuplot"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gnuplot2",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gnuplot2' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gnuplot2",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gnuplot2"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.gray",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'gray' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.gray",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "gray"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.hot",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'hot' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.hot",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "hot"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.hsv",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'hsv' is a cyclic colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.hsv",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "hsv"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.inferno",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'inferno' is a perceptually uniform sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.inferno",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "inferno"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.jet",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'jet' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.jet",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "jet"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.magma",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'magma' is a perceptually uniform sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.magma",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "magma"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.nipy_spectral",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'nipy_spectral' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.nipy_spectral",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "nipy_spectral"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.ocean",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'ocean' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.ocean",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "ocean"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.pink",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'pink' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.pink",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "pink"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.plasma",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'plasma' is a perceptually uniform sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.plasma",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "plasma"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.prism",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'prism' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.prism",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "prism"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.rainbow",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'rainbow' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.rainbow",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "rainbow"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.seismic",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'seismic' is a diverging colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.seismic",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "seismic"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.spring",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'spring' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.spring",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "spring"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.summer",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'summer' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.summer",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "summer"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.tab10",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'tab10' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.tab10",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "tab10"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.tab20",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'tab20' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.tab20",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "tab20"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.tab20b",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'tab20b' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.tab20b",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "tab20b"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.tab20c",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'tab20c' is a qualitative colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.tab20c",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "tab20c"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.terrain",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'terrain' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.terrain",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "terrain"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.turbo",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'turbo' is a miscellaneous colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.turbo",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "turbo"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.twilight",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'twilight' is a cyclic colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.twilight",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "twilight"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.twilight_shifted",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'twilight_shifted' is a cyclic colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.twilight_shifted",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "twilight_shifted"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.viridis",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'viridis' is a perceptually uniform sequential colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.viridis",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "viridis"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/colormap/matplotlib.colormaps.winter",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/Colormap",
+    "definition": "The colormap 'winter' is a sequential (type 2) colormap of the Python plotting library Matplotlib.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "matplotlib.colormaps.winter",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "winter"
+    ]
+  }
+]

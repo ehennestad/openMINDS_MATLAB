@@ -1,0 +1,44 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/setupType/acquisitionSystem",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SetupType",
+    "definition": "An 'acquisition system' is a setup type with the purpose of collecting data.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "acquisition system",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/setupType/computingSystem",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SetupType",
+    "definition": "A 'computing system' is a setup type with the purpose of performing computations.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "computing system",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/setupType/stimulationSystem",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/SetupType",
+    "definition": "A 'stimulation system' is a setup type with the purpose of stimulating a specimen.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "stimulation system",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

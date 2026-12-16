@@ -1,0 +1,58 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/metaDataModelType/commonDataElements",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/MetaDataModelType",
+    "definition": "Common Data Elements (CDEs) define standardized key terms or concepts for diseases in form of a data dictionary that can be used in both relational and graph metadata models.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "common data elements",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/metaDataModelType/dataRepositoryModel",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/MetaDataModelType",
+    "definition": "A data repository model defines the file and folder naming and structure as well as partially the file content (metadata definitions) and preferred format.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data repository model",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/metaDataModelType/graphMetadataModel",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/MetaDataModelType",
+    "definition": "A graph metadata model defines a set of modular metadata schemas (including their relations) as architectural base of a graph database for describing the products represented in that database.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "graph metadata model",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/metaDataModelType/relationalMetadataModel",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/MetaDataModelType",
+    "definition": "A relational metadata model defines a set of tabular metadata schemas (including their relations) as architectural base of a relational database for describing the products represented in that database.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "relational metadata model",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

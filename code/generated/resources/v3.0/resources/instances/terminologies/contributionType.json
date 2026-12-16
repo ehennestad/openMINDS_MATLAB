@@ -1,0 +1,810 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/acquisition",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by acquiring or obtaining an existing target entity or resources required for its use.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "acquisition",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/administration",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by administrating organizational, operational, or procedural aspects related to a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "administration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/approval",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by formally authorizing or accepting a target entity so that it may proceed or be used.",
+    "description": null,
+    "name": "approval",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/authoring",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by creating textual, visual, or other expressive intellectual content about or for a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "authoring",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/collection",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by gathering or aggregating instances or information forming a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "collection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/communication",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by communicating information about a target entity to relevant audiences.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "communication",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/coordination",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by aligning interdependent activities, contributors, or resources to enable coherent joint action.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "coordination",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/creation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by producing or bringing a target entity into existence.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "creation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/curation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by organizing, annotating, or improving the quality and usability of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "curation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/custodianship",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by assuming responsibility for the long-term stewardship and oversight of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "custodianship",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/dataCollection",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by gathering or aggregating data.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data collection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/dataManagement",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by organizing, storing, maintaining, and governing data assets to ensure their accessibility, reliability, and usability throughout their lifecycle",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data management",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/dataProcessing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by handling, cleaning, transforming, or preparing data for subsequent analysis or use.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "data processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/deployment",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by installing or releasing a target entity into an operational or accessible environment.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "deployment",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/design",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by specifying the structure, methodology, or architecture of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "design",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/development",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by creating, implementing, or extending physical or digital technological components of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "development",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/dissemination",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by distributing or publishing a target entity to make it accessible to relevant professional or specialist communities.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "dissemination",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/editing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by modifying the content or form of a target entity to improve its accuracy, clarity, coherence, or quality.",
+    "description": null,
+    "name": "editing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/editorialDecision-making",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by evaluating a target entity against relevant criteria and determining its acceptance, rejection, revision, or other editorial disposition.",
+    "description": null,
+    "name": "editorial decision-making",
+    "preferredOntologyIdentifier": null,
+    "synonym": [
+      "editorial assessment"
+    ]
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/education",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by transferring knowledge about a target entity to enable learning about its nature, context, principles, or applications.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "education",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/execution",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by carrying out substantive tasks according to an established plan, method, or procedure.",
+    "description": null,
+    "name": "execution",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/funding",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by providing financial resources to support a target entity or activities related to it.",
+    "description": null,
+    "name": "funding",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/fundraising",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by securing financial resources to support a target entity or activities related to it.",
+    "description": null,
+    "name": "fundraising",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/hosting",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by providing and maintaining an environment, infrastructure, or resources that enable a target entity to exist, operate, or take place.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "hosting",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/humanMedicalCare",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by providing medical diagnosis, treatment, or health management for a human.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "human medical care",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/husbandry",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by managing the day-to-day care, growth, reproduction, or environmental conditions of living organisms.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "husbandry",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/implementation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by putting an adopted plan, method, system, or procedure into practical effect.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "implementation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/informationTechnologySupport",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by providing operational or technical assistance for computing infrastructure, systems, or digital tools.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "information technology support",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/inspection",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by examining a target entity through observation or review to assess its condition, compliance, conformity, or quality.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "inspection",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/integration",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by incorporating another living or non-living thing into a target entity so that it becomes part of and functions within a coherent whole.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "integration",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/laboratoryAssistance",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by supporting the operational execution of laboratory activities, procedures, or experiments.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "laboratory assistance",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/leadership",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by setting direction and making consequential decisions for a collective undertaking.",
+    "description": null,
+    "name": "leadership",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/liaison",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by serving as a point of contact or intermediary regarding a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "liaison",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/maintenance",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by sustaining, updating, or repairing a target entity to ensure its continued functionality and quality.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "maintenance",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/management",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by organizing and administering people, resources, and/or work toward specified objectives.",
+    "description": null,
+    "name": "management",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/manufacturing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by producing physical target entities, typically in a repeatable or systematic manner, for distribution, use, or sale.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "manufacturing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/marketing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by promoting, advertising, or commercializing a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "marketing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/metadataManagement",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by overseeing the creation, curation, governance, and maintenance of metadata to ensure its quality, consistency, and fitness for use.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "metadata management",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/operation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by controlling and sustaining the functioning of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "operation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/operationalStorage",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by maintaining a target entity in a storage system or environment to support its active access or use.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "operational storage",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/outreach",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by engaging with broader or non-specialist audiences to raise awareness, understanding, or adoption of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "outreach",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/ownership",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by holding legal ownership rights and responsibilities for a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "ownership",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/packaging",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by preparing a target entity for distribution, installation, or deployment.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "packaging",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/preservation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by maintaining or protecting a target entity over time to ensure its continued existence, integrity, or availability.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "preservation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/processing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by transforming, analyzing, or manipulating the state or content of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "processing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/provision",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by making a target entity or its functionality available for use.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "provision",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/research",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by conducting systematic inquiry concerning a target entity to generate, validate, or refine knowledge or understanding.",
+    "description": null,
+    "name": "research",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/review",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by critically assessing a target entity through expert judgment to evaluate its quality, validity, or suitability and, where appropriate, identify deficiencies or opportunities for improvement and recommend changes.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "review",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/scientificWriting",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by producing textual content that reports, analyzes, or interprets scientific investigations or knowledge about a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "scientific writing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/standardization",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by aligning a target entity with shared specifications or conventions applied across multiple entities.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "standardization",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/supervision",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by overseeing and guiding the work or activities performed by humans, non-human animals, or software agents in relation to a target entity.",
+    "description": null,
+    "name": "supervision",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/support",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by assisting users or systems in the effective use or functioning of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "support",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/surgicalPerformance",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by performing surgical procedures on a living organism.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "surgical performance",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/technicalWriting",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by producing structured explanatory or instructional textual content describing the design, structure, operation, or use of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "technical writing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/testing",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by executing defined procedures or experiments to evaluate the behavior, functionality, or performance of a target entity.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "testing",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/training",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by instructing or conditioning a target entity to acquire practical skills, behaviors, or operational knowledge.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "training",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/validation",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by confirming, based on evidence or evaluation results, that a target entity fulfills specified requirements or intended purposes.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "validation",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/versioning",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by managing and tracking changes or designated versions of a target entity over time.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "versioning",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.ebrains.eu/vocab/"
+    },
+    "@id": "https://openminds.ebrains.eu/instances/contributionType/veterinaryCare",
+    "@type": "https://openminds.ebrains.eu/controlledTerms/ContributionType",
+    "definition": "A contribution type of a role-bearing entity realized by providing veterinary diagnosis, treatment, or health management for an animal.",
+    "description": null,
+    "interlexIdentifier": null,
+    "knowledgeSpaceLink": null,
+    "name": "veterinary care",
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

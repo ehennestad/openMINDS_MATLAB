@@ -1,0 +1,92 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConsentRequirement/advanceConsent",
+    "@type": "https://openminds.om-i.org/types/ModificationConsentRequirement",
+    "definition": "Modification is permitted based on prior standing consent given in the original agreement.",
+    "description": null,
+    "name": "advance consent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConsentRequirement/delegatedConsent",
+    "@type": "https://openminds.om-i.org/types/ModificationConsentRequirement",
+    "definition": "Modification may be made by one designated party only.",
+    "description": null,
+    "name": "delegated consent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConsentRequirement/mutualConsent",
+    "@type": "https://openminds.om-i.org/types/ModificationConsentRequirement",
+    "definition": "Modification requires contemporaneous agreement of all primary parties.",
+    "description": null,
+    "name": "mutual consent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConsentRequirement/regulatoryConsent",
+    "@type": "https://openminds.om-i.org/types/ModificationConsentRequirement",
+    "definition": "Modification requires approval by an external regulatory authority.",
+    "description": null,
+    "name": "regulatory consent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConsentRequirement/singlePartyConsent",
+    "@type": "https://openminds.om-i.org/types/ModificationConsentRequirement",
+    "definition": "Modification may be made by one designated party only.",
+    "description": null,
+    "name": "single party consent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConsentRequirement/unanimousConsent",
+    "@type": "https://openminds.om-i.org/types/ModificationConsentRequirement",
+    "definition": "Modification requires agreement of all signatories in a multi-party agreement.",
+    "description": null,
+    "name": "unanimous consent",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]

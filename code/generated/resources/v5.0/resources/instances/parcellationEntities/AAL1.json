@@ -1,0 +1,1140 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_ACIN",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "ACIN",
+    "alternateName": [
+      "CIA",
+      "Cingulum_Ant"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_ACIN",
+    "name": "anterior cingulate and paracingulate gyri",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_AG",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "AG",
+    "alternateName": [
+      "GA",
+      "Angular"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_AG",
+    "name": "angular gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_AMYG",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "AMYG",
+    "alternateName": [
+      "AMYGD",
+      "Amygdala"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_AMYG",
+    "name": "amygdala",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_CAU",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "CAU",
+    "alternateName": [
+      "NC",
+      "Caudate"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_CAU",
+    "name": "caudate nucleus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F1",
+    "alternateName": [
+      "F1",
+      "Frontal_Sup"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F1",
+    "name": "superior frontal gyrus, dorsolateral",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F1M",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F1M",
+    "alternateName": [
+      "FM",
+      "Frontal_Sup_Medial"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F1M",
+    "name": "superior frontal gyrus, medial",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F1MO",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F1MO",
+    "alternateName": [
+      "FMO",
+      "Frontal_Med_Orb"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F1MO",
+    "name": "superior frontal gyrus, medial orbital",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F1O",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F1O",
+    "alternateName": [
+      "F1O",
+      "Frontal_Sup_Orb"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F1O",
+    "name": "superior frontal gyrus, orbital part",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F2",
+    "alternateName": [
+      "F2",
+      "Frontal_Mid"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F2",
+    "name": "middle frontal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F2O",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F2O",
+    "alternateName": [
+      "F2O",
+      "Frontal_Mid_Orb"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F2O",
+    "name": "middle frontal gyrus, orbital part",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F3O",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F3O",
+    "alternateName": [
+      "F3O",
+      "Frontal_Inf_Orb"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F3O",
+    "name": "inferior frontal gyrus, orbital part",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F3OP",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F3OP",
+    "alternateName": [
+      "F3OP",
+      "Frontal_Inf_Oper"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F3OP",
+    "name": "inferior frontal gyrus, opercular part",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_F3T",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "F3T",
+    "alternateName": [
+      "F3T",
+      "Frontal_Inf_Tri"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_F3T",
+    "name": "inferior frontal gyrus, triangular part",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_FUSI",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "FUSI",
+    "alternateName": [
+      "FUSI",
+      "Fusiform"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_FUSI",
+    "name": "fusiform gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_GR",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "GR",
+    "alternateName": [
+      "GR",
+      "Rectus"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_GR",
+    "name": "gyrus rectus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_HES",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "HES",
+    "alternateName": [
+      "HESCHL",
+      "Heschl"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_HES",
+    "name": "Heschl gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_HIP",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "HIP",
+    "alternateName": [
+      "HIPPO",
+      "Hippocampus"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_HIP",
+    "name": "hippocampus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_IN",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "IN",
+    "alternateName": [
+      "IN",
+      "Insula"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_IN",
+    "name": "insula",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_LING",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "LING",
+    "alternateName": [
+      "LING",
+      "Lingual"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_LING",
+    "name": "lingual gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_MCIN",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "MCIN",
+    "alternateName": [
+      "CINM",
+      "Cingulum_Mid"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_MCIN",
+    "name": "median cingulate and paracingulate gyri",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_O1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "O1",
+    "alternateName": [
+      "O1",
+      "Occipital_Sup"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_O1",
+    "name": "superior occipital gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_O2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "O2",
+    "alternateName": [
+      "O2",
+      "Occipital_Mid"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_O2",
+    "name": "middle occipital gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_O3",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "O3",
+    "alternateName": [
+      "O3",
+      "Occipital_Inf"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_O3",
+    "name": "inferior occipital gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_OC",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "OC",
+    "alternateName": [
+      "COB",
+      "Olfactory"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_OC",
+    "name": "olfactory cortex",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_P1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "P1",
+    "alternateName": [
+      "P1",
+      "Parietal_Sup"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_P1",
+    "name": "superior parietal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_P2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "P2",
+    "alternateName": [
+      "P2",
+      "Parietal_Inf"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_P2",
+    "name": "inferior parietal, but supramarginal and\nangular gyri",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PAL",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PAL",
+    "alternateName": [
+      "PALL",
+      "Pallidum"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_PAL",
+    "name": "lenticular nucleus, pallidum",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PCIN",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PCIN",
+    "alternateName": [
+      "CIP",
+      "Cingulum_Post"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_PCIN",
+    "name": "posterior cingulate gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PCL",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PCL",
+    "alternateName": [
+      "LPC",
+      "Paracentralobule"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_PCL",
+    "name": "paracentral lobule",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PHIP",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PHIP",
+    "alternateName": [
+      "PARA_HIPPO",
+      "ParaHippocampal"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_PHIP",
+    "name": "parahippocampal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_POST",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "POST",
+    "alternateName": [
+      "PA",
+      "Postcentral"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_centralRegion"
+      }
+    ],
+    "lookupLabel": "AAL1_POST",
+    "name": "postcentral gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PQ",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PQ",
+    "alternateName": [
+      "PQ",
+      "Precuneus"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_PQ",
+    "name": "precuneus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PRE",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PRE",
+    "alternateName": [
+      "FA",
+      "Precentral"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_centralRegion"
+      }
+    ],
+    "lookupLabel": "AAL1_PRE",
+    "name": "precentral gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_PUT",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "PUT",
+    "alternateName": [
+      "NL",
+      "Putamen"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_PUT",
+    "name": "lenticular nucleus, putamen",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_Q",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "Q",
+    "alternateName": [
+      "Q",
+      "Cuneus"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_Q",
+    "name": "cuneus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_RO",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "RO",
+    "alternateName": [
+      "OR",
+      "Rolandic_Oper"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_centralRegion"
+      }
+    ],
+    "lookupLabel": "AAL1_RO",
+    "name": "rolandic operculum",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_SMA",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "SMA",
+    "alternateName": [
+      "SMA",
+      "Supp_Motor_Area"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SMA",
+    "name": "supplementary motor area",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_SMG",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "SMG",
+    "alternateName": [
+      "GSM",
+      "SupraMarginal"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_parietalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_SMG",
+    "name": "supramarginal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_T1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "T1",
+    "alternateName": [
+      "T1",
+      "Temporal_Sup"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_T1",
+    "name": "superior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_T1P",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "T1P",
+    "alternateName": [
+      "T1A",
+      "Temporal_Pole_Sup"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_T1P",
+    "name": "temporal pole: superior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_T2",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "T2",
+    "alternateName": [
+      "T2",
+      "Temporal_Mid"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_T2",
+    "name": "middle temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_T2P",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "T2P",
+    "alternateName": [
+      "T2A",
+      "Temporal_Pole_Mid"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_T2P",
+    "name": "temporal pole: middle temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_T3",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "T3",
+    "alternateName": [
+      "T3",
+      "Temporal_Inf"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_temporalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_T3",
+    "name": "inferior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_THA",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "THA",
+    "alternateName": [
+      "THA",
+      "Thalamus"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_subcorticalGrayNuclei"
+      }
+    ],
+    "lookupLabel": "AAL1_THA",
+    "name": "thalamus",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_V1",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": "V1",
+    "alternateName": [
+      "V1",
+      "Calcarine"
+    ],
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe"
+      }
+    ],
+    "lookupLabel": "AAL1_V1",
+    "name": "calcarine fissure and surrounding cortex",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "lookupLabel": "AAL1_brain",
+    "name": "brain",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_centralRegion",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_centralRegion",
+    "name": "central region",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_frontalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_frontalLobe",
+    "name": "frontal lobe",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_limbicLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_limbicLobe",
+    "name": "limbic lobe",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_occipitalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_occipitalLobe",
+    "name": "occipital lobe",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_parietalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_parietalLobe",
+    "name": "parietal lobe",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_subcorticalGrayNuclei",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_subcorticalGrayNuclei",
+    "name": "subcortical gray nuclei",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_temporalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/AAL1_brain"
+      }
+    ],
+    "lookupLabel": "AAL1_temporalLobe",
+    "name": "temporal lobe",
+    "ontologyIdentifier": null,
+    "relatedInterspeciesAnatomy": null
+  }
+]

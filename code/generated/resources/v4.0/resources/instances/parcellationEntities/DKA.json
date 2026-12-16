@@ -1,0 +1,1044 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_anteriorCingulateCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cingulateCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_anteriorCingulateCortex",
+    "name": "anterior cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/anteriorCingulateCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_banksOfSuperiorTemporalSulcus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_lateralAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_banksOfSuperiorTemporalSulcus",
+    "name": "banks of superior temporal sulcus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/banksOfSuperiorTemporalSulcus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_banksSuperiorTemporalSulcus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "hasVersion": null,
+    "lookupLabel": "DKA_banksSuperiorTemporalSulcus",
+    "name": "banks superior temporal sulcus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_caudalAnteriorCingulateCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_anteriorCingulateCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_caudalAnteriorCingulateCortex",
+    "name": "caudal anterior cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/caudalAnteriorCingulateCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_caudalMiddleFrontalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_middleFrontalGyrus"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_caudalMiddleFrontalGyrus",
+    "name": "caudal middle frontal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/caudalMiddleFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": null,
+    "hasVersion": null,
+    "lookupLabel": "DKA_cerebralCortex",
+    "name": "cerebral cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/cerebralCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cingulateCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_cingulateCortex",
+    "name": "cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/cingulateCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_corpusCallosum",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_corpusCallosum",
+    "name": "corpus callosum",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/corpusCallosum"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cuneusCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_cuneusCortex",
+    "name": "cuneus cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/cuneusCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_entorhinalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_medialAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_entorhinalCortex",
+    "name": "entorhinal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/entorhinalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_frontalLobe",
+    "name": "frontal lobe",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/frontalLobe"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalPole",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_frontalPole",
+    "name": "frontal pole",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/frontalPole"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_fusiformGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_medialAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_fusiformGyrus",
+    "name": "fusiform gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/fusiformGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_inferiorFrontalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_inferiorFrontalGyrus",
+    "name": "inferior frontal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/inferiorFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_inferiorParietalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parietalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_inferiorParietalCortex",
+    "name": "inferior parietal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/inferiorParietalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_inferiorTemporalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_lateralAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_inferiorTemporalGyrus",
+    "name": "inferior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/inferiorTemporalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_insula",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_insula",
+    "name": "insula",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/insula"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_isthmusOfCingulateCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_isthmusOfCingulateCortex",
+    "name": "isthmus of cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/isthmusOfCingulateGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_lateralOccipitalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_lateralOccipitalCortex",
+    "name": "lateral occipital cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/lateralOccipitalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_lateralOrbitalFrontalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_orbitofrontalCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_lateralOrbitalFrontalCortex",
+    "name": "lateral orbitofrontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/lateralOrbitalFrontalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_lingualGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_lingualGyrus",
+    "name": "lingual gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/lingualGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_medialOrbitalFrontalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_orbitofrontalCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_medialOrbitalFrontalCortex",
+    "name": "medial orbitofrontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/medialOrbitalFrontalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_middleFrontalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_middleFrontalGyrus",
+    "name": "middle frontal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/middleFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_middleTemporalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_lateralAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_middleTemporalGyrus",
+    "name": "middle temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/middleTemporalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_occipitalLobe",
+    "name": "occipital lobe",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/occipitalLobe"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_orbitofrontalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_orbitofrontalCortex",
+    "name": "orbitofrontal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/orbitofrontalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_paracentralLobule",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_paracentralLobule",
+    "name": "paracentral lobule",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/paracentralLobule"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parahippocampalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_medialAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_parahippocampalGyrus",
+    "name": "parahippocampal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/parahippocampalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parietalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_parietalLobe",
+    "name": "parietal lobe",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/parietalLobe"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parsOpercularis",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_inferiorFrontalGyrus"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_parsOpercularis",
+    "name": "pars opercularis",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/opercularPartOfInferiorFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parsOrbitalis",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_inferiorFrontalGyrus"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_parsOrbitalis",
+    "name": "pars orbitalis",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/orbitalPartOfInferiorFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parsTriangularis",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_inferiorFrontalGyrus"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_parsTriangularis",
+    "name": "pars triangularis",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/triangularPartOfInferiorFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_pericalcarineCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_pericalcarineCortex",
+    "name": "pericalcarine cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/pericalcarineCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_postcentralGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parietalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_postcentralGyrus",
+    "name": "postcentral gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/postcentralGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_posteriorCingulateCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_occipitalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_posteriorCingulateCortex",
+    "name": "posterior cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/posteriorCingulateCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_precentralGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_precentralGyrus",
+    "name": "precentral gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/precentralGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_precuneusCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parietalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_precuneusCortex",
+    "name": "precuneus cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/precuneusCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_rostralAnteriorCingulateCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_anteriorCingulateCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_rostralAnteriorCingulateCortex",
+    "name": "rostral anterior cingulate cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/rostralAnteriorCingulateCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_rostralMiddleFrontalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_middleFrontalGyrus"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_rostralMiddleFrontalGyrus",
+    "name": "rostral middle frontal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/rostralMiddleFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_superiorFrontalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_frontalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_superiorFrontalGyrus",
+    "name": "superior frontal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/superiorFrontalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_superiorParietalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parietalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_superiorParietalCortex",
+    "name": "superior parietal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/superiorParietalCortex"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_superiorTemporalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_lateralAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_superiorTemporalGyrus",
+    "name": "superior temporal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/superiorTemporalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_supramarginalGyrus",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_parietalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_supramarginalGyrus",
+    "name": "supramarginal gyrus",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/supramarginalGyrus"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_cerebralCortex"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_temporalLobe",
+    "name": "temporal lobe",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/temporalLobe"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_lateralAspect",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_temporalLobe_lateralAspect",
+    "name": "temporal lobe - lateral aspect",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_medialAspect",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_temporalLobe_medialAspect",
+    "name": "temporal lobe - medial aspect",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalPole",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_medialAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_temporalPole",
+    "name": "temporal pole",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/temporalPole"
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_transverseTemporalCortex",
+    "@type": "https://openminds.om-i.org/types/ParcellationEntity",
+    "abbreviation": null,
+    "alternateName": null,
+    "definition": null,
+    "hasParent": [
+      {
+        "@id": "https://openminds.om-i.org/instances/parcellationEntity/DKA_temporalLobe_lateralAspect"
+      }
+    ],
+    "hasVersion": null,
+    "lookupLabel": "DKA_transverseTemporalCortex",
+    "name": "transverse temporal cortex",
+    "ontologyIdentifier": null,
+    "relatedUBERONTerm": {
+      "@id": "https://openminds.om-i.org/instances/UBERONParcellation/transverseGyrusOfHeschl"
+    }
+  }
+]

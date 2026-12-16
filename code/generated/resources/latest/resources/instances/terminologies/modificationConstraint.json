@@ -1,0 +1,122 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/cooling-offPeriodRequired",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "A mandatory delay applies before a modification becomes effective.",
+    "description": null,
+    "name": "cooling-off period required",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/noImpliedModification",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "Modifications arising from conduct or practice are excluded.",
+    "description": null,
+    "name": "no implied modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/noModificationByWaiver",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "A waiver or temporary non-enforcement does not constitute or effect a modification.",
+    "description": null,
+    "name": "no modification by waiver",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/noOralModification",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "Verbal modifications are invalid and unenforceable.",
+    "description": null,
+    "name": "no oral modification",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/noticeRequired",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "Advance notice must be given before a modification takes effect.",
+    "description": null,
+    "name": "notice required",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/ratificationRequired",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "Modifications require later formal confirmation to remain valid.",
+    "description": null,
+    "name": "ratification required",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/recordRetentionRequired",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "Formal documentation and retention of modification records is required.",
+    "description": null,
+    "name": "record retention required",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  },
+  {
+    "@context": {
+      "@vocab": "https://openminds.om-i.org/props/"
+    },
+    "@id": "https://openminds.om-i.org/instances/modificationConstraint/regulatoryClearanceRequired",
+    "@type": "https://openminds.om-i.org/types/ModificationConstraint",
+    "definition": "External regulatory approval is required before effectiveness.",
+    "description": null,
+    "name": "regulatory clearance required",
+    "otherCrossReference": null,
+    "otherOntologyIdentifier": null,
+    "preferredCrossReference": null,
+    "preferredOntologyIdentifier": null,
+    "synonym": null
+  }
+]
