@@ -1635,8 +1635,9 @@ classdef DeserializerTest < matlab.unittest.TestCase
         function testLinkInEmbeddedPropertyIsReadInEitherOrder(testCase, ThreeNodeOrder)
         % Project.contribution is embedded. A document that writes a link
         % to a Person there is read the same whatever the order of the
-        % nodes: the contribution stays the reference it was read as, and
-        % the Person is read and wired as its own node.
+        % nodes: the contribution stays the reference it was read as, the
+        % link is reported, and the Person is read and wired as its own
+        % node.
 
             projectNode = sprintf(['{"@id": "_:project-1", "@type": "%sProject", ', ...
                 '"shortName": "p", "contribution": [{"@id": "_:person-1"}]}'], ...
@@ -1649,7 +1650,8 @@ classdef DeserializerTest < matlab.unittest.TestCase
             nodes = {projectNode, personNode, contactNode};
             document = DeserializerTest.collectionDocument(nodes{ThreeNodeOrder});
 
-            instances = testCase.deserialize(document);
+            instances = testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:LinksInEmbeddedProperties");
 
             testCase.verifyLength(instances, 3)
             project = DeserializerTest.findById(instances, "_:project-1");
@@ -1695,6 +1697,33 @@ classdef DeserializerTest < matlab.unittest.TestCase
             end
 
             testCase.verifyLessThan(strfind(message, "_:node-1"), strfind(message, "_:node-2"))
+        end
+    end
+
+    methods (Test) % A link where an embedded value is expected, reported
+
+        function testLinkInEmbeddedPropertyIsListedByTheVisitor(testCase)
+            project = openminds.core.products.Project( ...
+                struct("at_id", "_:project-1", ...
+                "contribution", struct("at_id", "_:person-1")));
+
+            visitor = openminds.internal.serializer.LinkWiringVisitor({project});
+            visitor.visit(project);
+
+            testCase.verifyEqual(string({visitor.LinksInEmbeddedProperties.Identifier}), "_:project-1")
+            testCase.verifySubstring(visitor.LinksInEmbeddedProperties.Reason, '"contribution"')
+            testCase.verifySubstring(visitor.LinksInEmbeddedProperties.Reason, '"_:person-1"')
+        end
+
+        function testLinkInEmbeddedPropertyIsUnreadableInStrictMode(testCase)
+            squareNode = sprintf(['{"@id": "_:square-1", "@type": "%sSquare", ', ...
+                '"sideLength": {"@id": "_:value-1"}}'], DeserializerTest.TypeIRI);
+            document = DeserializerTest.collectionDocument(squareNode);
+
+            % The required check of the first round finds the embedded
+            % value without its required properties.
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["_:square-1", "sideLength"])
         end
     end
 

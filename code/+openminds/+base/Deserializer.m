@@ -32,16 +32,20 @@ classdef (Abstract) Deserializer < handle
         % node that holds a value the format does not allow for its
         % property (see findInvalidValues), a node whose @type names no
         % type of the active model, a node with a link to a node of a
-        % type the property does not accept, and a node with a link to an
+        % type the property does not accept, a node with a link to an
         % openMINDS instance IRI of a type other than a controlled term
-        % that the instance library cannot resolve.
+        % that the instance library cannot resolve, and a node with a
+        % link where a property holds an embedded value.
         % Under "warning", a node with such an @id is read, a node whose
         % @type names no type raises the error of the type lookup, a link
         % to an instance of a type the property does not accept is kept
         % as a reference and reported in the warning
-        % openMINDS:Deserializer:DisallowedLinks, and a link the library
+        % openMINDS:Deserializer:DisallowedLinks, a link the library
         % cannot resolve is kept as a reference and reported in the
-        % warning openMINDS:Deserializer:UnresolvedLinks.
+        % warning openMINDS:Deserializer:UnresolvedLinks, and a link where
+        % a property holds an embedded value is kept as a reference and
+        % reported in the warning
+        % openMINDS:Deserializer:LinksInEmbeddedProperties.
         % Under "warning", a list value that breaks a minItems, maxItems or
         % uniqueItems rule of the schema is kept and recorded in the hidden
         % property SchemaViolations of its node; under "error" such a node
@@ -130,7 +134,8 @@ classdef (Abstract) Deserializer < handle
             % shared label. With "warning" the links are kept as references
             % and each list is reported once.
             if obj.UnreadableNodePolicy == "error"
-                unwiredLinks = [visitor.DisallowedLinks, visitor.UnresolvedLinks, unwritable];
+                unwiredLinks = [visitor.DisallowedLinks, visitor.UnresolvedLinks, ...
+                    visitor.LinksInEmbeddedProperties, unwritable];
                 if ~isempty(unwiredLinks)
                     obj.reportUnreadableNodes(obj.nameUnidentifiedNodes( ...
                         joinReasonsByNode(unwiredLinks), rawStructs));
@@ -143,6 +148,10 @@ classdef (Abstract) Deserializer < handle
                 if ~isempty(visitor.DisallowedLinks)
                     obj.reportDisallowedLinks(obj.nameUnidentifiedNodes( ...
                         visitor.DisallowedLinks, rawStructs));
+                end
+                if ~isempty(visitor.LinksInEmbeddedProperties)
+                    obj.reportLinksInEmbeddedProperties(obj.nameUnidentifiedNodes( ...
+                        visitor.LinksInEmbeddedProperties, rawStructs));
                 end
                 obj.reportUnreadableNodes(obj.nameUnidentifiedNodes( ...
                     joinReasonsByNode([unwritable, wiringErrors]), rawStructs));
@@ -402,6 +411,23 @@ classdef (Abstract) Deserializer < handle
                 "%d of the nodes in the data link to instances of a type " + ...
                 "the property does not accept. The links are kept as " + ...
                 "references:\n%s", numel(disallowed), strjoin(details, newline))
+        end
+
+        function reportLinksInEmbeddedProperties(~, links)
+        % reportLinksInEmbeddedProperties - Report links written where a property holds an embedded value
+        %
+        %   The nodes were read and each link is kept as a reference, so
+        %   this is a warning. The instances lack the embedded values.
+
+            details = arrayfun( ...
+                @(entry) sprintf("  %s: %s", entry.Identifier, entry.Reason), ...
+                links);
+
+            warning("openMINDS:Deserializer:LinksInEmbeddedProperties", ...
+                "%d of the nodes in the data link to a node where a property " + ...
+                "holds an embedded value. The links are kept as references, " + ...
+                "and the instances lack those values:\n%s", ...
+                numel(links), strjoin(details, newline))
         end
 
         function reportDroppedProperties(~, dropped)
