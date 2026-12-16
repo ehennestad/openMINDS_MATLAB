@@ -120,5 +120,24 @@ classdef InternalFunctionsTest < matlab.unittest.TestCase
 
             testCase.verifyEmpty(value.TimeZone)
         end
+
+        function testGetTypeNameReadsEachFormOfName(testCase)
+            names = [ ...
+                "openminds.core.actors.Person", ...
+                "openminds.core.Person", ...
+                "https://openminds.om-i.org/types/Person", ...
+                "Person"];
+
+            typeNames = openminds.internal.utility.getTypeName(names);
+
+            testCase.verifyEqual(typeNames, repmat("Person", 1, 4))
+        end
+
+        function testGetTypeNameOfMixedTypeClassIsItsParentType(testCase)
+            typeName = openminds.internal.utility.getTypeName( ...
+                "openminds.internal.mixedtype.datasetversion.StudiedSpecimen");
+
+            testCase.verifyEqual(typeName, "datasetversion")
+        end
     end
 end

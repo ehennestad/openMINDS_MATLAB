@@ -1,7 +1,9 @@
 function typeName = getTypeName(name, stringCase)
 %getTypeName Type name from a class name, a type IRI, or a plain name
 %
-%   name may be a string array; the result has the same shape.
+%   name may be a string array; the result has the same shape. The type
+%   name is the last segment of a class name or an IRI. name is not checked
+%   to be an openMINDS type.
 %
 %   typeName = openminds.internal.utility.getTypeName(name)
 %
@@ -22,9 +24,12 @@ function typeName = getTypeName(name, stringCase)
         return
     end
 
-    if openminds.utility.isTypeIRI(name)
+    % The name is read from the text alone. Checking that the text names
+    % a type would load its class, which is slow the first time and is
+    % done for every allowed type when a mixed type property is displayed.
+    if startsWith(name, ["https://", "http://"])
         typeName = typeNameFromTypeIRI(name);
-    elseif openminds.utility.isTypeClassName(name) || contains(name, 'mixedtype')
+    elseif contains(name, ".")
         typeName = typeNameFromClassName(name);
     else
         typeName = name;
@@ -45,7 +50,6 @@ function typeName = getTypeName(name, stringCase)
     end
 end
 
-% TODO:Utility methods:
 function typeName = typeNameFromTypeIRI(typeIRI)
     [~, typeName] = fileparts(typeIRI);
 end
