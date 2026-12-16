@@ -612,7 +612,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(personInstance);
 
             filePath = fullfile(pwd, "via-option.jsonld"); % WorkingFolderFixture cwd
-            fileStore = openminds.internal.FileMetadataStore(filePath);
+            fileStore = openminds.store.FileMetadataStore(filePath);
 
             collection.save("", "MetadataStore", fileStore);
 
@@ -661,7 +661,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.save(filePath);
 
             % Create a new collection from that file
-            fileStore = openminds.internal.FileMetadataStore(filePath);
+            fileStore = openminds.store.FileMetadataStore(filePath);
             newCollection = openminds.Collection.fromStore(fileStore);
             instances = newCollection.getAll();
             
@@ -679,8 +679,8 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             firstFilePath = "first-contact.jsonld";
             secondFilePath = "second-contact.jsonld";
-            openminds.internal.FileMetadataStore(firstFilePath).save(firstContact);
-            openminds.internal.FileMetadataStore(secondFilePath).save(secondContact);
+            openminds.store.FileMetadataStore(firstFilePath).save(firstContact);
+            openminds.store.FileMetadataStore(secondFilePath).save(secondContact);
 
             collection = openminds.Collection(firstFilePath, secondFilePath);
 
@@ -694,7 +694,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             % cell, which the folder store must still handle.
             contact = openminds.core.ContactInformation( ...
                 "email", "scalar@example.org");
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "scalar-folder-store");
 
             outputPaths = metadataStore.save(contact);
@@ -709,7 +709,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             % leaving the type and the identifier three underscores apart.
             contact = openminds.core.ContactInformation( ...
                 "email", "prefix@example.org");
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "blank-node-folder-store");
 
             outputPaths = metadataStore.save(contact);
@@ -738,7 +738,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 "contactInformation", contact);
 
             folderPath = "linked-folder-store";
-            metadataStore = openminds.internal.FolderMetadataStore(folderPath);
+            metadataStore = openminds.store.FolderMetadataStore(folderPath);
 
             outputPaths = metadataStore.save(person);
 
@@ -767,7 +767,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             subject.species = ommtest.helper.controlledInstance( ...
                 "openminds.controlledterms.Species", "Homo sapiens");
 
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "recursing-serializer-folder-store", "Serializer", ...
                 ommtest.helper.mock.MockTextSerializer("RecursionDepth", 1), ...
                 "ControlledInstances", "reference");
@@ -786,7 +786,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 "identifier", "https://orcid.org/0000-0000-0000-0000");
             person = openminds.core.Person("digitalIdentifier", identifier);
 
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "non-jsonld-folder-store", "Serializer", ...
                 ommtest.helper.mock.MockTextSerializer("RecursionDepth", 0));
 
@@ -810,7 +810,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 "digitalIdentifier", openminds.core.ORCID( ...
                 "identifier", "https://orcid.org/0000-0000-0000-0002"));
 
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "column-folder-store");
 
             outputPaths = metadataStore.save({firstPerson; secondPerson});
@@ -828,7 +828,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             dataset = openminds.core.Dataset("fullName", "D");
             dataset.digitalIdentifier = openminds.internal.MixedTypeReference(referenceIRI);
 
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "unresolved-link-folder-store");
 
             outputPaths = metadataStore.save(dataset);
@@ -1112,7 +1112,7 @@ classdef CollectionTest < matlab.unittest.TestCase
         function testControlledInstancesOptionNeedsPath(testCase)
             % A store decides for itself whether it writes controlled
             % instances, so the option is refused for a save to a store.
-            store = openminds.internal.FileMetadataStore(fullfile(pwd, "store.jsonld"));
+            store = openminds.store.FileMetadataStore(fullfile(pwd, "store.jsonld"));
             collection = openminds.Collection(openminds.core.Subject("lookupLabel", "S"), ...
                 MetadataStore=store);
 
@@ -1206,7 +1206,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             person.contactInformation = openminds.core.ContactInformation( ...
                 "id", referenceIRI, "IsReference", true);
 
-            metadataStore = openminds.internal.FolderMetadataStore( ...
+            metadataStore = openminds.store.FolderMetadataStore( ...
                 "typed-reference-folder-store");
 
             outputPaths = metadataStore.save(person);
@@ -1379,7 +1379,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             brainEmoji = char([55358 56800]); % U+1F9E0 as a surrogate pair
             givenName = "Mät " + brainEmoji;
             person = openminds.core.Person("givenName", givenName);
-            metadataStore = openminds.internal.FileMetadataStore( ...
+            metadataStore = openminds.store.FileMetadataStore( ...
                 "supplementary-characters.jsonld");
 
             metadataStore.save(person);
@@ -1400,7 +1400,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 "digitalIdentifier", identifier, ...
                 "contactInformation", contact);
 
-            metadataStore = openminds.internal.FileMetadataStore("linked-file-store.jsonld");
+            metadataStore = openminds.store.FileMetadataStore("linked-file-store.jsonld");
 
             metadataStore.save(person);
             reloaded = metadataStore.load();
@@ -1425,7 +1425,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Save instances to a file
             filePath = 'instances.jsonld';
-            metadataStore = openminds.internal.FileMetadataStore(filePath);
+            metadataStore = openminds.store.FileMetadataStore(filePath);
             metadataStore.save({person, org});
             
             testCase.verifyTrue(isfile(filePath));

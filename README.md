@@ -208,7 +208,7 @@ Each is also available to run directly in MATLAB Online from the links inside.
 Two extension points are public and stable:
 
 - **Link resolvers.** Implement `openminds.interface.LinkResolver` and register it with `openminds.registerLinkResolver` to resolve references to instances that live somewhere else — a remote metadata service, a local store, an archive.
-- **Metadata stores.** Implement `openminds.interface.MetadataStore` to read and write collections to a backend of your own.
+- **Metadata stores.** `openminds.store.FileMetadataStore` and `openminds.store.FolderMetadataStore` save a collection to one JSON-LD file or to a folder with one file per node; pass one as `openminds.Collection(MetadataStore=store)`. Implement `openminds.interface.MetadataStore` to read and write collections to a backend of your own.
 
 To ask what a type looks like — which properties are links, which are embedded, which accept several types — use `openminds.introspection`. It is what the toolbox's own serializers use.
 

@@ -89,7 +89,7 @@ disp(collection)
              Name: "Neuroscience Dataset Example"
       Description: "A tutorial dataset for learning openMINDS metadata creation"
             Nodes: dictionary with unset key and value types
-    MetadataStore: [0x0 openminds.internal.FileMetadataStore]
+    MetadataStore: [0x0 openminds.store.FileMetadataStore]
 ```
 
 <a id="H_9d10"></a>
@@ -626,7 +626,7 @@ disp(collection);
              Name: "Neuroscience Dataset Example"
       Description: "A tutorial dataset for learning openMINDS metadata creation"
             Nodes: dictionary (string --> cell) with 41 entries
-    MetadataStore: [0x0 openminds.internal.FileMetadataStore]
+    MetadataStore: [0x0 openminds.store.FileMetadataStore]
 ```
 
 <a id="H_28a1"></a>
