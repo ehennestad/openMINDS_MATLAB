@@ -24,6 +24,10 @@ classdef DeserializerTest < matlab.unittest.TestCase
         InlineNodeOrder = struct( ...
             'TopLevelNodeFirst', [1, 2], ...
             'HoldingNodeFirst', [2, 1])
+        % Order of two nodes in a document, as indices into a list of them
+        NodeOrder = struct( ...
+            'TargetFirst', [1, 2], ...
+            'LinkingNodeFirst', [2, 1])
         % Values of @id that are not strings, as written in a JSON document
         NonStringIdentifier = struct( ...
             'Number', "12345", ...
@@ -57,6 +61,28 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
             testCase.assertNumElements(instances, 1)
             testCase.verifyEqual(instances{1}.givenName, "Ada")
+        end
+
+        function testControlledTermLinkIsWiredWhateverTheNodeOrder(testCase, NodeOrder)
+        % A link to a controlled term by an IRI outside openMINDS names a
+        % node of the same document. The link is wired to that node
+        % whether the node comes before or after the node that links to it.
+
+            stateNode = sprintf(['{"@id": "https://example.org/country-1", ', ...
+                '"@type": "%sSovereignState", "name": "Atlantis"}'], DeserializerTest.TypeIRI);
+            organizationNode = sprintf(['{"@id": "_:organization-1", "@type": "%sOrganization", ', ...
+                '"name": "Example Org", "countryOfFormation": {"@id": "https://example.org/country-1"}}'], ...
+                DeserializerTest.TypeIRI);
+            nodes = {stateNode, organizationNode};
+            document = DeserializerTest.collectionDocument(nodes{NodeOrder});
+
+            instances = testCase.deserialize(document);
+
+            organization = DeserializerTest.findById(instances, "_:organization-1");
+            state = DeserializerTest.findById(instances, "https://example.org/country-1");
+            testCase.assertNotEmpty(organization)
+            testCase.assertNotEmpty(state)
+            testCase.verifySameHandle(organization.countryOfFormation, state)
         end
 
         function testLinksBetweenNodesAreWired(testCase)
