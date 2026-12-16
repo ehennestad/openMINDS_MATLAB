@@ -118,10 +118,11 @@ classdef Collection < handle
         %   creates a collection and loads instances from files in a root
         %   folder.
         %
-        %   collection = openminds.Collection(..., 'MetadataStore', store)
-        %   creates a collection with the specified metadata store. If no
-        %   instances are provided, the collection will automatically load
-        %   instances from the store.
+        %   collection = openminds.Collection(..., MetadataStore=store)
+        %   creates a collection that save and load use store for. The
+        %   collection starts without the nodes of store. To create a
+        %   collection with the nodes of a store, use
+        %   openminds.Collection.fromStore(store).
 
         %   collection = openminds.Collection(..., NameA, ValueA, ... )
         %   also specifies optional name value pairs when creating the
@@ -157,11 +158,6 @@ classdef Collection < handle
             obj.Name = options.Name;
             obj.Description = options.Description;
             obj.MetadataStore = options.MetadataStore;
-
-            % Auto-load from MetadataStore if provided and no instances given
-            if isempty(instance) && ~isempty(obj.MetadataStore)
-                obj.load();
-            end
         end
     end
 
@@ -513,7 +509,7 @@ classdef Collection < handle
         end
     end
 
-    methods (Static) % Methods in separate files
+    methods (Static)
         function collection = fromStore(metadataStore, options)
         %fromStore Create a Collection and load instances from a MetadataStore
         %
@@ -534,7 +530,8 @@ classdef Collection < handle
         %   RETURNS:
         %   --------
         %   collection : openminds.Collection
-        %       A new collection loaded with instances from the store
+        %       A new collection with the nodes of the store. Its save and
+        %       load use the store.
 
             arguments
                 metadataStore (1,1) openminds.interface.MetadataStore
@@ -542,9 +539,9 @@ classdef Collection < handle
                 options.Description (1,1) string = ""
             end
 
-            % Create collection with the metadata store
-            collection = openminds.Collection('MetadataStore', metadataStore, ...
-                'Name', options.Name, 'Description', options.Description);
+            collection = openminds.Collection(MetadataStore=metadataStore, ...
+                Name=options.Name, Description=options.Description);
+            collection.load();
         end
     end
 

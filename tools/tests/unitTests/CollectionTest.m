@@ -670,6 +670,19 @@ classdef CollectionTest < matlab.unittest.TestCase
             % Verify that instances are loaded
             testCase.verifyEqual(length(instances), expectedNumDocuments);
         end
+
+        function testCollectionWithStoreStartsWithoutItsNodes(testCase)
+            filePath = fullfile(pwd, "store-nodes.jsonld");
+            saved = openminds.Collection(organizationWithOneId());
+            saved.save(filePath);
+            fileStore = openminds.store.FileMetadataStore(filePath);
+
+            collection = openminds.Collection(MetadataStore=fileStore);
+            testCase.verifyEqual(length(collection), 0)
+
+            collection.load();
+            testCase.verifyEqual(length(collection), length(saved))
+        end
         
         function testCreateCollectionFromMultipleFiles(testCase)
             % A collection constructed from several files loads each of

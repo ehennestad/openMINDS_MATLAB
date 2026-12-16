@@ -14,7 +14,7 @@ classdef FileMetadataStore < openminds.interface.MetadataStore
 %   store.save(instances);
 %   loadedInstances = store.load();
 %
-%   collection = openminds.Collection(MetadataStore=store);
+%   collection = openminds.Collection.fromStore(store);  % Has the nodes of store
 %   collection.save()
 
     properties (SetAccess = immutable)
