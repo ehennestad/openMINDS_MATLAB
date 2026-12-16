@@ -8,6 +8,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
     end
 
     properties (TestParameter)
+        NodeOrder = {[1, 2, 3], [2, 1, 3], [3, 2, 1]}
         % Each value is an identifier as written in a JSON document,
         % escapes included, and the reason a strict read gives for it.
         MalformedIdentifier = struct( ...
@@ -1621,6 +1622,37 @@ classdef DeserializerTest < matlab.unittest.TestCase
             testCase.verifyClass(precededBy, "openminds.computation.WorkflowRecipeVersion")
             testCase.verifyTrue(precededBy.isReference())
             testCase.verifyEqual(string(precededBy.id), outsideIRI)
+        end
+    end
+
+    methods (Test) % A link where an embedded value is expected
+
+        function testLinkInEmbeddedPropertyIsReadInEitherOrder(testCase, NodeOrder)
+        % Project.contribution is embedded. A document that writes a link
+        % to a Person there is read the same whatever the order of the
+        % nodes: the contribution stays the reference it was read as, and
+        % the Person is read and wired as its own node.
+
+            projectNode = sprintf(['{"@id": "_:project-1", "@type": "%sProject", ', ...
+                '"shortName": "p", "contribution": [{"@id": "_:person-1"}]}'], ...
+                DeserializerTest.TypeIRI);
+            personNode = sprintf(['{"@id": "_:person-1", "@type": "%sPerson", ', ...
+                '"givenName": "Ada", "contactInformation": {"@id": "_:contact-1"}}'], ...
+                DeserializerTest.TypeIRI);
+            contactNode = sprintf(['{"@id": "_:contact-1", "@type": "%sContactInformation", ', ...
+                '"email": "ada@example.org"}'], DeserializerTest.TypeIRI);
+            nodes = {projectNode, personNode, contactNode};
+            document = DeserializerTest.collectionDocument(nodes{NodeOrder});
+
+            instances = testCase.deserialize(document);
+
+            testCase.verifyLength(instances, 3)
+            project = DeserializerTest.findById(instances, "_:project-1");
+            person = DeserializerTest.findById(instances, "_:person-1");
+            contact = DeserializerTest.findById(instances, "_:contact-1");
+            testCase.verifyClass(project.contribution, "openminds.core.actors.Contribution")
+            testCase.verifyTrue(project.contribution.isReference())
+            testCase.verifySameHandle(person.contactInformation, contact)
         end
     end
 
