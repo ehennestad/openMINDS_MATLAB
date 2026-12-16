@@ -334,22 +334,6 @@ classdef (Abstract) Node < handle & matlab.mixin.SetGet & ...
         function typeName = getTypeName(obj)
             typeName = openminds.internal.utility.getTypeName(class(obj));
         end
-
-        function tf = isUnresolved(obj)
-        % isUnresolved - Deprecated, use isReference
-        %
-        %   Kept so existing callers keep working. Warns once per session.
-
-            persistent hasWarned
-            if isempty(hasWarned)
-                hasWarned = true;
-                warning('openMINDS:Schema:IsUnresolvedDeprecated', ...
-                    ['isUnresolved is deprecated and will be removed in a ', ...
-                    'future release. Use isReference instead.'])
-            end
-
-            tf = obj.isReference();
-        end
     end
 
     methods (Access = public, Hidden) % Todo: Access = ?visitor
