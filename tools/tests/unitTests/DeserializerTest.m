@@ -317,7 +317,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             instances = testCase.verifyWarningFree(@() testCase.deserialize(document));
 
             testCase.assertNumElements(instances, 1)
-            orcid = instances{1}.digitalIdentifier;
+            orcid = instances{1}.digitalIdentifier(1);
             testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
             testCase.verifyEqual(orcid.id, "_:orcid-1")
             testCase.verifyEqual(orcid.identifier, "https://orcid.org/0000-0002-1825-0097")
@@ -344,7 +344,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             instances = testCase.deserialize(document);
 
             testCase.assertNumElements(instances, 1)
-            testCase.verifyClass(instances{1}.digitalIdentifier, "openminds.internal.MixedTypeReference")
+            testCase.verifyClass(instances{1}.digitalIdentifier(1), "openminds.internal.MixedTypeReference")
         end
 
         function testTypedLinkInMixedTypePropertyIsReferenceOfItsType(testCase)
@@ -356,7 +356,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             instances = testCase.deserialize(document);
 
             testCase.assertNumElements(instances, 1)
-            orcid = instances{1}.digitalIdentifier;
+            orcid = instances{1}.digitalIdentifier(1);
             testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
             testCase.verifyEqual(orcid.id, "https://example.org/orcid-1")
             testCase.verifyTrue(orcid.IsReference)
@@ -372,7 +372,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             instances = testCase.deserialize(document);
 
             testCase.assertNumElements(instances, 1)
-            testCase.verifyClass(instances{1}.digitalIdentifier, "openminds.internal.MixedTypeReference")
+            testCase.verifyClass(instances{1}.digitalIdentifier(1), "openminds.internal.MixedTypeReference")
         end
 
         function testInlineNodeWithListOfOneTypeIsRead(testCase)
@@ -385,7 +385,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             instances = testCase.deserialize(document);
 
             testCase.assertNumElements(instances, 1)
-            orcid = instances{1}.digitalIdentifier;
+            orcid = instances{1}.digitalIdentifier(1);
             testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
             testCase.verifyEqual(orcid.identifier, "https://orcid.org/0000-0002-1825-0097")
         end
@@ -415,7 +415,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             instances = testCase.deserialize(document);
 
             testCase.assertNumElements(instances, 1)
-            orcid = instances{1}.digitalIdentifier;
+            orcid = instances{1}.digitalIdentifier(1);
             testCase.assertClass(orcid, "openminds.core.digitalidentifier.ORCID")
             testCase.verifyTrue(orcid.IsReference)
         end
@@ -438,7 +438,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             orcid = DeserializerTest.findById(instances, "_:orcid-1");
             testCase.assertNotEmpty(person)
             testCase.assertNotEmpty(orcid)
-            testCase.verifySameHandle(person.digitalIdentifier, orcid)
+            testCase.verifySameHandle(person.digitalIdentifier(1), orcid)
         end
     end
 
@@ -520,11 +520,11 @@ classdef DeserializerTest < matlab.unittest.TestCase
             testCase.assertNumElements(instances, 1)
             resourceUsage = instances{1}.resourceUsage;
             testCase.assertNumElements(resourceUsage, 2)
-            testCase.verifyClass(resourceUsage(1).Instance, ...
+            testCase.verifyClass(resourceUsage(1), ...
                 'openminds.core.miscellaneous.QuantitativeValue')
-            testCase.verifyClass(resourceUsage(2).Instance, ...
+            testCase.verifyClass(resourceUsage(2), ...
                 'openminds.core.miscellaneous.QuantitativeValueRange')
-            testCase.verifyEqual(resourceUsage(2).Instance.maxValue, 5)
+            testCase.verifyEqual(resourceUsage(2).maxValue, 5)
         end
     end
 
