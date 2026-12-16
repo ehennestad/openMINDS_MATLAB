@@ -13,7 +13,8 @@ function instance = instanceFromIRI(IRI)
 %
 %   Raises openMINDS:ParseInstanceIRI:UnresolvedType when the IRI names no
 %   type, and openMINDS:HasControlledInstance:UnknownInstanceName when the
-%   instance library has no instance of that name.
+%   instance library has no instance of that name, including when the
+%   library has no instances of that type at all.
 %
 % Example:
 %
@@ -56,8 +57,19 @@ function instance = instanceFromIRI(IRI)
                 "Could not find data for instance of type ""%s"" with name ""%s""", ...
                 string(typeEnum), instanceName)
         end
-    else
+    elseif hasLibraryInstances(typeEnum.ClassName)
         fcnStr = sprintf('%s.fromName', typeEnum.ClassName);
         instance = feval(fcnStr, instanceName);
+    else
+        % Library documents link to IRIs of types the library holds no
+        % instances of, such as instances/singleColor/#FF00FF.
+        error("openMINDS:HasControlledInstance:UnknownInstanceName", ...
+            "The instance library has no instances of type ""%s"", so it " + ...
+            "has none named ""%s"".", string(typeEnum), instanceName)
     end
+end
+
+function tf = hasLibraryInstances(className)
+% hasLibraryInstances - Whether instances of a class can come from the instance library
+    tf = meta.class.fromName(className) <= ?openminds.internal.mixin.HasControlledInstance;
 end
