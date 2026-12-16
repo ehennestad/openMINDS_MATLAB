@@ -231,7 +231,10 @@ class ControlledTermClassTest(ControlledTermBaseTestCase):
             "gamma", self.shared, linked_properties={"linkedTerm": ["alpha"]}
         )
         generated = self.translate(path)
-        self.assertIn("propValues.?openminds.controlledterms.Gamma", generated)
+        # Every property is a constructor argument, the shared ones too.
+        for name in [*self.shared, "linkedTerm", "id", "IsReference"]:
+            self.assertRegex(generated, rf"(?m)^                propValues\.{name}\b")
+        self.assertNotIn("propValues.?", generated)
         self.assertIn(
             "obj@openminds.controlledterms.ControlledTerm(instanceSpec, propValues{:})",
             generated,
