@@ -394,8 +394,13 @@ def save_instance_snapshot(version, instance_loader):
     folders such as terminologies/species. The snapshot holds one file per
     folder, terminologies/species.json, with the folder's documents as a list
     sorted by "@id". Keys are sorted and the JSON is indented, so a rebuild
-    gives a readable diff. snapshot.json records the commit of
-    openMINDS_instances that the snapshot was read from.
+    gives a readable diff.
+
+    snapshot.json records the commit of openMINDS_instances that the snapshot
+    was read from, and indexes the files: for each, its path, the type its
+    documents declare and the names of its instances, the last segment of each
+    "@id". The toolbox reads the index when a session starts, and a file only
+    when one of its instances is asked for.
 
     A model version without an instance folder, such as v1.0 and v2.0, gets no
     snapshot.
@@ -412,14 +417,32 @@ def save_instance_snapshot(version, instance_loader):
             documents_by_folder.setdefault(folder, []).append(json.load(instance_file))
 
     snapshot_root = os.path.join(TARGET_ROOT, version, INSTANCE_SNAPSHOT_FOLDER)
-    for folder, documents in documents_by_folder.items():
+    file_index = []
+    for folder, documents in sorted(documents_by_folder.items()):
         documents.sort(key=lambda document: document["@id"])
-        _write_json_file(os.path.join(snapshot_root, folder + ".json"), documents)
+        snapshot_file = folder.replace(os.sep, "/") + ".json"
+        _write_json_file(os.path.join(snapshot_root, snapshot_file), documents)
+        file_index.append({
+            "path": snapshot_file,
+            "type": _read_folder_type(folder, documents),
+            "instances": [document["@id"].rsplit("/", 1)[-1] for document in documents],
+        })
 
     _write_json_file(os.path.join(snapshot_root, "snapshot.json"), {
         "repository": INSTANCES_REPOSITORY_URL,
         "commit": instance_loader.get_commit(),
+        "files": file_index,
     })
+
+
+def _read_folder_type(folder, documents):
+    """The type IRI that every document of an instance folder declares."""
+    type_iris = {document.get("@type") for document in documents}
+    if len(type_iris) != 1 or None in type_iris:
+        raise ValueError(
+            f"The instances in folder '{folder}' declare {len(type_iris)} types; "
+            "the snapshot index expects one type per folder.")
+    return type_iris.pop()
 
 
 def _write_json_file(target_file_path, data):
