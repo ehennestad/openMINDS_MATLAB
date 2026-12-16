@@ -12,6 +12,7 @@ classdef Collection < handle
 %
 % Methods highlights:
 %   - add           Add instances to collection
+%   - hasNode       Whether the collection has nodes with given identifiers
 %   - updateLinks   Update collection
 %   - save          Save instances of collection to file
 %   - load          Load instances from file and add to collection
@@ -187,13 +188,35 @@ classdef Collection < handle
             len = obj.NumNodes;
         end
 
-        function tf = isKey(obj, identifier)
-        % isKey - Check if collection has a node with the given key / identifier
-            tf = false;
-            if obj.NumNodes > 0
-                if isKey(obj.Nodes, identifier)
-                    tf = true;
-                end
+        function tf = hasNode(obj, node)
+        % hasNode - Whether the collection has a node with each given identifier
+        %
+        %   tf = collection.hasNode(node) is true where the collection has
+        %   a node with the identifier of node. node is an array of
+        %   openMINDS instances, or text with one identifier per element.
+        %   tf has the size of node.
+        %
+        %   Nodes are matched by identifier, so an instance that is not in
+        %   the collection but has the identifier of a node that is, gives
+        %   true.
+
+            arguments
+                obj (1,1) openminds.Collection
+                node {mustBeA(node, ["openminds.Node", "string", "char", "cell"])}
+            end
+
+            if isa(node, "openminds.Node")
+                identifiers = reshape(string({node.id}), size(node));
+            else
+                identifiers = string(node);
+            end
+
+            if obj.NumNodes == 0
+                tf = false(size(identifiers));
+            elseif isa(obj.Nodes, "containers.Map")
+                tf = isKey(obj.Nodes, cellstr(identifiers));
+            else
+                tf = isKey(obj.Nodes, identifiers);
             end
         end
 
@@ -223,17 +246,6 @@ classdef Collection < handle
                     obj.addNode(thisInstance(j), ...
                         "AddSubNodesOnly", options.AddSubNodesOnly, ...
                         "AbortIfNodeExists", options.AbortIfNodeExists);
-                end
-            end
-        end
-
-        function tf = contains(obj, instance)
-            % Todo:work for arrays
-            tf = false;
-
-            if obj.NumNodes > 0
-                if isKey(obj.Nodes, instance.id)
-                    tf = true;
                 end
             end
         end

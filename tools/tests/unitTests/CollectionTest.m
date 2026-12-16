@@ -46,8 +46,8 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(first);
 
             testCase.verifyEqual(length(collection), 2)
-            testCase.verifyTrue(collection.contains(first))
-            testCase.verifyTrue(collection.contains(second))
+            testCase.verifyTrue(collection.hasNode(first))
+            testCase.verifyTrue(collection.hasNode(second))
         end
 
         function testCycleLoadsFromDocument(testCase)
@@ -128,9 +128,9 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(first);
 
             testCase.verifyEqual(length(collection), 3)
-            testCase.verifyTrue(collection.contains(first))
-            testCase.verifyTrue(collection.contains(second))
-            testCase.verifyTrue(collection.contains(third))
+            testCase.verifyTrue(collection.hasNode(first))
+            testCase.verifyTrue(collection.hasNode(second))
+            testCase.verifyTrue(collection.hasNode(third))
         end
 
         function testSelfLinkIsAddedOnce(testCase)
@@ -142,7 +142,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(node);
 
             testCase.verifyEqual(length(collection), 1)
-            testCase.verifyTrue(collection.contains(node))
+            testCase.verifyTrue(collection.hasNode(node))
         end
 
         function testCycleThroughEmbeddedNodeIsAddedOnce(testCase)
@@ -157,7 +157,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(organization);
 
             testCase.verifyEqual(length(collection), 1)
-            testCase.verifyTrue(collection.contains(organization))
+            testCase.verifyTrue(collection.hasNode(organization))
         end
 
         function testUpdateLinksCompletesCycle(testCase)
@@ -176,7 +176,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.updateLinks()
 
             testCase.verifyEqual(length(collection), 3)
-            testCase.verifyTrue(collection.contains(third))
+            testCase.verifyTrue(collection.hasNode(third))
         end
 
         function testNodeSharingIdentifierWithNodeBeingAddedIsWalked(testCase)
@@ -195,7 +195,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(first);
 
-            testCase.verifyTrue(collection.contains(last))
+            testCase.verifyTrue(collection.hasNode(last))
         end
 
         function testCollectionIsUsableAfterErrorDuringWalk(testCase)
@@ -218,8 +218,8 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.add(first)
 
             testCase.verifyEqual(length(collection), 2)
-            testCase.verifyTrue(collection.contains(first))
-            testCase.verifyTrue(collection.contains(second))
+            testCase.verifyTrue(collection.hasNode(first))
+            testCase.verifyTrue(collection.hasNode(second))
         end
     end
 
@@ -345,7 +345,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             testCase.verifyEqual(length(collection), expectedNumNodes);
 
-            testCase.verifyTrue(collection.isKey(person.id));
+            testCase.verifyTrue(collection.hasNode(person));
         end
         
         function testAddNodeWithoutLinks(testCase)
@@ -358,7 +358,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.add(person);
             
             testCase.verifyEqual(length(collection), 1); % Person
-            testCase.verifyTrue(collection.isKey(person.id));
+            testCase.verifyTrue(collection.hasNode(person));
         end
         
         function testAddNodeWithLinkedType(testCase)
@@ -376,9 +376,9 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that the linked nodes are also added to the collection
             testCase.verifyGreaterThan(length(collection), 1);
-            testCase.verifyTrue(collection.isKey(person.id));
+            testCase.verifyTrue(collection.hasNode(person));
 
-            testCase.verifyTrue(collection.isKey(org.id));
+            testCase.verifyTrue(collection.hasNode(org));
         end
         
         function testAddNodeWithEmbeddedType(testCase)
@@ -396,7 +396,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             % Affiliation is embedded in the containing schema, so the
             % affiliation node itself should not be stored in the collection.
-            testCase.verifyFalse(collection.isKey(affiliation.id));
+            testCase.verifyFalse(collection.hasNode(affiliation));
         end
         
         function testLength(testCase)
@@ -413,29 +413,31 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.verifyGreaterThan(length(collection), 2);
         end
         
-        function testIsKey(testCase)
-            % Test the isKey method
+        function testHasNodeTakesAnInstanceOrAnIdentifier(testCase)
             collection = openminds.Collection();
             org = organizationWithOneId();
-            
-            testCase.verifyFalse(collection.isKey(org.id));
-            
+
+            testCase.verifyFalse(collection.hasNode(org));
+            testCase.verifyFalse(collection.hasNode(org.id));
+
             collection.add(org);
-            testCase.verifyTrue(collection.isKey(org.id));
-            testCase.verifyFalse(collection.isKey("nonexistent-id"));
+            testCase.verifyTrue(collection.hasNode(org));
+            testCase.verifyTrue(collection.hasNode(org.id));
+            testCase.verifyTrue(collection.hasNode(char(org.id)));
+            testCase.verifyFalse(collection.hasNode("nonexistent-id"));
         end
-        
-        function testContains(testCase)
-            % Test the contains method
+
+        function testHasNodeAnswersForEachElement(testCase)
             collection = openminds.Collection();
-            org = organizationWithOneId();
-            
-            testCase.verifyFalse(collection.contains(org));
-            
-            collection.add(org);
-            testCase.verifyTrue(collection.contains(org));
+            first = openminds.core.Person("givenName", "First");
+            second = openminds.core.Person("givenName", "Second");
+            collection.add(first);
+
+            testCase.verifyEqual(collection.hasNode([first, second]), [true, false]);
+            testCase.verifyEqual(collection.hasNode([first.id; "nonexistent-id"]), [true; false]);
+            testCase.verifyEqual(collection.hasNode({char(first.id)}), true);
         end
-        
+
         function testRemoveNode(testCase)
             % Test removing a node
             collection = openminds.Collection();
@@ -449,11 +451,11 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that the person is removed
             testCase.verifyEqual(length(collection), initialLength - 1);
-            testCase.verifyFalse(collection.isKey(person.id));
+            testCase.verifyFalse(collection.hasNode(person));
             
             % Verify that linked nodes still remain
             contactInfo = person.contactInformation;
-            testCase.verifyTrue(collection.isKey(contactInfo.id));
+            testCase.verifyTrue(collection.hasNode(contactInfo));
         end
         
         function testRemoveNodeById(testCase)
@@ -469,7 +471,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that the person is removed
             testCase.verifyEqual(length(collection), initialLength - 1);
-            testCase.verifyFalse(collection.isKey(person.id));
+            testCase.verifyFalse(collection.hasNode(person));
         end
         
         function testGet(testCase)
@@ -545,7 +547,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that linked types are added
             testCase.verifyGreaterThan(length(collection), initialLength);
-            testCase.verifyTrue(collection.isKey(newContact.id));
+            testCase.verifyTrue(collection.hasNode(newContact));
         end
         
         function testSaveAndLoad(testCase)
@@ -569,8 +571,8 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that the new collection has the same instances
             testCase.verifyEqual(length(newCollection), length(collection));
-            testCase.verifyTrue(newCollection.isKey(person.id));
-            testCase.verifyTrue(newCollection.isKey(org.id));
+            testCase.verifyTrue(newCollection.hasNode(person));
+            testCase.verifyTrue(newCollection.hasNode(org));
         end
         
         function testEmbeddedArrayOfFourSurvivesRoundTrip(testCase)
@@ -593,7 +595,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             openminds.Collection(file).save(filePath);
             reloaded = openminds.Collection(filePath);
 
-            testCase.assertTrue(reloaded.isKey(file.id), ...
+            testCase.assertTrue(reloaded.hasNode(file), ...
                 'The node holding the embedded values was dropped on load.')
             reloadedFile = reloaded.get(file.id);
             testCase.assertNumElements(reloadedFile.hash, 4)
@@ -643,8 +645,8 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that the new collection has the same instances
             testCase.verifyEqual(length(newCollection), length(collection));
-            testCase.verifyTrue(newCollection.isKey(person.id));
-            testCase.verifyTrue(newCollection.isKey(org.id));
+            testCase.verifyTrue(newCollection.hasNode(person));
+            testCase.verifyTrue(newCollection.hasNode(org));
         end
         
         function testLoadInstances(testCase)
@@ -685,8 +687,8 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(firstFilePath, secondFilePath);
 
             testCase.verifyEqual(length(collection), 2);
-            testCase.verifyTrue(collection.isKey(firstContact.id));
-            testCase.verifyTrue(collection.isKey(secondContact.id));
+            testCase.verifyTrue(collection.hasNode(firstContact));
+            testCase.verifyTrue(collection.hasNode(secondContact));
         end
 
         function testFolderStoreSavesScalarInstance(testCase)
