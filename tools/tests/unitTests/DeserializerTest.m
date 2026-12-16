@@ -1661,6 +1661,43 @@ classdef DeserializerTest < matlab.unittest.TestCase
         end
     end
 
+    methods (Test) % Order of the nodes
+
+        function testInstancesKeepDocumentOrderAcrossTypes(testCase)
+        % Nodes are built grouped by type. The instances come back in the
+        % order of the document.
+
+            orcidNode = @(identifier) sprintf(['{"@id": "%s", "@type": "%sORCID", ', ...
+                '"identifier": "https://orcid.org/0000-0002-1825-0097"}'], ...
+                identifier, DeserializerTest.TypeIRI);
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.personNode("_:person-1", "Ada"), orcidNode("_:orcid-1"), ...
+                DeserializerTest.personNode("_:person-2", "Grace"), orcidNode("_:orcid-2"));
+
+            instances = testCase.deserialize(document);
+
+            identifiers = cellfun(@(instance) string(instance.id), instances);
+            testCase.verifyEqual(identifiers, ...
+                ["_:person-1", "_:orcid-1", "_:person-2", "_:orcid-2"])
+        end
+
+        function testUnreadableNodesAreReportedInDocumentOrder(testCase)
+            twoTypesNode = sprintf('{"@id": "_:node-1", "@type": ["%sPerson", "%sORCID"]}', ...
+                DeserializerTest.TypeIRI, DeserializerTest.TypeIRI);
+            noTypeNode = '{"@id": "_:node-2", "givenName": "Ada"}';
+            document = DeserializerTest.collectionDocument(twoTypesNode, noTypeNode);
+
+            message = "";
+            try
+                DeserializerTest.deserializeStrictly(document);
+            catch exception
+                message = string(exception.message);
+            end
+
+            testCase.verifyLessThan(strfind(message, "_:node-1"), strfind(message, "_:node-2"))
+        end
+    end
+
     methods (Access = private)
         function instances = deserialize(~, documents)
             deserializer = openminds.internal.serializer.JsonLdDeserializer();
