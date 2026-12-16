@@ -8,7 +8,12 @@ classdef DeserializerTest < matlab.unittest.TestCase
     end
 
     properties (TestParameter)
-        NodeOrder = {[1, 2, 3], [2, 1, 3], [3, 2, 1]}
+        % Order of a Project, a Person it links where an embedded value
+        % belongs, and a ContactInformation the Person links
+        ThreeNodeOrder = struct( ...
+            'ProjectFirst', [1, 2, 3], ...
+            'PersonFirst', [2, 1, 3], ...
+            'ContactFirst', [3, 2, 1])
         % Each value is an identifier as written in a JSON document,
         % escapes included, and the reason a strict read gives for it.
         MalformedIdentifier = struct( ...
@@ -1627,7 +1632,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
     methods (Test) % A link where an embedded value is expected
 
-        function testLinkInEmbeddedPropertyIsReadInEitherOrder(testCase, NodeOrder)
+        function testLinkInEmbeddedPropertyIsReadInEitherOrder(testCase, ThreeNodeOrder)
         % Project.contribution is embedded. A document that writes a link
         % to a Person there is read the same whatever the order of the
         % nodes: the contribution stays the reference it was read as, and
@@ -1642,7 +1647,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             contactNode = sprintf(['{"@id": "_:contact-1", "@type": "%sContactInformation", ', ...
                 '"email": "ada@example.org"}'], DeserializerTest.TypeIRI);
             nodes = {projectNode, personNode, contactNode};
-            document = DeserializerTest.collectionDocument(nodes{NodeOrder});
+            document = DeserializerTest.collectionDocument(nodes{ThreeNodeOrder});
 
             instances = testCase.deserialize(document);
 
