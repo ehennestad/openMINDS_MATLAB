@@ -1536,6 +1536,66 @@ classdef DeserializerTest < matlab.unittest.TestCase
         end
     end
 
+    methods (Test) % List values that break minItems or uniqueItems
+
+        function testLinkedListBreakingMinItemsIsReadByDefault(testCase)
+        % Project.hasPart has minItems 2. A project with one part is read,
+        % its part is wired to the document node, and the violation is
+        % recorded on the project.
+
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.projectNode('[{"@id": "_:dataset-1"}]'), ...
+                DeserializerTest.datasetNode("_:dataset-1"));
+
+            instances = testCase.deserialize(document);
+
+            testCase.verifyLength(instances, 2)
+            project = DeserializerTest.findByClass(instances, "openminds.core.products.Project");
+            dataset = DeserializerTest.findByClass(instances, "openminds.core.products.Dataset");
+            testCase.verifySameHandle(project.hasPart.Instances{1}, dataset)
+            testCase.verifyEqual([project.SchemaViolations.Property], "hasPart")
+            testCase.verifyEqual([project.SchemaViolations.Identifier], ...
+                "OPENMINDS_MATLAB:PropertyValidators:ListIsTooShort")
+        end
+
+        function testLinkedListBreakingUniqueItemsIsReadByDefault(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.projectNode( ...
+                    '[{"@id": "_:dataset-1"}, {"@id": "_:dataset-1"}]'), ...
+                DeserializerTest.datasetNode("_:dataset-1"));
+
+            instances = testCase.deserialize(document);
+
+            testCase.verifyLength(instances, 2)
+            project = DeserializerTest.findByClass(instances, "openminds.core.products.Project");
+            testCase.verifyEqual([project.SchemaViolations.Identifier], ...
+                "OPENMINDS_MATLAB:PropertyValidator:InstancesMustBeUnique")
+        end
+
+        function testLinkedListBreakingMinItemsIsUnreadableInStrictMode(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.projectNode('[{"@id": "_:dataset-1"}]'), ...
+                DeserializerTest.datasetNode("_:dataset-1"));
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["_:project-1", "minimum 2 items"])
+        end
+
+        function testListRulesAreCheckedAfterADefaultRead(testCase)
+        % The values are kept only while the document is read. Assigning
+        % the property afterwards validates as usual.
+
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.projectNode('[{"@id": "_:dataset-1"}]'), ...
+                DeserializerTest.datasetNode("_:dataset-1"));
+            instances = testCase.deserialize(document);
+            project = DeserializerTest.findByClass(instances, "openminds.core.products.Project");
+
+            testCase.verifyError(@() set(project, "hasPart", project.hasPart), ...
+                "OPENMINDS_MATLAB:PropertyValidators:ListIsTooShort")
+        end
+    end
+
     methods (Access = private)
         function instances = deserialize(~, documents)
             deserializer = openminds.internal.serializer.JsonLdDeserializer();
@@ -1583,6 +1643,19 @@ classdef DeserializerTest < matlab.unittest.TestCase
         function node = personNode(identifier, givenName)
             node = sprintf(['{"@id": "%s", "@type": "%sPerson", "givenName": "%s", ', ...
                 '"preferredName": "%s"}'], identifier, DeserializerTest.TypeIRI, givenName, givenName);
+        end
+
+        function node = projectNode(hasPart)
+        % A Project node with the given JSON list as hasPart.
+            node = sprintf(['{"@id": "_:project-1", "@type": "%sProject", ', ...
+                '"shortName": "p", "fullName": "A project", "description": "d", ', ...
+                '"hasPart": %s}'], DeserializerTest.TypeIRI, hasPart);
+        end
+
+        function node = datasetNode(identifier)
+            node = sprintf(['{"@id": "%s", "@type": "%sDataset", ', ...
+                '"shortName": "d", "fullName": "A dataset", "description": "d"}'], ...
+                identifier, DeserializerTest.TypeIRI);
         end
 
         function node = bookNode(properties)

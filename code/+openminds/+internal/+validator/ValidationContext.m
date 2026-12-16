@@ -24,6 +24,10 @@ classdef (Sealed) ValidationContext
 %
 %   The reading scope makes the nodes that fromStruct builds for embedded
 %   values read the same way as the node that contains them.
+%   openminds.base.Deserializer opens one for a read under its "warning"
+%   policy, and LinkWiringVisitor, which writes the wired links back to
+%   their properties, opens a frame around each assignment while one is
+%   open.
 %
 %   startReading and openFrame each return an onCleanup object that
 %   restores the state the method found, so an error cannot leave a

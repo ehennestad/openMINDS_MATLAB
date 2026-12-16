@@ -42,6 +42,11 @@ classdef (Abstract) Deserializer < handle
         % openMINDS:Deserializer:DisallowedLinks, and a link the library
         % cannot resolve is kept as a reference and reported in the
         % warning openMINDS:Deserializer:UnresolvedLinks.
+        % Under "warning", a list value that breaks a minItems, maxItems or
+        % uniqueItems rule of the schema is kept and recorded in the hidden
+        % property SchemaViolations of its node; under "error" such a node
+        % is unreadable. A node whose links cannot be written back to their
+        % property is unreadable under either policy.
         % Links are checked only once every node has been read, so with
         % "error" a document that has unreadable nodes is reported without
         % its unwired links.
@@ -65,6 +70,17 @@ classdef (Abstract) Deserializer < handle
         %   second.
 
             rawStructs = obj.parseToStructs(data);
+
+            % Under the "warning" policy, a list value that breaks a
+            % minItems, maxItems or uniqueItems rule of the schema is kept
+            % and recorded in the node's SchemaViolations, while the nodes
+            % are built and while their links are wired. Under "error",
+            % such a node is unreadable. The scope ends when endReading is
+            % cleared on exit, error or not.
+            if obj.UnreadableNodePolicy == "warning"
+                endReading = openminds.internal.validator.ValidationContext.startReading(); %#ok<NASGU>
+            end
+
             [instances, unreadable, dropped] = obj.instantiateAll(rawStructs);
 
             obj.reportUnreadableNodes(unreadable);
@@ -80,18 +96,41 @@ classdef (Abstract) Deserializer < handle
             % a link to an openMINDS instance IRI that the instance library
             % cannot resolve.
             visitor = openminds.internal.serializer.LinkWiringVisitor(instances);
+            failedToWire = false(size(instances));
+            wiringErrors = struct('Identifier', {}, 'Reason', {});
             for i = 1:numel(instances)
-                visitor.visit(instances{i});
+                % Under "warning", a node whose wiring fails in a way the
+                % visitor does not record is left out and reported, so the
+                % other nodes are still read.
+                try
+                    visitor.visit(instances{i});
+                catch exception
+                    if obj.UnreadableNodePolicy == "error"
+                        rethrow(exception)
+                    end
+                    failedToWire(i) = true;
+                    wiringErrors(end+1) = struct('Identifier', string(instances{i}.id), ...
+                        'Reason', "its links could not be wired: " + exception.message); %#ok<AGROW>
+                end
             end
+
+            % A node with a link that could not be written back to its
+            % property is unreadable under either policy.
+            unwritable = visitor.UnwritableLinks;
+            if ~isempty(unwritable)
+                instanceIds = cellfun(@(instance) string(instance.id), instances);
+                failedToWire = failedToWire | ismember(instanceIds, string({unwritable.Identifier}));
+            end
+            instances = instances(~failedToWire);
 
             % With the "error" policy the nodes that hold unwired links are
             % reported as unreadable. Each list of the visitor has one entry
-            % per node, so the two lists are joined by node before nodes
+            % per node, so the lists are joined by node before nodes
             % written without an @id are labelled, which gives them one
             % shared label. With "warning" the links are kept as references
             % and each list is reported once.
             if obj.UnreadableNodePolicy == "error"
-                unwiredLinks = [visitor.DisallowedLinks, visitor.UnresolvedLinks];
+                unwiredLinks = [visitor.DisallowedLinks, visitor.UnresolvedLinks, unwritable];
                 if ~isempty(unwiredLinks)
                     obj.reportUnreadableNodes(obj.nameUnidentifiedNodes( ...
                         joinReasonsByNode(unwiredLinks), rawStructs));
@@ -105,6 +144,8 @@ classdef (Abstract) Deserializer < handle
                     obj.reportDisallowedLinks(obj.nameUnidentifiedNodes( ...
                         visitor.DisallowedLinks, rawStructs));
                 end
+                obj.reportUnreadableNodes(obj.nameUnidentifiedNodes( ...
+                    joinReasonsByNode([unwritable, wiringErrors]), rawStructs));
             end
         end
     end
