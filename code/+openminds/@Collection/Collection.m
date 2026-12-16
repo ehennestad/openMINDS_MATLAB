@@ -13,6 +13,7 @@ classdef Collection < handle
 % Methods highlights:
 %   - add           Add instances to collection
 %   - hasNode       Whether the collection has nodes with given identifiers
+%   - NumNodes      Number of nodes in the collection
 %   - updateLinks   Update collection
 %   - save          Save instances of collection to file
 %   - load          Load instances from file and add to collection
@@ -49,8 +50,12 @@ classdef Collection < handle
         Description (1,1) string
     end
 
+    properties (Dependent, SetAccess = private)
+        % NumNodes - Number of nodes in the collection
+        NumNodes (1,1) double
+    end
+
     properties (Dependent, Access = private)
-        NumNodes
         NumTypes
     end
 
@@ -180,10 +185,6 @@ classdef Collection < handle
     end
 
     methods
-        function len = length(obj)
-            len = obj.NumNodes;
-        end
-
         function tf = hasNode(obj, node)
         % hasNode - Whether the collection has a node with each given identifier
         %

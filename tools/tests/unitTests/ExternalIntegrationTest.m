@@ -45,7 +45,7 @@ classdef ExternalIntegrationTest < matlab.unittest.TestCase
             testCase.Store.save(ommtest.helper.buildFixtureCollection());
 
             reloaded = openminds.Collection.fromStore(testCase.Store);
-            testCase.assertEqual(double(reloaded.length()), 7)
+            testCase.assertEqual(reloaded.NumNodes, 7)
 
             person = reloaded.list(openminds.enum.Types("Person"));
             testCase.verifyEqual(person.givenName, "Ada")
