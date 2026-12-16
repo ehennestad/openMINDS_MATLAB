@@ -21,11 +21,8 @@ classdef InstanceResolver < openminds.interface.LinkResolver
                     'Could not find data for instance with IRI "%s"', instance.id)
             end
 
-            % Decode through the shared JSON-LD utility, so the struct
-            % carries at_-form keywords like every other decoded document.
-            % Raw jsondecode would mangle @id into x_id.
-            data = openminds.internal.utility.json.decode( ...
-                fileread(instances.Filepath(isMatch)));
+            data = openminds.internal.snapshot.readInstance( ...
+                instances.SnapshotFile(find(isMatch, 1)), instanceName);
             instance.fromStruct(data);
         end
 

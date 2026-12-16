@@ -2,35 +2,33 @@ classdef InstanceLibraryFixture < matlab.unittest.fixtures.Fixture
 %InstanceLibraryFixture Read a small instance library for the duration of a test
 %
 %   The instance library is one object per session, read by default from
-%   the library downloaded under the user folder. A test that reads it
-%   there depends on a network, on a download of seventy megabytes, and
-%   on whatever upstream holds on the day. This fixture copies a small
-%   library kept with the tests into a temporary folder and makes that the
-%   library in use, so a test reads a known set of instances, and may
-%   change the copy as it likes.
+%   the instance snapshots shipped with the toolbox, which change whenever
+%   the snapshots are rebuilt. This fixture copies a small library kept
+%   with the tests into a temporary folder and makes that the library in
+%   use, so a test reads a known set of instances, and may change the copy
+%   as it likes.
 %
 %   Usage:
 %       fixture = testCase.applyFixture(ommtest.helper.InstanceLibraryFixture);
 %       fixture.Library   % the instance library reading the copy
-%       fixture.Folder    % the copy, one subfolder per library version
+%       fixture.Folder    % the copy, one subfolder per model version
 %
 %   Use fixture.Library rather than getSingleton with no argument: the
 %   library asked for by no argument is the one at the default location,
-%   and asking for it replaces the fixture's library with the downloaded
+%   and asking for it replaces the fixture's library with the shipped
 %   one. Ask for getSingleton(fixture.Folder) to get the fixture's library
 %   back after it has been rebuilt.
 %
 %   The library kept with the tests is under tools/tests/fixtures/instances
-%   and holds, for the "latest" version: two age categories and a
-%   biological sex, stored one type per folder under terminologies; a
-%   license and a content type, stored under the plural folder names
-%   their IRIs also use; and a parcellation entity, stored in a subfolder
-%   of its atlas. Every type exists in every model version from v3.0 on.
+%   and holds a snapshot for the "latest" version, in the layout the
+%   openMINDS_MATLAB pipeline writes: two age categories and a biological
+%   sex, in one file per type under terminologies; a license and a content
+%   type, in files named in the plural, as their IRIs also are; and a
+%   parcellation entity, in a file named after its atlas. Every type exists
+%   in every model version from v3.0 on.
 %
 %   Afterwards the library in use is deleted, and the next use reads the
-%   default location again. It is deleted rather than read again here, so
-%   that a suite which never needs the downloaded library never downloads
-%   it. A handle to the library obtained before the fixture is applied is
+%   default location again. A handle to the library obtained before the fixture is applied is
 %   deleted when it is applied, as any change of location deletes the
 %   library in use.
 %

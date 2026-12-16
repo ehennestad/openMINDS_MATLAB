@@ -12,9 +12,9 @@ classdef ControlledInstanceTest < matlab.unittest.TestCase
     end
 
     methods (Test)
-        function testGetControlledInstanceLocal(testCase, instanceSpecification, versionNumber)
+        function testGetControlledInstanceReadsTheVersionsSnapshot(testCase, instanceSpecification, versionNumber)
             jsonStr = openminds.internal.getControlledInstance(...
-                instanceSpecification{:}, versionNumber, "FileSource", "local");
+                instanceSpecification{:}, versionNumber);
             
             expectedIdUriPrefix = sprintf("%s/instances", openminds.constant.BaseIRI(versionNumber));
             testCase.assertTrue(contains(jsonStr.at_id, expectedIdUriPrefix));
@@ -23,8 +23,7 @@ classdef ControlledInstanceTest < matlab.unittest.TestCase
         function testApostrophesInDefinitionsAreNotDoubled(testCase)
         % Apostrophes inside JSON values survive decoding unchanged, so a
         % definition written as 'associative array' reads back with single
-        % apostrophes. The offline and online readers must agree here, so
-        % an instance decodes the same way wherever its file came from.
+        % apostrophes.
 
             term = openminds.controlledterms.DataType("associativeArray");
 
@@ -97,14 +96,6 @@ classdef ControlledInstanceTest < matlab.unittest.TestCase
             link = atlasVersion.usageCondition(1);
             testCase.verifyClass(link, 'openminds.internal.MixedTypeReference')
             testCase.verifyEqual(string(link.id), missingIRI)
-        end
-
-        function testGetControlledInstanceRemote(testCase, instanceSpecification, versionNumber)
-            jsonStr = openminds.internal.getControlledInstance(...
-                instanceSpecification{:}, versionNumber, "FileSource", "github");
-            
-            expectedIdUriPrefix = sprintf("%s/instances", openminds.constant.BaseIRI(versionNumber));
-            testCase.assertTrue(contains(jsonStr.at_id, expectedIdUriPrefix));
         end
     end
 end

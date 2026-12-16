@@ -1,12 +1,26 @@
 classdef InstanceLibrary < handle
 % InstanceLibrary - Singleton class representing the openMINDS instance library
+%
+%   The library lists the instances of the selected model version from the
+%   instance snapshot shipped with the toolbox. The openMINDS_MATLAB
+%   pipeline writes one snapshot per model version, read from one commit of
+%   openMINDS_instances, into <location>/<version>/resources/instances:
+%   snapshot.json indexes the snapshot files, and each snapshot file holds
+%   the documents of one instance folder of openMINDS_instances. The
+%   library reads the index only. A document is read from its snapshot
+%   file when it is asked for, by openminds.internal.snapshot.readInstance.
 
     properties (Constant, Access = private)
         SINGLETON_NAME = "InstanceLibrarySingleton"
     end
 
     properties (SetAccess = private)
+        % InstanceLibraryLocation - Folder with one subfolder per model
+        % version, each holding its snapshot under resources/instances
         InstanceLibraryLocation (1,1) string
+
+        % InstanceTable - One row per instance: its name, type, module,
+        % subgroup and the snapshot file that holds its document
         InstanceTable table
 
         % ModelVersion - Model version the instance table was built
@@ -16,8 +30,7 @@ classdef InstanceLibrary < handle
         ModelVersion (1,1) string = ""
 
         % LibraryVersion - Version of the instance library that was read.
-        % The library publishes one set of instances per model version, so
-        % this equals ModelVersion when the library has instances for that
+        % It equals ModelVersion when the library has instances for that
         % version and is missing otherwise. It is never chosen on its own:
         % reading one version's instances against another version's
         % classes leaves instances untyped.
@@ -29,13 +42,10 @@ classdef InstanceLibrary < handle
     end
 
     properties (Access = private)
-        UseGit (1,1) logical = false
-        GitRepo
-
         % Maps the IRI path segment that names a type, e.g. "licenses" or
         % "biologicalSex", to the type name. A few segments are plural and
         % openMINDS publishes no plural-to-singular mapping, so the mapping
-        % is read from the "@id" and "@type" of the instance documents.
+        % is read from the snapshot index.
         IRISegmentIndex table
     end
 
@@ -55,8 +65,7 @@ classdef InstanceLibrary < handle
         %   The instance table is typed against the model classes on the
         %   search path when it was built, so selecting another model
         %   version makes it stale. Only a library that already exists is
-        %   rebuilt. Creating one here would download the instance
-        %   repository as a side effect of selecting a version.
+        %   rebuilt; one that does not is built on its first use.
 
             arguments
                 modelVersion (1,1) string
@@ -69,41 +78,24 @@ classdef InstanceLibrary < handle
                 return
             end
 
-            try
-                singletonObject.updateInstanceTable( ...
-                    normalizeModelVersion(modelVersion))
-            catch ME
-                % The instance library may be absent or incomplete. That
-                % must not stop the model version from being selected, so
-                % the failure is reported as a warning instead of an error.
-                warning('OPENMINDS:InstanceLibrary:RebuildFailed', ...
-                    ['Failed to read the openMINDS instance library for ', ...
-                    'model version "%s". Reason: %s'], modelVersion, ME.message)
-            end
+            singletonObject.updateInstanceTable(normalizeModelVersion(modelVersion))
         end
     end
 
     methods (Access = private)
-        function obj = InstanceLibrary(folderPath, options)
+        function obj = InstanceLibrary(folderPath)
             arguments
-                % Need not exist yet. Setting the location downloads the
-                % library into it when it is the default location.
                 folderPath (1,1) string
-                options.UseGit (1,1) logical = false
             end
 
-            obj.UseGit = options.UseGit;
-            obj.InstanceLibraryLocation = folderPath;
-        end
-    end
-
-    methods % Set/get
-        function set.InstanceLibraryLocation(obj, value)
             % Stored as an absolute path. The location is read again on
             % every rebuild, so it must not depend on the working directory.
             obj.InstanceLibraryLocation = ...
-                openminds.internal.utility.resolveAbsolutePath(value);
-            obj.postSetInstanceLibraryLocation()
+                openminds.internal.utility.resolveAbsolutePath(folderPath);
+
+            obj.AvailableVersions = openminds.internal.InstanceLibrary ...
+                .listVersionFolders(obj.InstanceLibraryLocation);
+            obj.updateInstanceTable()
         end
     end
 
@@ -147,19 +139,23 @@ classdef InstanceLibrary < handle
 
     methods (Static, Access = private)
         function versionNames = listVersionFolders(folderPath)
-        % listVersionFolders - The library versions a folder holds
+        % listVersionFolders - The model versions a folder holds a snapshot for
         %
-        %   A library holds one subfolder per version, named as the version
-        %   is: "v3.0", "latest". Empty for a folder that holds none, and
-        %   for one that does not exist.
+        %   A version folder holds a snapshot when it has
+        %   resources/instances/snapshot.json. Empty for a folder that
+        %   holds none, and for one that does not exist.
 
             L = dir(folderPath);
             names = string({L.name});
-            versionNames = names(~startsWith(names, '.') & [L.isdir]);
+            names = names(~startsWith(names, '.') & [L.isdir]);
+
+            hasSnapshot = arrayfun(@(name) isfile(fullfile(folderPath, ...
+                snapshotFolderOf(name), "snapshot.json")), names);
+            versionNames = names(hasSnapshot);
         end
     end
 
-    methods (Access = private) % Internal updating and validation
+    methods (Access = private)
         function updateInstanceTable(obj, modelVersion)
             arguments
                 obj (1,1) openminds.internal.InstanceLibrary
@@ -173,9 +169,10 @@ classdef InstanceLibrary < handle
             if ismissing(libraryVersion)
                 [instanceTable, iriSegmentIndex] = emptyInstanceTables();
             else
-                rootFolder = fullfile(obj.InstanceLibraryLocation, libraryVersion);
+                snapshotFolder = fullfile(obj.InstanceLibraryLocation, ...
+                    snapshotFolderOf(libraryVersion));
                 [instanceTable, iriSegmentIndex] = ...
-                    obj.readInstanceLibrary(rootFolder, libraryVersion, modelVersion);
+                    createInstanceTable(snapshotFolder, libraryVersion, modelVersion);
             end
 
             % All four are assigned after the read has succeeded, so that a
@@ -189,30 +186,10 @@ classdef InstanceLibrary < handle
             obj.IRISegmentIndex = iriSegmentIndex;
         end
 
-        function [instanceTable, iriSegmentIndex] = readInstanceLibrary(obj, rootFolder, libraryVersion, modelVersion)
-        % readInstanceLibrary - Read the instances of one library version
-
-            instanceFilePaths = listInstanceFiles(rootFolder);
-
-            if isempty(instanceFilePaths)
-                [instanceTable, iriSegmentIndex] = emptyInstanceTables();
-
-                warning('OPENMINDS:InstanceLibrary:InstancesNotFound', ...
-                    ['No instance files were found for version "%s" of the ', ...
-                    'openMINDS instance library, so no controlled instances ', ...
-                    'are available. The library at "%s" may be incomplete.'], ...
-                    libraryVersion, obj.InstanceLibraryLocation)
-                return
-            end
-
-            [instanceTable, iriSegmentIndex] = createInstanceTable( ...
-                instanceFilePaths, rootFolder, libraryVersion, modelVersion);
-        end
-
         function libraryVersion = resolveLibraryVersion(obj, modelVersion)
         % resolveLibraryVersion - Pick the library version for a model version
         %
-        %   The library version equals the model version. The library
+        %   The library version equals the model version. openMINDS
         %   publishes no instances for model versions 1 and 2, which predate
         %   the type names the library uses, and no other library version
         %   can substitute for them. For such a version this warns and
@@ -225,22 +202,6 @@ classdef InstanceLibrary < handle
 
             libraryVersion = missing;
 
-            if isempty(obj.AvailableVersions)
-                % Nothing is on disk to list. A folder that does not exist
-                % is a failed download, which postSetInstanceLibraryLocation
-                % has warned about. A folder that exists but holds no
-                % version is an incomplete download that the recorded
-                % commit did not notice, and nothing else warns about it.
-                if isfolder(obj.InstanceLibraryLocation)
-                    warning('OPENMINDS:InstanceLibrary:NoVersionsFound', ...
-                        ['The openMINDS instance library at "%s" holds no ', ...
-                        'version folder, so no controlled instances are ', ...
-                        'available. The library may be incomplete.'], ...
-                        obj.InstanceLibraryLocation)
-                end
-                return
-            end
-
             warning('OPENMINDS:InstanceLibrary:NoInstancesForModelVersion', ...
                 ['The openMINDS instance library publishes no instances ', ...
                 'for version "%s" of the metadata model, so no controlled ', ...
@@ -248,140 +209,76 @@ classdef InstanceLibrary < handle
                 'it does publish instances for: %s.'], ...
                 modelVersion, strjoin(obj.AvailableVersions, ', '))
         end
-
-        function detectAvailableVersions(obj)
-            obj.AvailableVersions = openminds.internal.InstanceLibrary ...
-                .listVersionFolders(obj.InstanceLibraryLocation);
-        end
-    end
-
-    methods (Access = private)
-        function postSetInstanceLibraryLocation(obj)
-            import openminds.internal.utility.git.isRecordedCommitCurrent
-            import openminds.internal.utility.git.downloadRepository
-            % import openminds.internal.utility.git.pullRepository
-
-            try
-                if ~isfolder(obj.InstanceLibraryLocation) ...
-                        || ~isRecordedCommitCurrent('RepositoryName', 'openMINDS_instances')
-                    if obj.UseGit
-                        % pullRepository('openMINDS_instances', obj.InstanceLibraryLocation)
-                    else
-                        downloadRepository('openMINDS_instances')
-                    end
-                end
-            catch ME
-                warning('OPENMINDS:InstanceLibrary:UpdateFailed', ...
-                    ['Failed to retrieve or update instance library. ', ...
-                    'Reason: %s'], ME.message)
-            end
-            obj.detectAvailableVersions()
-            obj.updateInstanceTable()
-        end
     end
 end
 
-function instanceFilePaths = listInstanceFiles(rootFolder)
-% listInstanceFiles - List the instance files under a library version folder
+function folderPath = snapshotFolderOf(versionName)
+% snapshotFolderOf - Folder of a model version's snapshot, relative to the library location
 %
-%   Returns an empty string array when there are none. The caller warns
-%   rather than errors in that case, so that an unreadable library does
-%   not stop a model version from being selected.
-
-    instanceFileFormat = ".jsonld";
-
-    L = dir(fullfile(rootFolder, "**", "*"+instanceFileFormat));
-
-    if isempty(L)
-        instanceFilePaths = strings(0, 1);
-        return
-    end
-
-    instanceFilePaths = join([{L.folder}', {L.name}'], filesep);
-    instanceFilePaths = string(instanceFilePaths);
+%   The folder is named "resources", which genpath leaves out, so that the
+%   snapshot stays off the search path when the version folder is added.
+    folderPath = fullfile(versionName, "resources", "instances");
 end
 
 function [instanceTable, iriSegmentIndex] = createInstanceTable( ...
-        filePaths, rootFolder, libraryVersion, modelVersion)
-% createInstanceTable - Build the instance table for a set of files
+        snapshotFolder, libraryVersion, modelVersion)
+% createInstanceTable - Build the instance table from the index of a snapshot
 %
-%   The type of an instance is read from the "@type" the instance
-%   document declares, not derived from the folder name. Folder
-%   names are pluralized type names that upstream renames whenever
-%   a type is renamed, so typing by folder name goes stale.
+%   The type of an instance is the type IRI its documents declare, as
+%   indexed, not derived from the name of its snapshot file. Snapshot files
+%   are named after the folders of openMINDS_instances, which are
+%   pluralized type names that upstream renames whenever a type is
+%   renamed, so typing by name goes stale.
 %
-%   The versions are passed in rather than read from the object,
-%   because the object is not updated until the table is built.
+%   The versions are passed in rather than read from the object, because
+%   the object is not updated until the table is built.
 
     arguments
-        filePaths (:,1) string
-        rootFolder (1,1) string
+        snapshotFolder (1,1) string
         libraryVersion (1,1) string
         modelVersion (1,1) string
     end
 
-    [folderPaths, instanceNames] = fileparts(filePaths);
+    index = openminds.internal.snapshot.readIndex(snapshotFolder);
+    fileInfo = resolveFileInfo(index, libraryVersion, modelVersion);
 
-    % All instances in a folder have the same type, so reading one
-    % document per folder types the whole library.
-    [uniqueFolderPaths, firstInFolder, folderIndex] = unique(folderPaths);
-    folderInfo = resolveFolderInfo( ...
-        filePaths(firstInFolder), libraryVersion, modelVersion);
+    relativePaths = erase(string({index.Path})', snapshotFolder + filesep);
+    subgroups = resolveSubgroups(relativePaths, fileInfo.TypeName);
 
-    subGroups = resolveSubgroups( ...
-        uniqueFolderPaths, folderInfo.TypeName, rootFolder);
+    numInstances = cellfun(@numel, {index.Instances})';
+    fileIndex = repelem((1:numel(index))', numInstances);
 
     instanceTable = table(...
-        instanceNames, ...
-        folderInfo.TypeName(folderIndex), ...
-        folderInfo.ModuleName(folderIndex), ...
-        subGroups(folderIndex), ...
-        filePaths, ...
+        vertcat(index.Instances), ...
+        fileInfo.TypeName(fileIndex), ...
+        fileInfo.ModuleName(fileIndex), ...
+        subgroups(fileIndex), ...
+        string({index(fileIndex).Path})', ...
         'VariableNames', instanceTableVariableNames());
 
-    iriSegmentIndex = createIRISegmentIndex(folderInfo);
+    iriSegmentIndex = createIRISegmentIndex(fileInfo);
 end
 
-function folderInfo = resolveFolderInfo(representativeFilePaths, libraryVersion, modelVersion)
-% resolveFolderInfo - Resolve the type each instance folder holds
-%
-%   Input:
-%       representativeFilePaths : One instance file per folder
-%       libraryVersion, modelVersion : Used only in the warnings
+function fileInfo = resolveFileInfo(index, libraryVersion, modelVersion)
+% resolveFileInfo - Resolve the type each snapshot file holds
 %
 %   Output:
-%       folderInfo : Table with the type name, module name and IRI
-%       path segment for each folder. The row is empty for a folder
-%       whose document cannot be read or whose type the loaded
-%       model classes do not declare. Each case is reported in one
-%       warning.
+%       fileInfo : Table with the type name, module name and IRI path
+%       segment for each snapshot file. The type and module are empty for
+%       a file whose type the loaded model classes do not declare. Such
+%       files are reported in one warning.
 
-    arguments
-        representativeFilePaths (:,1) string
-        libraryVersion (1,1) string
-        modelVersion (1,1) string
-    end
+    numFiles = numel(index);
+    [typeNames, moduleNames] = deal(repmat("", numFiles, 1));
+    iriSegments = regexprep(string({index.IRIPrefix}'), '^.*/instances/([^/]+)/$', '$1');
 
-    numFolders = numel(representativeFilePaths);
-    [typeNames, moduleNames, iriSegments] = deal(repmat("", numFolders, 1));
-
-    unreadableFilePaths = strings(0, 1);
     unresolvedTypeIRIs = strings(0, 1);
 
-    for i = 1:numFolders
-        header = readInstanceHeader(representativeFilePaths(i));
-        iriSegments(i) = readIRISegment(header);
-
-        typeIRI = readTypeIRI(header);
-        if ismissing(typeIRI)
-            unreadableFilePaths(end+1) = representativeFilePaths(i); %#ok<AGROW>
-            continue
-        end
-
+    for i = 1:numFiles
         try
-            typeEnum = openminds.enum.Types.fromAtType(typeIRI);
+            typeEnum = openminds.enum.Types.fromAtType(index(i).Type);
         catch
-            unresolvedTypeIRIs(end+1) = typeIRI; %#ok<AGROW>
+            unresolvedTypeIRIs(end+1) = index(i).Type; %#ok<AGROW>
             continue
         end
 
@@ -389,21 +286,12 @@ function folderInfo = resolveFolderInfo(representativeFilePaths, libraryVersion,
         moduleNames(i) = string(typeEnum.getModule());
     end
 
-    if ~isempty(unreadableFilePaths)
-        warning('OPENMINDS:InstanceLibrary:UnreadableInstance', ...
-            ['No "@type" could be read from %d instance document(s) ', ...
-            'of the openMINDS instance library, so the instances ', ...
-            'stored with them are listed without a type. The library ', ...
-            'may be damaged. First of them: "%s".'], ...
-            numel(unreadableFilePaths), unreadableFilePaths(1))
-    end
-
-    % The library version equals the model version, so a type that
-    % the library holds but the loaded classes do not declare has
-    % one of two causes: the library is newer than the generated
-    % model classes, or MATLAB still holds the classes of a
-    % previously selected model version because something in the
-    % session references them. The two cannot be told apart here.
+    % The library version equals the model version, so a type that the
+    % library holds but the loaded classes do not declare has one of two
+    % causes: the snapshot is newer than the generated model classes, or
+    % MATLAB still holds the classes of a previously selected model version
+    % because something in the session references them. The two cannot be
+    % told apart here.
     if ~isempty(unresolvedTypeIRIs)
         warning('OPENMINDS:InstanceLibrary:UnresolvedInstanceType', ...
             ['Version "%s" of the openMINDS instance library holds ', ...
@@ -418,56 +306,53 @@ function folderInfo = resolveFolderInfo(representativeFilePaths, libraryVersion,
             modelVersion)
     end
 
-    folderInfo = table(typeNames, moduleNames, iriSegments, ...
+    fileInfo = table(typeNames, moduleNames, iriSegments, ...
         'VariableNames', ["TypeName", "ModuleName", "IRISegment"]);
 end
 
-function iriSegmentIndex = createIRISegmentIndex(folderInfo)
+function iriSegmentIndex = createIRISegmentIndex(fileInfo)
 % createIRISegmentIndex - Index IRI path segments by type name
 %
-%   Several folders can hold the same type, so the rows are made
-%   unique. Folders whose type could not be resolved are left out.
+%   Several snapshot files can hold the same type, so the rows are made
+%   unique. Files whose type could not be resolved are left out.
 
-    isResolved = folderInfo.TypeName ~= "" & ~ismissing(folderInfo.IRISegment);
+    isResolved = fileInfo.TypeName ~= "";
     iriSegmentIndex = unique( ...
-        folderInfo(isResolved, iriSegmentIndexVariableNames()) );
+        fileInfo(isResolved, iriSegmentIndexVariableNames()) );
 end
 
-function subGroups = resolveSubgroups(folderPaths, typeNames, rootFolder)
-% resolveSubgroups - Resolve the subgroup name for each folder
+function subgroups = resolveSubgroups(relativePaths, typeNames)
+% resolveSubgroups - Resolve the subgroup name for each snapshot file
 %
-%   Instances of one type are sometimes split into subfolders, e.g.
-%   parcellationEntities/BA-human, where BA-human is a subgroup. Other
-%   folders hold one type per subfolder, e.g. terminologies/ageCategory,
-%   where ageCategory is a type and not a subgroup. Neither layout is
-%   declared anywhere, so the two are told apart by the resolved types: a
-%   subfolder is a subgroup when all its sibling folders hold the same
-%   type.
+%   Instances of one type are sometimes split over several files in one
+%   folder, e.g. parcellationEntities/BA-human.json, where BA-human is a
+%   subgroup. Other folders hold one type per file, e.g.
+%   terminologies/ageCategory.json, where ageCategory is a type and not a
+%   subgroup. Neither layout is declared anywhere, so the two are told apart
+%   by the resolved types: a file is a subgroup when all the files in its
+%   folder hold the same type.
 
     arguments
-        folderPaths (:,1) string
+        relativePaths (:,1) string
         typeNames (:,1) string
-        rootFolder (1,1) string
     end
 
-    subGroups = strings(numel(folderPaths), 1);
-    subGroups(:) = missing;
+    subgroups = strings(numel(relativePaths), 1);
+    subgroups(:) = missing;
 
-    relativePaths = replace(folderPaths, rootFolder, "");
-    relativePaths = strip(relativePaths, "left", filesep);
-    [parentPaths, folderNames] = fileparts(relativePaths);
+    [parentPaths, fileNames] = fileparts(relativePaths);
 
     for parentPath = unique(parentPaths(parentPaths ~= ""))'
         isChild = parentPaths == parentPath;
         if isscalar(unique(typeNames(isChild)))
-            subGroups(isChild) = folderNames(isChild);
+            subgroups(isChild) = fileNames(isChild);
         end
     end
 end
 
 function variableNames = instanceTableVariableNames()
 % instanceTableVariableNames - Columns of the instance table
-    variableNames = ["InstanceName", "Type", "Module", "Subgroup", "Filepath"];
+    variableNames = ["InstanceName", "Type", "Module", "Subgroup", "SnapshotFile"];
 end
 
 function variableNames = iriSegmentIndexVariableNames()
@@ -518,53 +403,5 @@ function typeList = summarizeTypeNames(typeIRIs)
             sprintf(" and %d more", numel(typeNames)-MAX_LISTED_TYPES);
     else
         typeList = strjoin(typeNames, ', ');
-    end
-end
-
-function header = readInstanceHeader(filePath)
-% readInstanceHeader - Read the head of an instance document
-%
-%   Reads the first HEADER_NUM_BYTES bytes only. "@id" and "@type" are at
-%   the top of every openMINDS instance document, and reading thousands of
-%   documents in full to recover two lines each would be slow.
-
-    HEADER_NUM_BYTES = 1024;
-
-    fileId = fopen(filePath, "r");
-    if fileId == -1
-        header = "";
-        return
-    end
-    cleanupObj = onCleanup(@() fclose(fileId));
-
-    header = string( fread(fileId, HEADER_NUM_BYTES, "*char")' );
-end
-
-function typeIRI = readTypeIRI(header)
-% readTypeIRI - Read the "@type" IRI declared in an instance document head
-
-    match = regexp(header, '"@type"\s*:\s*"(?<iri>[^"]+)"', 'names', 'once');
-
-    if isempty(match)
-        typeIRI = missing;
-    else
-        typeIRI = match.iri;
-    end
-end
-
-function iriSegment = readIRISegment(header)
-% readIRISegment - Read the type segment of the "@id" of an instance
-%
-%   The "@id" of an instance is .../instances/<segment>/<name>, where the
-%   segment names the type. It is usually, but not always, the singular
-%   type name in lower camel case.
-
-    match = regexp(header, ...
-        '"@id"\s*:\s*"[^"]*?/instances/(?<segment>[^"/]+)/', 'names', 'once');
-
-    if isempty(match)
-        iriSegment = missing;
-    else
-        iriSegment = match.segment;
     end
 end

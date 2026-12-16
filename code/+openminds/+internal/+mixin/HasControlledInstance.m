@@ -16,10 +16,8 @@ classdef HasControlledInstance < handle
             instances = openminds.internal.listControlledInstances(type);
             isMatch = instances.InstanceName==string(name);
             if any(isMatch)
-                % Shared JSON-LD decode, so the struct carries at_-form
-                % keywords; raw jsondecode would mangle @id into x_id.
-                data = openminds.internal.utility.json.decode( ...
-                    fileread(instances.Filepath(isMatch)));
+                data = openminds.internal.snapshot.readInstance( ...
+                    instances.SnapshotFile(find(isMatch, 1)), name);
                 instance = feval(type.ClassName, data);
             else
                 error('openMINDS:HasControlledInstance:UnknownInstanceName', ...

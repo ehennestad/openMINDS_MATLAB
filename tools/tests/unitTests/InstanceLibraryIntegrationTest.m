@@ -1,11 +1,10 @@
 classdef InstanceLibraryIntegrationTest < matlab.unittest.TestCase
-% InstanceLibraryIntegrationTest - Tests against the downloaded instance library
+% InstanceLibraryIntegrationTest - Tests against the instance snapshots shipped with the toolbox
 %
-%   These read the library the toolbox downloads, so they need it to be
-%   there and skip when it is not. What they check cannot be checked
-%   against a library kept with the tests: that every instance upstream
-%   ships resolves to a type in the model, and that the library follows
-%   the model version across the versions upstream publishes.
+%   What these check cannot be checked against a library kept with the
+%   tests: that every instance in the shipped snapshots resolves to a type
+%   in the model, and that the library follows the model version across
+%   the versions that have a snapshot.
 
     properties
         InstanceLibrary
@@ -18,31 +17,27 @@ classdef InstanceLibraryIntegrationTest < matlab.unittest.TestCase
                 openminds.internal.InstanceLibrary.getSingleton();
             testCase.InstanceTable = testCase.InstanceLibrary.InstanceTable;
 
-            testCase.assumeNotEmpty(testCase.InstanceTable, ...
-                'The instance library is not available locally.')
+            testCase.assertNotEmpty(testCase.InstanceTable, ...
+                'The instance snapshot of the selected model version lists no instances.')
         end
     end
 
     methods (Test)
         function testEveryInstanceIsTyped(testCase)
-        % Instances used to be typed by folder name. Folder names are
-        % pluralized type names that upstream renames whenever a type is
-        % renamed, so that typing went stale silently and left whole
-        % modules of the library untyped. Every instance must have a type,
-        % and only the downloaded library can show that this holds for
-        % what upstream ships today.
+        % Instances are typed by the type IRI the snapshot index records
+        % for their file. Every instance must have a type, and only the
+        % shipped snapshot can show that this holds for what it holds.
 
             untyped = testCase.InstanceTable(testCase.InstanceTable.Type == "", :);
 
             testCase.verifyEmpty(untyped, sprintf( ...
-                'Instances of %d folder(s) were left without a type, e.g. "%s".', ...
-                numel(unique(fileparts(untyped.Filepath))), ...
-                strjoin(unique(fileparts(untyped.Filepath))', '", "')))
+                'Instances of %d snapshot file(s) were left without a type, e.g. "%s".', ...
+                numel(unique(untyped.SnapshotFile)), ...
+                strjoin(unique(untyped.SnapshotFile)', '", "')))
         end
 
         function testModuleIsResolvedForEveryInstance(testCase)
-        % The module used to be derived from the folder name together with
-        % the type, so it went stale for the same reason.
+        % The module follows from the type.
 
             testCase.verifyEmpty( ...
                 testCase.InstanceTable(testCase.InstanceTable.Module == "", :))
@@ -83,15 +78,12 @@ classdef InstanceLibraryIntegrationTest < matlab.unittest.TestCase
 
             testCase.verifyEqual(library.LibraryVersion, "v3.0")
 
-            % The library is downloaded, and a copy may hold no instances
-            % for this version. That is not a failure of the code under
-            % test.
-            testCase.assumeNotEmpty(library.InstanceTable, ...
-                'The instance library holds no instances for this version.')
+            testCase.assertNotEmpty(library.InstanceTable, ...
+                'The instance snapshot of v3.0 lists no instances.')
 
             % Check that the instances were read from the v3.0 folder, not
             % merely labelled v3.0.
-            readFromVersion = contains(library.InstanceTable.Filepath, ...
+            readFromVersion = contains(library.InstanceTable.SnapshotFile, ...
                 fullfile(filesep, "v3.0", filesep));
 
             testCase.verifyTrue(all(readFromVersion), ...
@@ -130,7 +122,7 @@ classdef InstanceLibraryIntegrationTest < matlab.unittest.TestCase
             testCase.verifyEqual(height(library.InstanceTable), 0)
             testCase.verifyEqual( ...
                 string(library.InstanceTable.Properties.VariableNames), ...
-                ["InstanceName", "Type", "Module", "Subgroup", "Filepath"])
+                ["InstanceName", "Type", "Module", "Subgroup", "SnapshotFile"])
         end
     end
 end

@@ -21,9 +21,4 @@ function setup(options)
     if options.UpdatePathDef
         savepath()
     end
-    
-    % Todo: Install dependencies
-
-    % Download latest version of the openMINDS controlled instances library
-    openminds.internal.setup.downloadControlledInstances()
 end
