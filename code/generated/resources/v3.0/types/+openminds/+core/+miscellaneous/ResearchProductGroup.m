@@ -18,7 +18,7 @@ classdef ResearchProductGroup < openminds.Node
 
         % Add all research products (research product versions) that should be grouped under the given 'context'.
         hasPart (1,:) openminds.internal.mixedtype.researchproductgroup.HasPart ...
-            {mustBeMinLength(hasPart, 1), mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.researchproductgroup.HasPart()
+            {openminds.internal.validator.mustBeMinLength(hasPart, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.researchproductgroup.HasPart()
     end
 
     properties (Access = protected)

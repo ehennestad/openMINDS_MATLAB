@@ -109,11 +109,11 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Add all individual, organisational, or consortial contributions to this research product version. These values override the inherited values from the version-independent product.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Add all affiliations for the individual contributors to this research product version.
         contributorAffiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(contributorAffiliation, 1), mustBeListOfUniqueItems(contributorAffiliation)}
+            {openminds.internal.validator.mustBeMinLength(contributorAffiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributorAffiliation)}
 
         % Add the specific common coordinate framework in which this anatomical atlas version exists.
         coordinateFramework (1,:) openminds.sands.atlas.CommonCoordinateFrameworkVersion ...
@@ -141,7 +141,7 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the specific parcellation terminology of this anatomical atlas version.
         hasTerminology (1,:) openminds.sands.atlas.ParcellationTerminologyVersion ...
@@ -161,7 +161,7 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Add all anatomical atlas versions that can be used alternatively to this anatomical atlas version.
         isVariantOf (1,:) openminds.sands.atlas.AnatomicalAtlasVersion ...
-            {mustBeMinLength(isVariantOf, 1), mustBeListOfUniqueItems(isVariantOf)}
+            {openminds.internal.validator.mustBeMinLength(isVariantOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isVariantOf)}
 
         % Add the version-independent information about this anatomical atlas.
         isVersionOf (1,:) openminds.sands.atlas.AnatomicalAtlas ...
@@ -169,7 +169,7 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms. This value overrides the inherited value from the version-independent product.
         keyword (1,:) openminds.internal.mixedtype.anatomicalatlasversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.anatomicalatlasversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.anatomicalatlasversion.Keyword()
 
         % Enter the identifier of the major version release this research product version belongs to.
         majorVersionIdentifier (1,:) string ...
@@ -185,11 +185,11 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Add all further publications besides the documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version). This value overrides the inherited value from the version-independent product.
         relatedPublication (1,:) openminds.internal.mixedtype.anatomicalatlasversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.anatomicalatlasversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.anatomicalatlasversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -201,7 +201,7 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Enter all channels through which a user can receive support for handling this research product version. This value overrides the inherited value from the version-independent product.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add the type of this anatomical atlas version.
         type (1,:) openminds.controlledterms.AtlasType ...
@@ -209,11 +209,11 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
 
         % Add all licenses and available data usage agreements applicable to this product version.
         usageCondition (1,:) openminds.internal.mixedtype.anatomicalatlasversion.UsageCondition ...
-            {mustBeMinLength(usageCondition, 1), mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.anatomicalatlasversion.UsageCondition()
+            {openminds.internal.validator.mustBeMinLength(usageCondition, 1), openminds.internal.validator.mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.anatomicalatlasversion.UsageCondition()
 
         % Add the specimen(s) that were used in the creation of this anatomical atlas version.
         usedSpecimen (1,:) openminds.internal.mixedtype.anatomicalatlasversion.UsedSpecimen ...
-            {mustBeMinLength(usedSpecimen, 1), mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.anatomicalatlasversion.UsedSpecimen()
+            {openminds.internal.validator.mustBeMinLength(usedSpecimen, 1), openminds.internal.validator.mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.anatomicalatlasversion.UsedSpecimen()
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

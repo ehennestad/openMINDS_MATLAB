@@ -39,7 +39,7 @@ classdef Environment < openminds.Node
 
         % Add all software versions available in this computational environment.
         software (1,:) openminds.core.products.SoftwareVersion ...
-            {mustBeMinLength(software, 1), mustBeListOfUniqueItems(software)}
+            {openminds.internal.validator.mustBeMinLength(software, 1), openminds.internal.validator.mustBeListOfUniqueItems(software)}
     end
 
     properties (Access = protected)

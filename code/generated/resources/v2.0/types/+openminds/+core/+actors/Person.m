@@ -23,7 +23,7 @@ classdef Person < openminds.Node
     properties (SetObservable)
         % Add the current and, if necessary, past affiliations of this person
         affiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(affiliation, 1), mustBeListOfUniqueItems(affiliation)}
+            {openminds.internal.validator.mustBeMinLength(affiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(affiliation)}
 
         % Add the contact information of this person.
         contactInformation (1,:) openminds.core.actors.ContactInformation ...
@@ -31,7 +31,7 @@ classdef Person < openminds.Node
 
         % Add one or several globally unique and persistent digital identifier for this person.
         digitalIdentifier (1,:) openminds.core.miscellaneous.ORCID ...
-            {mustBeMinLength(digitalIdentifier, 1), mustBeListOfUniqueItems(digitalIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(digitalIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(digitalIdentifier)}
 
         % Enter the family name of this person.
         familyName (1,:) string ...

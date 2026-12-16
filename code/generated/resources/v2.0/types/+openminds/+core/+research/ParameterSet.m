@@ -21,7 +21,7 @@ classdef ParameterSet < openminds.Node
 
         % Add all numerical and string parameters that belong to this parameter set.
         parameter (1,:) openminds.internal.mixedtype.parameterset.Parameter ...
-            {mustBeMinLength(parameter, 1), mustBeListOfUniqueItems(parameter)} = openminds.internal.mixedtype.parameterset.Parameter()
+            {openminds.internal.validator.mustBeMinLength(parameter, 1), openminds.internal.validator.mustBeListOfUniqueItems(parameter)} = openminds.internal.mixedtype.parameterset.Parameter()
 
         % Add the technique or behavioral task where this set of parameters is used in.
         relevantFor (1,:) openminds.internal.mixedtype.parameterset.RelevantFor ...

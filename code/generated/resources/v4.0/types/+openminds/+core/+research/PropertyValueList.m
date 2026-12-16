@@ -18,7 +18,7 @@ classdef PropertyValueList < openminds.Node
 
         % Enter all numerical and string property-value pairs that belong to this property-value list.
         propertyValuePair (1,:) openminds.internal.mixedtype.propertyvaluelist.PropertyValuePair ...
-            {mustBeMinLength(propertyValuePair, 1), mustBeListOfUniqueItems(propertyValuePair)} = openminds.internal.mixedtype.propertyvaluelist.PropertyValuePair()
+            {openminds.internal.validator.mustBeMinLength(propertyValuePair, 1), openminds.internal.validator.mustBeListOfUniqueItems(propertyValuePair)} = openminds.internal.mixedtype.propertyvaluelist.PropertyValuePair()
     end
 
     properties (Access = protected)

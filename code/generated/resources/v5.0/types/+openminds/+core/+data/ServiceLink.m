@@ -39,7 +39,7 @@ classdef ServiceLink < openminds.Node
 
         % Add all services in which the specified data can be opened by linking to each service’s interface (group of versions), specific interface version, or web resource.
         service (1,:) openminds.internal.mixedtype.servicelink.Service ...
-            {mustBeMinLength(service, 1), mustBeListOfUniqueItems(service)} = openminds.internal.mixedtype.servicelink.Service()
+            {openminds.internal.validator.mustBeMinLength(service, 1), openminds.internal.validator.mustBeListOfUniqueItems(service)} = openminds.internal.mixedtype.servicelink.Service()
     end
 
     properties (Access = protected)

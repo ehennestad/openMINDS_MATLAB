@@ -63,7 +63,7 @@ classdef CellPatching < openminds.Node
 
         % Add any user-defined parameters grouped in context-specific sets that are not covered in the standardized properties of this activity.
         customPropertySet (1,:) openminds.core.research.CustomPropertySet ...
-            {mustBeMinLength(customPropertySet, 1), mustBeListOfUniqueItems(customPropertySet)}
+            {openminds.internal.validator.mustBeMinLength(customPropertySet, 1), openminds.internal.validator.mustBeListOfUniqueItems(customPropertySet)}
 
         % Enter a description of this activity.
         description (1,:) string ...
@@ -71,15 +71,15 @@ classdef CellPatching < openminds.Node
 
         % Add all patch pipettes placed during this activity.
         device (1,:) openminds.internal.mixedtype.cellpatching.Device ...
-            {mustBeMinLength(device, 1), mustBeListOfUniqueItems(device)} = openminds.internal.mixedtype.cellpatching.Device()
+            {openminds.internal.validator.mustBeMinLength(device, 1), openminds.internal.validator.mustBeListOfUniqueItems(device)} = openminds.internal.mixedtype.cellpatching.Device()
 
         % Enter the date and/or time on when this activity ended, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         endTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
 
         % Add the state of the specimen that the device is being placed in or on during this activity.
         input (1,:) openminds.internal.mixedtype.cellpatching.Input ...
-            {mustBeMinLength(input, 1), mustBeListOfUniqueItems(input)} = openminds.internal.mixedtype.cellpatching.Input()
+            {openminds.internal.validator.mustBeMinLength(input, 1), openminds.internal.validator.mustBeListOfUniqueItems(input)} = openminds.internal.mixedtype.cellpatching.Input()
 
         % Add the dataset version in which this activity was conducted.
         isPartOf (1,:) openminds.core.products.DatasetVersion ...
@@ -91,11 +91,11 @@ classdef CellPatching < openminds.Node
 
         % Add all states of the specimen(s) that the device was placed in or on as a result of this activity.
         output (1,:) openminds.internal.mixedtype.cellpatching.Output ...
-            {mustBeMinLength(output, 1), mustBeListOfUniqueItems(output)} = openminds.internal.mixedtype.cellpatching.Output()
+            {openminds.internal.validator.mustBeMinLength(output, 1), openminds.internal.validator.mustBeListOfUniqueItems(output)} = openminds.internal.mixedtype.cellpatching.Output()
 
         % Add all agents that performed this activity.
         performedBy (1,:) openminds.internal.mixedtype.cellpatching.PerformedBy ...
-            {mustBeMinLength(performedBy, 1), mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.cellpatching.PerformedBy()
+            {openminds.internal.validator.mustBeMinLength(performedBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.cellpatching.PerformedBy()
 
         % Add the initial preparation type for this activity.
         preparationDesign (1,:) openminds.controlledterms.PreparationType ...
@@ -103,15 +103,15 @@ classdef CellPatching < openminds.Node
 
         % Add all protocols used during this activity.
         protocol (1,:) openminds.core.research.Protocol ...
-            {mustBeMinLength(protocol, 1), mustBeListOfUniqueItems(protocol)}
+            {openminds.internal.validator.mustBeMinLength(protocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(protocol)}
 
         % Enter the date and/or time on when this activity started, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         startTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
 
         % Add all study targets of this activity.
         studyTarget (1,:) openminds.internal.mixedtype.cellpatching.StudyTarget ...
-            {mustBeMinLength(studyTarget, 1), mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.cellpatching.StudyTarget()
+            {openminds.internal.validator.mustBeMinLength(studyTarget, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.cellpatching.StudyTarget()
 
         % Enter the anatomical target position for the placement of the device.
         targetPosition (1,:) openminds.sands.miscellaneous.AnatomicalTargetPosition ...

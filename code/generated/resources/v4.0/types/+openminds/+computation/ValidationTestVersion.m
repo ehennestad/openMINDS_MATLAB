@@ -101,7 +101,7 @@ classdef ValidationTestVersion < openminds.Node
 
         % Add all parties that fulfill the role of a custodian for the research product version (e.g., a research group leader or principle investigator). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the data, metadata, and/or code of the research product version.
         custodian (1,:) openminds.internal.mixedtype.validationtestversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.validationtestversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.validationtestversion.Custodian()
 
         % Enter a description (or abstract) of this research product version. Note that this version specific description will overwrite the description for the overarching dataset.
         description (1,:) string ...
@@ -109,7 +109,7 @@ classdef ValidationTestVersion < openminds.Node
 
         % Add all parties that developed this validation test version. Note that these developers will overwrite the developer list provided for the overarching validation test.
         developer (1,:) openminds.internal.mixedtype.validationtestversion.Developer ...
-            {mustBeMinLength(developer, 1), mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.validationtestversion.Developer()
+            {openminds.internal.validator.mustBeMinLength(developer, 1), openminds.internal.validator.mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.validationtestversion.Developer()
 
         % Add the globally unique and persistent digital identifier of this research product version.
         digitalIdentifier (1,:) openminds.core.digitalidentifier.DOI ...
@@ -133,7 +133,7 @@ classdef ValidationTestVersion < openminds.Node
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product version.
         homepage (1,:) string ...
@@ -145,7 +145,7 @@ classdef ValidationTestVersion < openminds.Node
 
         % Add all validation test versions that can be used alternatively to this validation test version.
         isAlternativeVersionOf (1,:) openminds.computation.ValidationTestVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the validation test version preceding this validation test version.
         isNewVersionOf (1,:) openminds.computation.ValidationTestVersion ...
@@ -153,27 +153,27 @@ classdef ValidationTestVersion < openminds.Node
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.validationtestversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.validationtestversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.validationtestversion.Keyword()
 
         % Add the license of this validation test version.
         license (1,:) openminds.core.data.License ...
-            {mustBeMinLength(license, 1), mustBeListOfUniqueItems(license)}
+            {openminds.internal.validator.mustBeMinLength(license, 1), openminds.internal.validator.mustBeListOfUniqueItems(license)}
 
         % Add any other contributions to this research product version that are not covered under 'author'/'developer' or 'custodian'.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add the data that define the expected output of this validation test version.
         referenceData (1,:) openminds.internal.mixedtype.validationtestversion.ReferenceData ...
-            {mustBeMinLength(referenceData, 1), mustBeListOfUniqueItems(referenceData)} = openminds.internal.mixedtype.validationtestversion.ReferenceData()
+            {openminds.internal.validator.mustBeMinLength(referenceData, 1), openminds.internal.validator.mustBeListOfUniqueItems(referenceData)} = openminds.internal.mixedtype.validationtestversion.ReferenceData()
 
         % Add all further publications besides the full documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version).
         relatedPublication (1,:) openminds.internal.mixedtype.validationtestversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.validationtestversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.validationtestversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -185,7 +185,7 @@ classdef ValidationTestVersion < openminds.Node
 
         % Enter all channels through which a user can receive support for handling this research product version.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

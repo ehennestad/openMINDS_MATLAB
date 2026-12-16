@@ -55,7 +55,7 @@ classdef ParcellationEntityVersion < openminds.Node & openminds.internal.mixin.H
 
         % Enter any alternate names, including any alternative abbreviations, for this parcellation entity version.
         alternateName (1,:) string ...
-            {mustBeMinLength(alternateName, 1), mustBeListOfUniqueItems(alternateName)}
+            {openminds.internal.validator.mustBeMinLength(alternateName, 1), openminds.internal.validator.mustBeListOfUniqueItems(alternateName)}
 
         % Enter the refined or corrected name of this parcellation entity version.
         correctedName (1,:) string ...
@@ -63,11 +63,11 @@ classdef ParcellationEntityVersion < openminds.Node & openminds.internal.mixin.H
 
         % Add all atlas annotations which define this parcellation entity version.
         hasAnnotation (1,:) openminds.sands.atlas.AtlasAnnotation ...
-            {mustBeMinLength(hasAnnotation, 1), mustBeListOfUniqueItems(hasAnnotation)}
+            {openminds.internal.validator.mustBeMinLength(hasAnnotation, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasAnnotation)}
 
         % Add all anatomical parent structures (or version of the structures) for this parcellation entity as defined within corresponding anatomical atlas version.
         hasParent (1,:) openminds.internal.mixedtype.parcellationentityversion.HasParent ...
-            {mustBeMinLength(hasParent, 1), mustBeListOfUniqueItems(hasParent)} = openminds.internal.mixedtype.parcellationentityversion.HasParent()
+            {openminds.internal.validator.mustBeMinLength(hasParent, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasParent)} = openminds.internal.mixedtype.parcellationentityversion.HasParent()
 
         % Add the version-independent information about this parcellation entity.
         isVersionOf (1,:) openminds.sands.atlas.ParcellationEntity ...
@@ -83,11 +83,11 @@ classdef ParcellationEntityVersion < openminds.Node & openminds.internal.mixin.H
 
         % Enter the internationalized resource identifiers (IRIs) to the related ontological terms matching this parcellation entity version.
         ontologyIdentifier (1,:) string ...
-            {mustBeMinLength(ontologyIdentifier, 1), mustBeListOfUniqueItems(ontologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(ontologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(ontologyIdentifier)}
 
         % Add all relations (qualitative or quantitative) of this parcellation entity version to other anatomical entities.
         relationAssessment (1,:) openminds.internal.mixedtype.parcellationentityversion.RelationAssessment ...
-            {mustBeMinLength(relationAssessment, 1), mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.parcellationentityversion.RelationAssessment()
+            {openminds.internal.validator.mustBeMinLength(relationAssessment, 1), openminds.internal.validator.mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.parcellationentityversion.RelationAssessment()
 
         % Enter the version identifier of this parcellation entity version.
         versionIdentifier (1,:) string ...

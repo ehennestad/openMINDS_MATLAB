@@ -29,11 +29,11 @@ classdef Person < openminds.Node
     properties (SetObservable)
         % Enter any other known full name of this person.
         alternateName (1,:) string ...
-            {mustBeMinLength(alternateName, 1), mustBeListOfUniqueItems(alternateName)}
+            {openminds.internal.validator.mustBeMinLength(alternateName, 1), openminds.internal.validator.mustBeListOfUniqueItems(alternateName)}
 
         % Add the information about web service accounts held by this person.
         associatedAccount (1,:) openminds.core.actors.AccountInformation ...
-            {mustBeMinLength(associatedAccount, 1), mustBeListOfUniqueItems(associatedAccount)}
+            {openminds.internal.validator.mustBeMinLength(associatedAccount, 1), openminds.internal.validator.mustBeListOfUniqueItems(associatedAccount)}
 
         % Add the contact information of this person.
         contactInformation (1,:) openminds.core.actors.ContactInformation ...
@@ -41,7 +41,7 @@ classdef Person < openminds.Node
 
         % Add all globally unique and persistent digital identifier of this person.
         digitalIdentifier (1,:) openminds.internal.mixedtype.person.DigitalIdentifier ...
-            {mustBeMinLength(digitalIdentifier, 1), mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.person.DigitalIdentifier()
+            {openminds.internal.validator.mustBeMinLength(digitalIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.person.DigitalIdentifier()
 
         % Enter the family name, surname, or equivalent of this person.
         familyName (1,:) string ...

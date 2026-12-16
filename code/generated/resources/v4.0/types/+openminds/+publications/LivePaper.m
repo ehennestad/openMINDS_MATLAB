@@ -35,11 +35,11 @@ classdef LivePaper < openminds.Node
     properties (SetObservable)
         % Add all parties that contributed to this live paper as authors.
         author (1,:) openminds.internal.mixedtype.livepaper.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.livepaper.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.livepaper.Author()
 
         % Add all parties that fulfill the role of a custodian for this research product (e.g., a research group leader or principle investigator). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the data, metadata, and/or code of the research product. Unless specified differently, this custodian will be responsible for all attached research product versions.
         custodian (1,:) openminds.internal.mixedtype.livepaper.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.livepaper.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.livepaper.Custodian()
 
         % Enter a description (or abstract) of this research product. Note that this should be a suitable description for all attached research product versions.
         description (1,:) string ...
@@ -55,7 +55,7 @@ classdef LivePaper < openminds.Node
 
         % Add all versions of this live paper.
         hasVersion (1,:) openminds.publications.LivePaperVersion ...
-            {mustBeMinLength(hasVersion, 1), mustBeListOfUniqueItems(hasVersion)}
+            {openminds.internal.validator.mustBeMinLength(hasVersion, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasVersion)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product.
         homepage (1,:) string ...

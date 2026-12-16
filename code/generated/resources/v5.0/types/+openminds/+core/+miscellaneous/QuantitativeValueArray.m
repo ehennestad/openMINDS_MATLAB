@@ -23,11 +23,11 @@ classdef QuantitativeValueArray < openminds.Node
     properties (SetObservable)
         % Enter the negative uncertainties for all values. Note that the length of the arrays have to match.
         negativeUncertainties (1,:) double ...
-            {mustBeMinLength(negativeUncertainties, 2)}
+            {openminds.internal.validator.mustBeMinLength(negativeUncertainties, 2)}
 
         % Enter the positive uncertainties for all values. Note that the length of the arrays have to match.
         positiveUncertainties (1,:) double ...
-            {mustBeMinLength(positiveUncertainties, 2)}
+            {openminds.internal.validator.mustBeMinLength(positiveUncertainties, 2)}
 
         % Add the type of estimation for the uncertainties.
         typeOfUncertainty (1,:) openminds.controlledterms.TypeOfUncertainty ...
@@ -39,7 +39,7 @@ classdef QuantitativeValueArray < openminds.Node
 
         % Enter all measured values.
         values (1,:) double ...
-            {mustBeMinLength(values, 2)}
+            {openminds.internal.validator.mustBeMinLength(values, 2)}
     end
 
     properties (Access = protected)

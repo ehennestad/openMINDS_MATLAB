@@ -38,7 +38,7 @@ classdef TissueSample < openminds.Node
     properties (SetObservable)
         % Add all anatomical entities that describe the anatomical location of this tissue sample.
         anatomicalLocation (1,:) openminds.internal.mixedtype.tissuesample.AnatomicalLocation ...
-            {mustBeMinLength(anatomicalLocation, 1), mustBeListOfUniqueItems(anatomicalLocation)} = openminds.internal.mixedtype.tissuesample.AnatomicalLocation()
+            {openminds.internal.validator.mustBeMinLength(anatomicalLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(anatomicalLocation)} = openminds.internal.mixedtype.tissuesample.AnatomicalLocation()
 
         % Add the biological sex of this specimen.
         biologicalSex (1,:) openminds.controlledterms.BiologicalSex ...
@@ -50,11 +50,11 @@ classdef TissueSample < openminds.Node
 
         % Add all tissue sample collections this tissue sample is part of.
         isPartOf (1,:) openminds.core.research.TissueSampleCollection ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Add one or both sides of the body, bilateral organ or bilateral organ part that this tissue sample originates from.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Enter a lookup label for this specimen that may help you to find this instance more easily.
         lookupLabel (1,:) string ...
@@ -70,7 +70,7 @@ classdef TissueSample < openminds.Node
 
         % Add all states in which this tissue sample was studied.
         studiedState (1,:) openminds.core.research.TissueSampleState ...
-            {mustBeMinLength(studiedState, 1), mustBeListOfUniqueItems(studiedState)}
+            {openminds.internal.validator.mustBeMinLength(studiedState, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedState)}
 
         % Add the type of this tissue sample.
         type (1,:) openminds.controlledterms.TissueSampleType ...

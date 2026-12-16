@@ -32,7 +32,7 @@ classdef UsageAgreement < openminds.Node
     properties (SetObservable)
         % Add all natural persons and legal entities (in display order) responsible for creating and establishing this usage agreement.
         authoringParty (1,:) openminds.internal.mixedtype.usageagreement.AuthoringParty ...
-            {mustBeMinLength(authoringParty, 1), mustBeListOfUniqueItems(authoringParty)} = openminds.internal.mixedtype.usageagreement.AuthoringParty()
+            {openminds.internal.validator.mustBeMinLength(authoringParty, 1), openminds.internal.validator.mustBeListOfUniqueItems(authoringParty)} = openminds.internal.mixedtype.usageagreement.AuthoringParty()
 
         % Enter the full name of this usage agreement.
         fullName (1,:) string ...
@@ -44,7 +44,7 @@ classdef UsageAgreement < openminds.Node
 
         % Add all the types of modifications that are allowed under this usage agreement.
         modificationProfile (1,:) openminds.internal.mixedtype.usageagreement.ModificationProfile ...
-            {mustBeMinLength(modificationProfile, 1), mustBeListOfUniqueItems(modificationProfile)} = openminds.internal.mixedtype.usageagreement.ModificationProfile()
+            {openminds.internal.validator.mustBeMinLength(modificationProfile, 1), openminds.internal.validator.mustBeListOfUniqueItems(modificationProfile)} = openminds.internal.mixedtype.usageagreement.ModificationProfile()
 
         % Enter a short name (or alias) for this usage agreement that could be used as a shortened display title (e.g., for web services with too little space to display the full name).
         shortName (1,:) string ...
@@ -52,11 +52,11 @@ classdef UsageAgreement < openminds.Node
 
         % Add all licenses or usage agreements that served as references in the creation of this usage agreement.
         source (1,:) openminds.internal.mixedtype.usageagreement.Source ...
-            {mustBeMinLength(source, 1), mustBeListOfUniqueItems(source)} = openminds.internal.mixedtype.usageagreement.Source()
+            {openminds.internal.validator.mustBeMinLength(source, 1), openminds.internal.validator.mustBeListOfUniqueItems(source)} = openminds.internal.mixedtype.usageagreement.Source()
 
         % Enter all channels through which users can obtain support and initiate negotiations regarding this usage agreement with the authoring party.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add the web resource that supplies the template for this usage agreement.
         template (1,:) openminds.core.miscellaneous.WebResource ...

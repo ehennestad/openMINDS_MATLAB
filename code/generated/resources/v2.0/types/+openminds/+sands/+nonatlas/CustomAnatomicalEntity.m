@@ -25,7 +25,7 @@ classdef CustomAnatomicalEntity < openminds.Node
 
         % Add one or several relations of this custom anatomical entity to parcellation entities used in defined parcellation terminologies.
         relationAssessment (1,:) openminds.internal.mixedtype.customanatomicalentity.RelationAssessment ...
-            {mustBeMinLength(relationAssessment, 1), mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.customanatomicalentity.RelationAssessment()
+            {openminds.internal.validator.mustBeMinLength(relationAssessment, 1), openminds.internal.validator.mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.customanatomicalentity.RelationAssessment()
     end
 
     properties (Access = protected)

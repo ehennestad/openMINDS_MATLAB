@@ -50,7 +50,7 @@ classdef StimulationActivity < openminds.Node
     properties (SetObservable)
         % Add any user-defined parameters grouped in context-specific sets that are not covered in the standardized properties of this activity.
         customPropertySet (1,:) openminds.core.research.CustomPropertySet ...
-            {mustBeMinLength(customPropertySet, 1), mustBeListOfUniqueItems(customPropertySet)}
+            {openminds.internal.validator.mustBeMinLength(customPropertySet, 1), openminds.internal.validator.mustBeListOfUniqueItems(customPropertySet)}
 
         % Enter a description of this activity.
         description (1,:) string ...
@@ -58,11 +58,11 @@ classdef StimulationActivity < openminds.Node
 
         % Enter the date and/or time on when this activity ended, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         endTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
 
         % Add all states of the specimen(s) that are being stimulated during this activity.
         input (1,:) openminds.internal.mixedtype.stimulationactivity.Input ...
-            {mustBeMinLength(input, 1), mustBeListOfUniqueItems(input)} = openminds.internal.mixedtype.stimulationactivity.Input()
+            {openminds.internal.validator.mustBeMinLength(input, 1), openminds.internal.validator.mustBeListOfUniqueItems(input)} = openminds.internal.mixedtype.stimulationactivity.Input()
 
         % Add the dataset version in which this activity was conducted.
         isPartOf (1,:) openminds.core.products.DatasetVersion ...
@@ -74,11 +74,11 @@ classdef StimulationActivity < openminds.Node
 
         % Add all states of the specimen(s) that were stimulated as a result of this activity, and all files or file bundles generated.
         output (1,:) openminds.internal.mixedtype.stimulationactivity.Output ...
-            {mustBeMinLength(output, 1), mustBeListOfUniqueItems(output)} = openminds.internal.mixedtype.stimulationactivity.Output()
+            {openminds.internal.validator.mustBeMinLength(output, 1), openminds.internal.validator.mustBeListOfUniqueItems(output)} = openminds.internal.mixedtype.stimulationactivity.Output()
 
         % Add all agents that performed this activity.
         performedBy (1,:) openminds.internal.mixedtype.stimulationactivity.PerformedBy ...
-            {mustBeMinLength(performedBy, 1), mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.stimulationactivity.PerformedBy()
+            {openminds.internal.validator.mustBeMinLength(performedBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.stimulationactivity.PerformedBy()
 
         % Add the initial preparation type for this activity.
         preparationDesign (1,:) openminds.controlledterms.PreparationType ...
@@ -86,7 +86,7 @@ classdef StimulationActivity < openminds.Node
 
         % Add all protocols used during this activity.
         protocol (1,:) openminds.core.research.Protocol ...
-            {mustBeMinLength(protocol, 1), mustBeListOfUniqueItems(protocol)}
+            {openminds.internal.validator.mustBeMinLength(protocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(protocol)}
 
         % Add the setup used during this stimulation activity.
         setup (1,:) openminds.core.products.Setup ...
@@ -94,15 +94,15 @@ classdef StimulationActivity < openminds.Node
 
         % Enter the date and/or time on when this activity started, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         startTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
 
         % Add all stimuli used during this activity.
         stimulus (1,:) openminds.stimulation.stimulus.EphysStimulus ...
-            {mustBeMinLength(stimulus, 1), mustBeListOfUniqueItems(stimulus)}
+            {openminds.internal.validator.mustBeMinLength(stimulus, 1), openminds.internal.validator.mustBeListOfUniqueItems(stimulus)}
 
         % Add all study targets of this activity.
         studyTarget (1,:) openminds.internal.mixedtype.stimulationactivity.StudyTarget ...
-            {mustBeMinLength(studyTarget, 1), mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.stimulationactivity.StudyTarget()
+            {openminds.internal.validator.mustBeMinLength(studyTarget, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.stimulationactivity.StudyTarget()
     end
 
     properties (Access = protected)

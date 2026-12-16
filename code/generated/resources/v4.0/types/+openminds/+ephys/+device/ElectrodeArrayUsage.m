@@ -35,15 +35,15 @@ classdef ElectrodeArrayUsage < openminds.Node
     properties (SetObservable)
         % Add all anatomical entities that semantically best describe the overall anatomical location of the electrode array.
         anatomicalLocationOfArray (1,:) openminds.internal.mixedtype.electrodearrayusage.AnatomicalLocationOfArray ...
-            {mustBeMinLength(anatomicalLocationOfArray, 1), mustBeListOfUniqueItems(anatomicalLocationOfArray)} = openminds.internal.mixedtype.electrodearrayusage.AnatomicalLocationOfArray()
+            {openminds.internal.validator.mustBeMinLength(anatomicalLocationOfArray, 1), openminds.internal.validator.mustBeListOfUniqueItems(anatomicalLocationOfArray)} = openminds.internal.mixedtype.electrodearrayusage.AnatomicalLocationOfArray()
 
         % Add all anatomical entities that semantically best describe the anatomical location of each electrode contact of this array during its use, in the same order that the electrode identifiers for this electrode array have been specified.
         anatomicalLocationOfElectrodes (1,:) openminds.internal.mixedtype.electrodearrayusage.AnatomicalLocationOfElectrodes ...
-            {mustBeMinLength(anatomicalLocationOfElectrodes, 2), mustBeListOfUniqueItems(anatomicalLocationOfElectrodes)} = openminds.internal.mixedtype.electrodearrayusage.AnatomicalLocationOfElectrodes()
+            {openminds.internal.validator.mustBeMinLength(anatomicalLocationOfElectrodes, 2), openminds.internal.validator.mustBeListOfUniqueItems(anatomicalLocationOfElectrodes)} = openminds.internal.mixedtype.electrodearrayusage.AnatomicalLocationOfElectrodes()
 
         % Enter the contact resistance for each electrode of this array during its use, in the same order that the electrode identifiers for this electrode array have been specified.
         contactResistances (1,:) openminds.internal.mixedtype.electrodearrayusage.ContactResistances ...
-            {mustBeMinLength(contactResistances, 2), mustBeListOfUniqueItems(contactResistances)} = openminds.internal.mixedtype.electrodearrayusage.ContactResistances()
+            {openminds.internal.validator.mustBeMinLength(contactResistances, 2), openminds.internal.validator.mustBeListOfUniqueItems(contactResistances)} = openminds.internal.mixedtype.electrodearrayusage.ContactResistances()
 
         % Add the electrode array used.
         device (1,:) openminds.ephys.device.ElectrodeArray ...
@@ -55,15 +55,15 @@ classdef ElectrodeArrayUsage < openminds.Node
 
         % Add all files or file bundles containing additional information about the usage of this device.
         metadataLocation (1,:) openminds.internal.mixedtype.electrodearrayusage.MetadataLocation ...
-            {mustBeMinLength(metadataLocation, 1), mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.electrodearrayusage.MetadataLocation()
+            {openminds.internal.validator.mustBeMinLength(metadataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.electrodearrayusage.MetadataLocation()
 
         % Add all coordinate points that best describe the spatial location of each electrode contact of this array during its use, in the same order that the electrode identifiers for this electrode array have been specified.
         spatialLocationOfElectrodes (1,:) openminds.sands.miscellaneous.CoordinatePoint ...
-            {mustBeMinLength(spatialLocationOfElectrodes, 2), mustBeListOfUniqueItems(spatialLocationOfElectrodes)}
+            {openminds.internal.validator.mustBeMinLength(spatialLocationOfElectrodes, 2), openminds.internal.validator.mustBeListOfUniqueItems(spatialLocationOfElectrodes)}
 
         % Enter the identifiers of all electrodes that are actually in use for this array.
         usedElectrode (1,:) string ...
-            {mustBeMinLength(usedElectrode, 1), mustBeListOfUniqueItems(usedElectrode)}
+            {openminds.internal.validator.mustBeMinLength(usedElectrode, 1), openminds.internal.validator.mustBeListOfUniqueItems(usedElectrode)}
 
         % Add the state of the tissue sample or subject that this device was used on.
         usedSpecimen (1,:) openminds.internal.mixedtype.electrodearrayusage.UsedSpecimen ...

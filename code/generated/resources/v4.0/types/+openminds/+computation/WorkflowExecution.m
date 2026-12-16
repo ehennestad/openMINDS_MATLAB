@@ -28,7 +28,7 @@ classdef WorkflowExecution < openminds.Node
 
         % Add all stages that were performed in this workflow execution.
         stage (1,:) openminds.internal.mixedtype.workflowexecution.Stage ...
-            {mustBeMinLength(stage, 1), mustBeListOfUniqueItems(stage)} = openminds.internal.mixedtype.workflowexecution.Stage()
+            {openminds.internal.validator.mustBeMinLength(stage, 1), openminds.internal.validator.mustBeListOfUniqueItems(stage)} = openminds.internal.mixedtype.workflowexecution.Stage()
 
         % Add the agent that started this workflow execution.
         startedBy (1,:) openminds.internal.mixedtype.workflowexecution.StartedBy ...

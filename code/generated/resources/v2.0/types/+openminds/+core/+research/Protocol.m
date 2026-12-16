@@ -23,7 +23,7 @@ classdef Protocol < openminds.Node
     properties (SetObservable)
         % Add all behavioral tasks that were executed as part of this protocol.
         behavioralTask (1,:) openminds.controlledterms.BehavioralTask ...
-            {mustBeMinLength(behavioralTask, 1), mustBeListOfUniqueItems(behavioralTask)}
+            {openminds.internal.validator.mustBeMinLength(behavioralTask, 1), openminds.internal.validator.mustBeListOfUniqueItems(behavioralTask)}
 
         % Enter a description of this protocol.
         description (1,:) string ...
@@ -35,11 +35,11 @@ classdef Protocol < openminds.Node
 
         % Add all study options this protocol offers.
         studyOption (1,:) openminds.internal.mixedtype.protocol.StudyOption ...
-            {mustBeMinLength(studyOption, 1), mustBeListOfUniqueItems(studyOption)} = openminds.internal.mixedtype.protocol.StudyOption()
+            {openminds.internal.validator.mustBeMinLength(studyOption, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyOption)} = openminds.internal.mixedtype.protocol.StudyOption()
 
         % Add all techniques that were used in this protocol.
         technique (1,:) openminds.controlledterms.Technique ...
-            {mustBeMinLength(technique, 1), mustBeListOfUniqueItems(technique)}
+            {openminds.internal.validator.mustBeMinLength(technique, 1), openminds.internal.validator.mustBeListOfUniqueItems(technique)}
     end
 
     properties (Access = protected)

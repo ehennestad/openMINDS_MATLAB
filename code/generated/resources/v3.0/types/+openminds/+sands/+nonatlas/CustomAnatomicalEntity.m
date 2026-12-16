@@ -20,7 +20,7 @@ classdef CustomAnatomicalEntity < openminds.Node
     properties (SetObservable)
         % Add all custom annotations which define this custom anatomical entity.
         hasAnnotation (1,:) openminds.sands.nonatlas.CustomAnnotation ...
-            {mustBeMinLength(hasAnnotation, 1), mustBeListOfUniqueItems(hasAnnotation)}
+            {openminds.internal.validator.mustBeMinLength(hasAnnotation, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasAnnotation)}
 
         % Enter a descriptive name for this custom anatomical entity.
         name (1,:) string ...
@@ -32,7 +32,7 @@ classdef CustomAnatomicalEntity < openminds.Node
 
         % Add all relations (qualitative or quantitative) of this custom anatomical entity to other anatomical entities.
         relationAssessment (1,:) openminds.internal.mixedtype.customanatomicalentity.RelationAssessment ...
-            {mustBeMinLength(relationAssessment, 1), mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.customanatomicalentity.RelationAssessment()
+            {openminds.internal.validator.mustBeMinLength(relationAssessment, 1), openminds.internal.validator.mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.customanatomicalentity.RelationAssessment()
     end
 
     properties (Access = protected)

@@ -18,7 +18,7 @@ classdef NumericalProperty < openminds.Node
 
         % Enter all quantitative values that are described by this numerical property.
         value (1,:) openminds.internal.mixedtype.numericalproperty.Value ...
-            {mustBeMinLength(value, 1)} = openminds.internal.mixedtype.numericalproperty.Value()
+            {openminds.internal.validator.mustBeMinLength(value, 1)} = openminds.internal.mixedtype.numericalproperty.Value()
     end
 
     properties (Access = protected)

@@ -56,7 +56,7 @@ classdef EphysStimulus < openminds.Node
 
         % Add the specification information for this stimulus.
         specification (1,:) openminds.internal.mixedtype.ephysstimulus.Specification ...
-            {mustBeMinLength(specification, 1), mustBeListOfUniqueItems(specification)} = openminds.internal.mixedtype.ephysstimulus.Specification()
+            {openminds.internal.validator.mustBeMinLength(specification, 1), openminds.internal.validator.mustBeListOfUniqueItems(specification)} = openminds.internal.mixedtype.ephysstimulus.Specification()
 
         % Add the type that describe this electrical stimulus.
         type (1,:) openminds.controlledterms.ElectricalStimulusType ...

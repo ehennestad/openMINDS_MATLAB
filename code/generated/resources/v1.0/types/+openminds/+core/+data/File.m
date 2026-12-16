@@ -46,7 +46,7 @@ classdef File < openminds.Node
 
         % Add all entities that played a role in the production of this single file.
         descendedFrom (1,:) openminds.internal.mixedtype.file.DescendedFrom ...
-            {mustBeMinLength(descendedFrom, 1), mustBeListOfUniqueItems(descendedFrom)} = openminds.internal.mixedtype.file.DescendedFrom()
+            {openminds.internal.validator.mustBeMinLength(descendedFrom, 1), openminds.internal.validator.mustBeListOfUniqueItems(descendedFrom)} = openminds.internal.mixedtype.file.DescendedFrom()
 
         % Add the over all repository to which this single file belongs.
         fileRepository (1,:) openminds.core.data.FileRepository ...
@@ -62,7 +62,7 @@ classdef File < openminds.Node
 
         % Add one or several bundles in which this single file can be grouped.
         isPartOf (1,:) openminds.core.data.FileBundle ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Enter the name of this single file.
         name (1,:) string ...

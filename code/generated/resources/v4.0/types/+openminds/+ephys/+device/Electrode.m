@@ -76,7 +76,7 @@ classdef Electrode < openminds.Node
 
         % Add the manufacturer (private or industrial) that constructed this device.
         manufacturer (1,:) openminds.internal.mixedtype.electrode.Manufacturer ...
-            {mustBeMinLength(manufacturer, 1), mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.electrode.Manufacturer()
+            {openminds.internal.validator.mustBeMinLength(manufacturer, 1), openminds.internal.validator.mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.electrode.Manufacturer()
 
         % Enter a descriptive name for this device, preferably including the model name as defined by the manufacturer.
         name (1,:) string ...
@@ -84,7 +84,7 @@ classdef Electrode < openminds.Node
 
         % Add all parties that legally own this device.
         owner (1,:) openminds.internal.mixedtype.electrode.Owner ...
-            {mustBeMinLength(owner, 1), mustBeListOfUniqueItems(owner)} = openminds.internal.mixedtype.electrode.Owner()
+            {openminds.internal.validator.mustBeMinLength(owner, 1), openminds.internal.validator.mustBeListOfUniqueItems(owner)} = openminds.internal.mixedtype.electrode.Owner()
 
         % Enter the serial number of this device.
         serialNumber (1,:) string ...

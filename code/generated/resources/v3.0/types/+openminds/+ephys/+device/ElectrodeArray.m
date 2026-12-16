@@ -66,7 +66,7 @@ classdef ElectrodeArray < openminds.Node
 
         % Enter the identifiers for each electrode of this electrode array. Note that the number of identifiers should match the number of electrodes of the array as stated under 'numberOfElectrodes'.
         electrodeIdentifier (1,:) string ...
-            {mustBeMinLength(electrodeIdentifier, 2), mustBeListOfUniqueItems(electrodeIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(electrodeIdentifier, 2), openminds.internal.validator.mustBeListOfUniqueItems(electrodeIdentifier)}
 
         % Add the insulator material of this electrode array.
         insulatorMaterial (1,:) openminds.internal.mixedtype.electrodearray.InsulatorMaterial ...
@@ -86,7 +86,7 @@ classdef ElectrodeArray < openminds.Node
 
         % Add the manufacturer (private or industrial) that constructed this device.
         manufacturer (1,:) openminds.internal.mixedtype.electrodearray.Manufacturer ...
-            {mustBeMinLength(manufacturer, 1), mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.electrodearray.Manufacturer()
+            {openminds.internal.validator.mustBeMinLength(manufacturer, 1), openminds.internal.validator.mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.electrodearray.Manufacturer()
 
         % Enter a descriptive name for this device, preferably including the model name as defined by the manufacturer.
         name (1,:) string ...
@@ -98,7 +98,7 @@ classdef ElectrodeArray < openminds.Node
 
         % Add all parties that legally own this device.
         owner (1,:) openminds.internal.mixedtype.electrodearray.Owner ...
-            {mustBeMinLength(owner, 1), mustBeListOfUniqueItems(owner)} = openminds.internal.mixedtype.electrodearray.Owner()
+            {openminds.internal.validator.mustBeMinLength(owner, 1), openminds.internal.validator.mustBeListOfUniqueItems(owner)} = openminds.internal.mixedtype.electrodearray.Owner()
 
         % Enter the serial number of this device.
         serialNumber (1,:) string ...

@@ -49,11 +49,11 @@ classdef TissueSample < openminds.Node
 
         % Add all tissue sample collections of which this tissue sample is part of.
         isPartOf (1,:) openminds.core.research.TissueSampleCollection ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Add one or both hemisphere sides from which this tissue sample originates from.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Enter a lookup label for this specimen that may help you to more easily find it again.
         lookupLabel (1,:) string ...
@@ -77,7 +77,7 @@ classdef TissueSample < openminds.Node
 
         % Add all states in which this tissue sample was studied.
         studiedState (1,:) openminds.core.research.TissueSampleState ...
-            {mustBeMinLength(studiedState, 1), mustBeListOfUniqueItems(studiedState)}
+            {openminds.internal.validator.mustBeMinLength(studiedState, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedState)}
 
         % Add the type of this tissue sample.
         type (1,:) openminds.controlledterms.TissueSampleType ...

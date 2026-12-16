@@ -11,7 +11,7 @@ classdef RRID < openminds.Node
     properties (SetObservable)
         % Enter the resource identifier provided by the Resource Identification Initiative ('Research Resource IDentifier'; RRID) as an internationalized resource identifier (IRI) following the defined pattern (i.e., 'https://scicrunch.org/resolver/' + RRID).
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, 'https://scicrunch.org/resolver/RRID:([A-Za-z]+)[_:]([A-Za-z0-9_:-]+)')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, 'https://scicrunch.org/resolver/RRID:([A-Za-z]+)[_:]([A-Za-z0-9_:-]+)')}
     end
 
     properties (Access = protected)

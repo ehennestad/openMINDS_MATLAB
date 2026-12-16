@@ -36,7 +36,7 @@ classdef RegularTimeSeries < openminds.Node
 
         % Enter all channels used for this regular time series.
         channel (1,:) openminds.core.data.Channel ...
-            {mustBeMinLength(channel, 1), mustBeListOfUniqueItems(channel)}
+            {openminds.internal.validator.mustBeMinLength(channel, 1), openminds.internal.validator.mustBeListOfUniqueItems(channel)}
 
         % Add the location of the file or file bundle in which the recorded data is stored.
         dataLocation (1,:) openminds.internal.mixedtype.regulartimeseries.DataLocation ...

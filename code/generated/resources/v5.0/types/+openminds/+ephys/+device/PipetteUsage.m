@@ -66,7 +66,7 @@ classdef PipetteUsage < openminds.Node
 
         % Enter all chloride reversal potentials for the intracellular solution(s) of the pipette measured during its use.
         chlorideReversalPotential (1,:) openminds.core.data.Measurement ...
-            {mustBeMinLength(chlorideReversalPotential, 1)}
+            {openminds.internal.validator.mustBeMinLength(chlorideReversalPotential, 1)}
 
         % Enter the compensation current for the series resistance of the pipette measured during its use.
         compensationCurrent (1,:) openminds.core.data.Measurement ...
@@ -102,7 +102,7 @@ classdef PipetteUsage < openminds.Node
 
         % Add all files or file bundles containing additional information about the usage of this device.
         metadataLocation (1,:) openminds.internal.mixedtype.pipetteusage.MetadataLocation ...
-            {mustBeMinLength(metadataLocation, 1), mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.pipetteusage.MetadataLocation()
+            {openminds.internal.validator.mustBeMinLength(metadataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.pipetteusage.MetadataLocation()
 
         % Enter the resistance of the pipette during its use.
         pipetteResistance (1,:) openminds.internal.mixedtype.pipetteusage.PipetteResistance ...

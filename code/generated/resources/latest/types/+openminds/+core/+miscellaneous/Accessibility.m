@@ -42,7 +42,7 @@ classdef Accessibility < openminds.Node & openminds.internal.mixin.HasControlled
 
         % Add all relevant payment model types indicating how access costs are determined. If no payment is required, select zero-cost payment model.
         paymentModel (1,:) openminds.controlledterms.PaymentModelType ...
-            {mustBeMinLength(paymentModel, 1), mustBeListOfUniqueItems(paymentModel)}
+            {openminds.internal.validator.mustBeMinLength(paymentModel, 1), openminds.internal.validator.mustBeListOfUniqueItems(paymentModel)}
 
         % Add the relevant access process type indicating how access is granted (immediate, registered, authenticated, or authorized).
         process (1,:) openminds.controlledterms.AccessProcessType ...

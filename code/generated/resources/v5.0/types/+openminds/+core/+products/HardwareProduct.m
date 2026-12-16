@@ -38,7 +38,7 @@ classdef HardwareProduct < openminds.Node
     properties (SetObservable)
         % Add all relevant contributions (e.g., manufacturing, testing) for this hardware product.
         contribution (1,:) openminds.internal.mixedtype.hardwareproduct.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)} = openminds.internal.mixedtype.hardwareproduct.Contribution()
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)} = openminds.internal.mixedtype.hardwareproduct.Contribution()
 
         % Enter the copyright information of this hardware product.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -54,7 +54,7 @@ classdef HardwareProduct < openminds.Node
 
         % Add all relevant keywords to this hardware product, either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.hardwareproduct.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.hardwareproduct.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.hardwareproduct.Keyword()
 
         % Enter the model name for this hardware product defined by the manufacturer. In case of versioned models, the version identifier should be included in the name.
         name (1,:) string ...
@@ -62,7 +62,7 @@ classdef HardwareProduct < openminds.Node
 
         % Add terms that describe what this hardware product does.
         scope (1,:) openminds.internal.mixedtype.hardwareproduct.Scope ...
-            {mustBeMinLength(scope, 1), mustBeListOfUniqueItems(scope)} = openminds.internal.mixedtype.hardwareproduct.Scope()
+            {openminds.internal.validator.mustBeMinLength(scope, 1), openminds.internal.validator.mustBeListOfUniqueItems(scope)} = openminds.internal.mixedtype.hardwareproduct.Scope()
 
         % Add the specification(s) of this hardware product as property value list.
         specification (1,:) openminds.core.research.PropertyValueList ...
@@ -74,7 +74,7 @@ classdef HardwareProduct < openminds.Node
 
         % Add all licenses and available usage agreements applicable to this hardware product.
         usageCondition (1,:) openminds.internal.mixedtype.hardwareproduct.UsageCondition ...
-            {mustBeMinLength(usageCondition, 1), mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.hardwareproduct.UsageCondition()
+            {openminds.internal.validator.mustBeMinLength(usageCondition, 1), openminds.internal.validator.mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.hardwareproduct.UsageCondition()
     end
 
     properties (Access = protected)

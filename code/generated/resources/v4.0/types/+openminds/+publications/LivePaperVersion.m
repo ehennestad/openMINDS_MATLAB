@@ -83,7 +83,7 @@ classdef LivePaperVersion < openminds.Node
     properties (SetObservable)
         % Add all datasets, models and/or software that are part of or are described by this live paper version.
         about (1,:) openminds.internal.mixedtype.livepaperversion.About ...
-            {mustBeMinLength(about, 1), mustBeListOfUniqueItems(about)} = openminds.internal.mixedtype.livepaperversion.About()
+            {openminds.internal.validator.mustBeMinLength(about, 1), openminds.internal.validator.mustBeListOfUniqueItems(about)} = openminds.internal.mixedtype.livepaperversion.About()
 
         % Add the accessibility of the data for this research product version.
         accessibility (1,:) openminds.controlledterms.ProductAccessibility ...
@@ -91,7 +91,7 @@ classdef LivePaperVersion < openminds.Node
 
         % Add all parties that contributed to this live paper version as authors. Note that these authors will overwrite the author list provided for the overarching live paper.
         author (1,:) openminds.internal.mixedtype.livepaperversion.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.livepaperversion.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.livepaperversion.Author()
 
         % Enter the copyright information of this research product version.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -99,7 +99,7 @@ classdef LivePaperVersion < openminds.Node
 
         % Add all parties that fulfill the role of a custodian for the research product version (e.g., a research group leader or principle investigator). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the data, metadata, and/or code of the research product version.
         custodian (1,:) openminds.internal.mixedtype.livepaperversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.livepaperversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.livepaperversion.Custodian()
 
         % Enter a description (or abstract) of this research product version. Note that this version specific description will overwrite the description for the overarching dataset.
         description (1,:) string ...
@@ -119,7 +119,7 @@ classdef LivePaperVersion < openminds.Node
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product version.
         homepage (1,:) string ...
@@ -131,7 +131,7 @@ classdef LivePaperVersion < openminds.Node
 
         % Add all live paper versions that can be used alternatively to this live paper version.
         isAlternativeVersionOf (1,:) openminds.publications.LivePaperVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the live paper version preceding this live paper version.
         isNewVersionOf (1,:) openminds.publications.LivePaperVersion ...
@@ -139,7 +139,7 @@ classdef LivePaperVersion < openminds.Node
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.livepaperversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.livepaperversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.livepaperversion.Keyword()
 
         % Add the license of this live paper version.
         license (1,:) openminds.core.data.License ...
@@ -147,19 +147,19 @@ classdef LivePaperVersion < openminds.Node
 
         % Enter the date and time on which this live paper version was last modified, formatted as 'YYYY-MM-DDThh:mm:ssTZD' (e.g., '2023-02-07T16:00:00+00:00').
         modificationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(modificationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(modificationDate)} = datetime.empty(1,0)
 
         % Add any other contributions to this research product version that are not covered under 'author'/'developer' or 'custodian'.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add all further publications besides the full documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version).
         relatedPublication (1,:) openminds.internal.mixedtype.livepaperversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.livepaperversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.livepaperversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -171,7 +171,7 @@ classdef LivePaperVersion < openminds.Node
 
         % Enter all channels through which a user can receive support for handling this research product version.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

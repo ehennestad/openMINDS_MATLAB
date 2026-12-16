@@ -17,15 +17,15 @@ classdef ParcellationTerminologyVersion < openminds.Node
     properties (SetObservable)
         % Add the location of all files in which this parcellation terminology version is stored.
         dataLocation (1,:) openminds.core.data.File ...
-            {mustBeMinLength(dataLocation, 1), mustBeListOfUniqueItems(dataLocation)}
+            {openminds.internal.validator.mustBeMinLength(dataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(dataLocation)}
 
         % Add all parcellation entity versions which belong to this parcellation terminology version.
         hasEntity (1,:) openminds.sands.atlas.ParcellationEntityVersion ...
-            {mustBeMinLength(hasEntity, 1), mustBeListOfUniqueItems(hasEntity)}
+            {openminds.internal.validator.mustBeMinLength(hasEntity, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasEntity)}
 
         % Enter the internationalized resource identifiers (IRIs) to the related ontological terms matching this parcellation terminology version.
         ontologyIdentifier (1,:) string ...
-            {mustBeMinLength(ontologyIdentifier, 1), mustBeListOfUniqueItems(ontologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(ontologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(ontologyIdentifier)}
     end
 
     properties (Access = protected)

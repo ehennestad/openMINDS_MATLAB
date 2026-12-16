@@ -37,11 +37,11 @@ classdef SubjectGroupState < openminds.Node
 
         % Add the age category of the subject in this state.
         ageCategory (1,:) openminds.controlledterms.AgeCategory ...
-            {mustBeMinLength(ageCategory, 1), mustBeListOfUniqueItems(ageCategory)}
+            {openminds.internal.validator.mustBeMinLength(ageCategory, 1), openminds.internal.validator.mustBeListOfUniqueItems(ageCategory)}
 
         % Add the preferred hand of the subject in this state.
         handedness (1,:) openminds.controlledterms.Handedness ...
-            {mustBeMinLength(handedness, 1), mustBeListOfUniqueItems(handedness)}
+            {openminds.internal.validator.mustBeMinLength(handedness, 1), openminds.internal.validator.mustBeListOfUniqueItems(handedness)}
 
         % Enter a lookup label for this specimen (set) state that may help you to more easily find it again.
         lookupLabel (1,:) string ...
@@ -49,7 +49,7 @@ classdef SubjectGroupState < openminds.Node
 
         % Add the pathology of the specimen (set) in this state.
         pathology (1,:) openminds.internal.mixedtype.subjectgroupstate.Pathology ...
-            {mustBeMinLength(pathology, 1), mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.subjectgroupstate.Pathology()
+            {openminds.internal.validator.mustBeMinLength(pathology, 1), openminds.internal.validator.mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.subjectgroupstate.Pathology()
 
         % Add the weight of the specimen (set) in this state.
         weight (1,:) openminds.internal.mixedtype.subjectgroupstate.Weight ...

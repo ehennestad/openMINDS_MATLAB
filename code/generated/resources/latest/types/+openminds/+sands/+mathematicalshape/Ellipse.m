@@ -11,7 +11,7 @@ classdef Ellipse < openminds.Node
     properties (SetObservable)
         % Enter the lengths of the major and minor diameters of this ellipse.
         diameters (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(diameters, 2), mustBeMaxLength(diameters, 2)}
+            {openminds.internal.validator.mustBeMinLength(diameters, 2), openminds.internal.validator.mustBeMaxLength(diameters, 2)}
     end
 
     properties (Access = protected)

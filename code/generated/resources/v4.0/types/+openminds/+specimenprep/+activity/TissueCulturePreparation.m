@@ -58,7 +58,7 @@ classdef TissueCulturePreparation < openminds.Node
 
         % Add any user-defined parameters grouped in context-specific sets that are not covered in the standardized properties of this activity.
         customPropertySet (1,:) openminds.core.research.CustomPropertySet ...
-            {mustBeMinLength(customPropertySet, 1), mustBeListOfUniqueItems(customPropertySet)}
+            {openminds.internal.validator.mustBeMinLength(customPropertySet, 1), openminds.internal.validator.mustBeListOfUniqueItems(customPropertySet)}
 
         % Enter a description of this activity.
         description (1,:) string ...
@@ -66,11 +66,11 @@ classdef TissueCulturePreparation < openminds.Node
 
         % Enter the date and/or time on when this activity ended, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         endTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
 
         % Add the state of the specimen before it was prepared as culture in this activity.
         input (1,:) openminds.internal.mixedtype.tissueculturepreparation.Input ...
-            {mustBeMinLength(input, 1), mustBeListOfUniqueItems(input)} = openminds.internal.mixedtype.tissueculturepreparation.Input()
+            {openminds.internal.validator.mustBeMinLength(input, 1), openminds.internal.validator.mustBeListOfUniqueItems(input)} = openminds.internal.mixedtype.tissueculturepreparation.Input()
 
         % Add the dataset version in which this activity was conducted.
         isPartOf (1,:) openminds.core.products.DatasetVersion ...
@@ -82,11 +82,11 @@ classdef TissueCulturePreparation < openminds.Node
 
         % Add the state of the prepared tissue sample culture that resulted from this activity.
         output (1,:) openminds.core.research.TissueSampleState ...
-            {mustBeMinLength(output, 1), mustBeListOfUniqueItems(output)}
+            {openminds.internal.validator.mustBeMinLength(output, 1), openminds.internal.validator.mustBeListOfUniqueItems(output)}
 
         % Add all agents that performed this activity.
         performedBy (1,:) openminds.internal.mixedtype.tissueculturepreparation.PerformedBy ...
-            {mustBeMinLength(performedBy, 1), mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.tissueculturepreparation.PerformedBy()
+            {openminds.internal.validator.mustBeMinLength(performedBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.tissueculturepreparation.PerformedBy()
 
         % Add the initial preparation type for this activity.
         preparationDesign (1,:) openminds.controlledterms.PreparationType ...
@@ -94,15 +94,15 @@ classdef TissueCulturePreparation < openminds.Node
 
         % Add all protocols used during this activity.
         protocol (1,:) openminds.core.research.Protocol ...
-            {mustBeMinLength(protocol, 1), mustBeListOfUniqueItems(protocol)}
+            {openminds.internal.validator.mustBeMinLength(protocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(protocol)}
 
         % Enter the date and/or time on when this activity started, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         startTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
 
         % Add all study targets of this activity.
         studyTarget (1,:) openminds.internal.mixedtype.tissueculturepreparation.StudyTarget ...
-            {mustBeMinLength(studyTarget, 1), mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.tissueculturepreparation.StudyTarget()
+            {openminds.internal.validator.mustBeMinLength(studyTarget, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.tissueculturepreparation.StudyTarget()
     end
 
     properties (Access = protected)

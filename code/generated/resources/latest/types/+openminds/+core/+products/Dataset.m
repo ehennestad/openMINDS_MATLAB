@@ -44,11 +44,11 @@ classdef Dataset < openminds.Node
     properties (SetObservable)
         % Add all individual, organisational, or consortial contributions to this research product. Inherited by all product versions unless overridden at the version level.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Add all affiliations for the individual contributors to this research product. Inherited by all product versions unless overridden at the version level.
         contributorAffiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(contributorAffiliation, 1), mustBeListOfUniqueItems(contributorAffiliation)}
+            {openminds.internal.validator.mustBeMinLength(contributorAffiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributorAffiliation)}
 
         % Enter a description (or abstract) of this research product. Inherited by all product versions unless overridden at the version level.
         description (1,:) string ...
@@ -76,11 +76,11 @@ classdef Dataset < openminds.Node
 
         % Add all relevant keywords to this research product either by adding controlled terms or by suggesting new terms. Inherited by all product versions unless overridden at the version level.
         keyword (1,:) openminds.internal.mixedtype.dataset.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.dataset.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.dataset.Keyword()
 
         % Add all further publications besides the documentation that provide the original context for the production of this research product (e.g., an original research article that used or produced the data of this research product). Inherited by all product versions unless overridden at the version level.
         relatedPublication (1,:) openminds.internal.mixedtype.dataset.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.dataset.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.dataset.RelatedPublication()
 
         % Enter a short name (or alias) for this research product that could be used as a shortened display title (e.g., for web services with too little space to display the full name). Inherited by all product versions unless overridden at the version level.
         shortName (1,:) string ...
@@ -88,7 +88,7 @@ classdef Dataset < openminds.Node
 
         % Enter all channels through which a user can receive support for handling this research product. Inherited by all product versions unless overridden at the version level.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
     end
 
     properties (Access = protected)

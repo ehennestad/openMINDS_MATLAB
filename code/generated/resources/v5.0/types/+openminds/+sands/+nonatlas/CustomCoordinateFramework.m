@@ -27,11 +27,11 @@ classdef CustomCoordinateFramework < openminds.Node
 
         % Enter the coordinate point in the native anatomical space of the template as [x, y] or [x, y, z] for two- or three-dimensional spaces, respectively, that has been defined as the origin of the anatomical space of this custom coordinate framework (i.e., as the central point where all axes intersect).
         axesOrigin (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(axesOrigin, 2), mustBeMaxLength(axesOrigin, 3), mustBeListOfUniqueItems(axesOrigin)}
+            {openminds.internal.validator.mustBeMinLength(axesOrigin, 2), openminds.internal.validator.mustBeMaxLength(axesOrigin, 3), openminds.internal.validator.mustBeListOfUniqueItems(axesOrigin)}
 
         % Add all image files used as visual representation of this custom coordinate framework.
         defaultImage (1,:) openminds.core.data.File ...
-            {mustBeMinLength(defaultImage, 1), mustBeListOfUniqueItems(defaultImage)}
+            {openminds.internal.validator.mustBeMinLength(defaultImage, 1), openminds.internal.validator.mustBeListOfUniqueItems(defaultImage)}
 
         % Enter a descriptive name for this custom coordinate framework.
         name (1,:) string ...

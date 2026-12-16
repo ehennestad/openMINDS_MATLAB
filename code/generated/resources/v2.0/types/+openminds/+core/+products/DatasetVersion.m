@@ -99,7 +99,7 @@ classdef DatasetVersion < openminds.Node
 
         % If necessary, add one or several authors (person or organization) that contributed to the production and publication of this dataset version. Note that these authors will overwrite the once provided in the dataset product this version belongs to.
         author (1,:) openminds.internal.mixedtype.datasetversion.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.datasetversion.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.datasetversion.Author()
 
         % Add the copyright information of this research product version.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -107,11 +107,11 @@ classdef DatasetVersion < openminds.Node
 
         % Add one or several custodians (person or organization) that are responsible for this research product version.
         custodian (1,:) openminds.internal.mixedtype.datasetversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.datasetversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.datasetversion.Custodian()
 
         % If necessary, enter a version specific description (abstract) for this research product version (max. 2000 characters, incl. spaces; no references). If left blank, the research product version will inherit the 'description' of it's corresponding research product.
         description (1,:) string ...
-            {mustBeScalarOrEmpty(description), mustBeValidStringLength(description, 0, 2000)}
+            {mustBeScalarOrEmpty(description), openminds.internal.validator.mustBeValidStringLength(description, 0, 2000)}
 
         % Add the globally unique and persistent digital identifier of this research product version.
         digitalIdentifier (1,:) openminds.core.miscellaneous.DOI ...
@@ -123,7 +123,7 @@ classdef DatasetVersion < openminds.Node
 
         % Add all experimental approaches which this dataset version has deployed.
         experimentalApproach (1,:) openminds.controlledterms.ExperimentalApproach ...
-            {mustBeMinLength(experimentalApproach, 1), mustBeListOfUniqueItems(experimentalApproach)}
+            {openminds.internal.validator.mustBeMinLength(experimentalApproach, 1), openminds.internal.validator.mustBeListOfUniqueItems(experimentalApproach)}
 
         % Add the DOI, file or URL that points to a full documentation of this research product version.
         fullDocumentation (1,:) openminds.internal.mixedtype.datasetversion.FullDocumentation ...
@@ -135,7 +135,7 @@ classdef DatasetVersion < openminds.Node
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Add the uniform resource locator (URL) to the homepage of this research product version.
         homepage (1,:) openminds.core.miscellaneous.URL ...
@@ -147,11 +147,11 @@ classdef DatasetVersion < openminds.Node
 
         % Add the data that was used as input for this dataset version.
         inputData (1,:) openminds.internal.mixedtype.datasetversion.InputData ...
-            {mustBeMinLength(inputData, 1), mustBeListOfUniqueItems(inputData)} = openminds.internal.mixedtype.datasetversion.InputData()
+            {openminds.internal.validator.mustBeMinLength(inputData, 1), openminds.internal.validator.mustBeListOfUniqueItems(inputData)} = openminds.internal.mixedtype.datasetversion.InputData()
 
         % Add all dataset versions that can be used alternatively to this dataset version.
         isAlternativeVersionOf (1,:) openminds.core.products.DatasetVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the dataset version preceding this dataset version.
         isNewVersionOf (1,:) openminds.core.products.DatasetVersion ...
@@ -159,7 +159,7 @@ classdef DatasetVersion < openminds.Node
 
         % Enter custom keywords to this research product version.
         keyword (1,:) string ...
-            {mustBeMinLength(keyword, 1), mustBeMaxLength(keyword, 5), mustBeListOfUniqueItems(keyword)}
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeMaxLength(keyword, 5), openminds.internal.validator.mustBeListOfUniqueItems(keyword)}
 
         % Add the license for this dataset version.
         license (1,:) openminds.core.data.License ...
@@ -167,19 +167,19 @@ classdef DatasetVersion < openminds.Node
 
         % Add the contributions for each involved person or organization going beyond being an author, custodian or developer of this research product version.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add one or several protocols that were used in this dataset version.
         protocol (1,:) openminds.core.research.Protocol ...
-            {mustBeMinLength(protocol, 1), mustBeListOfUniqueItems(protocol)}
+            {openminds.internal.validator.mustBeMinLength(protocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(protocol)}
 
         % Add further publications besides the documentation (e.g. an original research article) providing the original context for the production of this research product version.
         relatedPublication (1,:) openminds.internal.mixedtype.datasetversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.datasetversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.datasetversion.RelatedPublication()
 
         % Enter the date (actual or intended) of the first broadcast/publication of this research product version.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -187,19 +187,19 @@ classdef DatasetVersion < openminds.Node
 
         % Enter a short name (alias) for this research product version (max. 30 characters, no space).
         shortName (1,:) string ...
-            {mustBeScalarOrEmpty(shortName), mustBeValidStringLength(shortName, 0, 30)}
+            {mustBeScalarOrEmpty(shortName), openminds.internal.validator.mustBeValidStringLength(shortName, 0, 30)}
 
         % Add one or several specimen (subjects and/or tissue samples) or specimen sets (subject groups and/or tissue sample collections) that were studied in this dataset.
         studiedSpecimen (1,:) openminds.internal.mixedtype.datasetversion.StudiedSpecimen ...
-            {mustBeMinLength(studiedSpecimen, 1), mustBeListOfUniqueItems(studiedSpecimen)} = openminds.internal.mixedtype.datasetversion.StudiedSpecimen()
+            {openminds.internal.validator.mustBeMinLength(studiedSpecimen, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedSpecimen)} = openminds.internal.mixedtype.datasetversion.StudiedSpecimen()
 
         % Enter all channels through which a user can receive support for handling this research product.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add all data types (raw, derived or simulated) provided in this dataset version.
         type (1,:) openminds.controlledterms.SemanticDataType ...
-            {mustBeMinLength(type, 1), mustBeListOfUniqueItems(type)}
+            {openminds.internal.validator.mustBeMinLength(type, 1), openminds.internal.validator.mustBeListOfUniqueItems(type)}
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

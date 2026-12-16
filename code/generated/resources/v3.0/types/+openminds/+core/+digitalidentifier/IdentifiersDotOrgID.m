@@ -11,7 +11,7 @@ classdef IdentifiersDotOrgID < openminds.Node
     properties (SetObservable)
         % Enter the resolvable identifier (IRI) of Identifiers.org.
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^https://identifiers.org/([a-zA-Z0-9-_.]+):([a-zA-Z0-9-_.]+)|^https://identifiers.org/([a-zA-Z0-9-_.]+)/([a-zA-Z0-9-_.]+):([a-zA-Z0-9-_.]+)')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^https://identifiers.org/([a-zA-Z0-9-_.]+):([a-zA-Z0-9-_.]+)|^https://identifiers.org/([a-zA-Z0-9-_.]+)/([a-zA-Z0-9-_.]+):([a-zA-Z0-9-_.]+)')}
     end
 
     properties (Access = protected)

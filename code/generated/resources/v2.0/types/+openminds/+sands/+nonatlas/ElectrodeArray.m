@@ -17,7 +17,7 @@ classdef ElectrodeArray < openminds.Node
     properties (SetObservable)
         % Add two or more electrodes which build this array.
         electrodes (1,:) openminds.sands.nonatlas.Electrode ...
-            {mustBeMinLength(electrodes, 2), mustBeListOfUniqueItems(electrodes)}
+            {openminds.internal.validator.mustBeMinLength(electrodes, 2), openminds.internal.validator.mustBeListOfUniqueItems(electrodes)}
 
         % Enter the identifier used for this electrode array within the file it is stored in.
         internalIdentifier (1,:) string ...

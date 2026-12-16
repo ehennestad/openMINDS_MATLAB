@@ -87,7 +87,7 @@ classdef LearningResource < openminds.Node
 
         % Add all research product (versions) this learning resource are about. Note that the learning resource should supplement the usage of the research product (versions) with e.g., instructions on their usage or additional information.
         about (1,:) openminds.internal.mixedtype.learningresource.About ...
-            {mustBeMinLength(about, 1), mustBeListOfUniqueItems(about)} = openminds.internal.mixedtype.learningresource.About()
+            {openminds.internal.validator.mustBeMinLength(about, 1), openminds.internal.validator.mustBeListOfUniqueItems(about)} = openminds.internal.mixedtype.learningresource.About()
 
         % Enter the abstract or a short description of the creative work.
         abstract (1,:) string ...
@@ -95,11 +95,11 @@ classdef LearningResource < openminds.Node
 
         % Add all parties that contributed to this creative work as authors.
         author (1,:) openminds.internal.mixedtype.learningresource.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.learningresource.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.learningresource.Author()
 
         % Add all references this creative work cites.
         citedPublication (1,:) openminds.internal.mixedtype.learningresource.CitedPublication ...
-            {mustBeMinLength(citedPublication, 1), mustBeListOfUniqueItems(citedPublication)} = openminds.internal.mixedtype.learningresource.CitedPublication()
+            {openminds.internal.validator.mustBeMinLength(citedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(citedPublication)} = openminds.internal.mixedtype.learningresource.CitedPublication()
 
         % Enter the copyright information of this creative work.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -107,11 +107,11 @@ classdef LearningResource < openminds.Node
 
         % Enter the date on which this creative work was created, formatted as '2023-02-07'.
         creationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(creationDate), mustBeValidDate(creationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(creationDate), openminds.internal.validator.mustBeValidDate(creationDate)} = datetime.empty(1,0)
 
         % Add all parties that fulfill the role of a custodian for this creative work (e.g., a corresponding author). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the creative work.
         custodian (1,:) openminds.internal.mixedtype.learningresource.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.learningresource.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.learningresource.Custodian()
 
         % Add the globally unique and persistent digital identifier of this creative work.
         digitalIdentifier (1,:) openminds.core.digitalidentifier.DOI ...
@@ -119,7 +119,7 @@ classdef LearningResource < openminds.Node
 
         % Add all persons that edited this creative work.
         editor (1,:) openminds.core.actors.Person ...
-            {mustBeMinLength(editor, 1), mustBeListOfUniqueItems(editor)}
+            {openminds.internal.validator.mustBeMinLength(editor, 1), openminds.internal.validator.mustBeListOfUniqueItems(editor)}
 
         % Add the educational level that best summarizes the prerequisite of this learning resource.
         educationalLevel (1,:) openminds.controlledterms.EducationalLevel ...
@@ -127,11 +127,11 @@ classdef LearningResource < openminds.Node
 
         % Add all funding information of this creative work.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Add all relevant keywords to this creative work either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.learningresource.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.learningresource.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.learningresource.Keyword()
 
         % Enter a description for the expected learning outcomes of this learning resource.
         learningOutcome (1,:) string ...
@@ -143,7 +143,7 @@ classdef LearningResource < openminds.Node
 
         % Enter the date on which this creative work was last modified, formatted as '2023-02-07'.
         modificationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(modificationDate), mustBeValidDate(modificationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(modificationDate), openminds.internal.validator.mustBeValidDate(modificationDate)} = datetime.empty(1,0)
 
         % Enter the name (or title) of this creative work.
         name (1,:) string ...
@@ -159,7 +159,7 @@ classdef LearningResource < openminds.Node
 
         % Enter the date on which this creative work was published, formatted as '2023-02-07'.
         publicationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(publicationDate), mustBeValidDate(publicationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(publicationDate), openminds.internal.validator.mustBeValidDate(publicationDate)} = datetime.empty(1,0)
 
         % Add the party (private or commercial) that published this creative work.
         publisher (1,:) openminds.internal.mixedtype.learningresource.Publisher ...

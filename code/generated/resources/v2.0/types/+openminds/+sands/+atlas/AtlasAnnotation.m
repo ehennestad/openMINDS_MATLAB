@@ -56,11 +56,11 @@ classdef AtlasAnnotation < openminds.Node
 
         % Enter the preferred display color (HEX) for this atlas annotation.
         displayColor (1,:) string ...
-            {mustBeScalarOrEmpty(displayColor), mustMatchPattern(displayColor, '^#[0-9A-Fa-f]{6}$')}
+            {mustBeScalarOrEmpty(displayColor), openminds.internal.validator.mustMatchPattern(displayColor, '^#[0-9A-Fa-f]{6}$')}
 
         % Add one or several (source) files that inspired the definition of this atlas annotation.
         inspiredBy (1,:) openminds.core.data.File ...
-            {mustBeMinLength(inspiredBy, 1), mustBeListOfUniqueItems(inspiredBy)}
+            {openminds.internal.validator.mustBeMinLength(inspiredBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(inspiredBy)}
 
         % Enter the identifier used for this annotation within the file it is stored in.
         internalIdentifier (1,:) string ...
@@ -68,7 +68,7 @@ classdef AtlasAnnotation < openminds.Node
 
         % Add one or both sides of the body, bilateral organ or bilateral organ part that this atlas annotation is defined in.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Enter a lookup label for this atlas annotation that may help you to more easily find it again.
         lookupLabel (1,:) string ...

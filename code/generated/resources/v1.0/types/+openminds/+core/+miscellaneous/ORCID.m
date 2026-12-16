@@ -11,7 +11,7 @@ classdef ORCID < openminds.Node
     properties (SetObservable)
         % Enter the resolvable identifier (IRI) of the Open Researcher and Contributor ID, Inc.
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^https://orcid.org/[0-9]{4}-[0-9]{4}-[0-9]{4}-([0-9]{3}[A-Z]|[0-9]{4})$')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^https://orcid.org/[0-9]{4}-[0-9]{4}-[0-9]{4}-([0-9]{3}[A-Z]|[0-9]{4})$')}
     end
 
     properties (Access = protected)

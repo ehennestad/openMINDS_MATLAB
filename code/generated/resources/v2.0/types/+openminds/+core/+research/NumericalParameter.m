@@ -18,7 +18,7 @@ classdef NumericalParameter < openminds.Node
 
         % Add at least one quantitative value for this parameter.
         value (1,:) openminds.internal.mixedtype.numericalparameter.Value ...
-            {mustBeMinLength(value, 1)} = openminds.internal.mixedtype.numericalparameter.Value()
+            {openminds.internal.validator.mustBeMinLength(value, 1)} = openminds.internal.mixedtype.numericalparameter.Value()
     end
 
     properties (Access = protected)

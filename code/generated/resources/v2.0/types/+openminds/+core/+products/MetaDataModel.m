@@ -35,15 +35,15 @@ classdef MetaDataModel < openminds.Node
     properties (SetObservable)
         % Add one or several custodians (person or organization) that are responsible for this research product. Note that this custodian will be responsible for all attached research product versions.
         custodian (1,:) openminds.internal.mixedtype.metadatamodel.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.metadatamodel.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.metadatamodel.Custodian()
 
         % Enter a description (abstract) for this research product (max. 2000 characters, incl. spaces; no references). Note that this description should be fitting for all attached research product versions.
         description (1,:) string ...
-            {mustBeScalarOrEmpty(description), mustBeValidStringLength(description, 0, 2000)}
+            {mustBeScalarOrEmpty(description), openminds.internal.validator.mustBeValidStringLength(description, 0, 2000)}
 
         % Add one or several developers (person or organization) that contributed to the code implementation of this software.
         developer (1,:) openminds.internal.mixedtype.metadatamodel.Developer ...
-            {mustBeMinLength(developer, 1), mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.metadatamodel.Developer()
+            {openminds.internal.validator.mustBeMinLength(developer, 1), openminds.internal.validator.mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.metadatamodel.Developer()
 
         % Add the globally unique and persistent digital identifier of this research product. Note that this digital identifier will be used to reference all attached research product versions.
         digitalIdentifier (1,:) openminds.internal.mixedtype.metadatamodel.DigitalIdentifier ...
@@ -55,7 +55,7 @@ classdef MetaDataModel < openminds.Node
 
         % Add one or several versions of this (meta)data model.
         hasVersion (1,:) openminds.core.products.MetaDataModelVersion ...
-            {mustBeMinLength(hasVersion, 1), mustBeListOfUniqueItems(hasVersion)}
+            {openminds.internal.validator.mustBeMinLength(hasVersion, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasVersion)}
 
         % Add the uniform resource locator (URL) to the homepage of this research product.
         homepage (1,:) openminds.core.miscellaneous.URL ...
@@ -67,7 +67,7 @@ classdef MetaDataModel < openminds.Node
 
         % Enter a short name (alias) for this research product (max. 30 characters; no space).
         shortName (1,:) string ...
-            {mustBeScalarOrEmpty(shortName), mustBeValidStringLength(shortName, 0, 30)}
+            {mustBeScalarOrEmpty(shortName), openminds.internal.validator.mustBeValidStringLength(shortName, 0, 30)}
     end
 
     properties (Access = protected)

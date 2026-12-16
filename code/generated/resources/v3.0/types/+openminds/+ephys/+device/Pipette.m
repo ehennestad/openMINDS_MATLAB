@@ -72,7 +72,7 @@ classdef Pipette < openminds.Node
 
         % Add the manufacturer (private or industrial) that constructed this device.
         manufacturer (1,:) openminds.internal.mixedtype.pipette.Manufacturer ...
-            {mustBeMinLength(manufacturer, 1), mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.pipette.Manufacturer()
+            {openminds.internal.validator.mustBeMinLength(manufacturer, 1), openminds.internal.validator.mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.pipette.Manufacturer()
 
         % Add the material that the pipette is made of.
         material (1,:) openminds.internal.mixedtype.pipette.Material ...
@@ -84,7 +84,7 @@ classdef Pipette < openminds.Node
 
         % Add all parties that legally own this device.
         owner (1,:) openminds.internal.mixedtype.pipette.Owner ...
-            {mustBeMinLength(owner, 1), mustBeListOfUniqueItems(owner)} = openminds.internal.mixedtype.pipette.Owner()
+            {openminds.internal.validator.mustBeMinLength(owner, 1), openminds.internal.validator.mustBeListOfUniqueItems(owner)} = openminds.internal.mixedtype.pipette.Owner()
 
         % Enter the serial number of this device.
         serialNumber (1,:) string ...

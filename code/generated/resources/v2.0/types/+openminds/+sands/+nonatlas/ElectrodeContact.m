@@ -33,7 +33,7 @@ classdef ElectrodeContact < openminds.Node
 
         % Add one or several files in which the coordinate point and internal identifier of this electrode contact is defined in.
         definedIn (1,:) openminds.core.data.File ...
-            {mustBeMinLength(definedIn, 1), mustBeListOfUniqueItems(definedIn)}
+            {openminds.internal.validator.mustBeMinLength(definedIn, 1), openminds.internal.validator.mustBeListOfUniqueItems(definedIn)}
 
         % Enter the identifier used for this electrode contact within the file it is stored in.
         internalIdentifier (1,:) string ...
@@ -45,15 +45,15 @@ classdef ElectrodeContact < openminds.Node
 
         % Add one or several files in which the recordings from this electrode contact were stored.
         relatedRecording (1,:) openminds.internal.mixedtype.electrodecontact.RelatedRecording ...
-            {mustBeMinLength(relatedRecording, 1), mustBeListOfUniqueItems(relatedRecording)} = openminds.internal.mixedtype.electrodecontact.RelatedRecording()
+            {openminds.internal.validator.mustBeMinLength(relatedRecording, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedRecording)} = openminds.internal.mixedtype.electrodecontact.RelatedRecording()
 
         % Add one or several files in which the stimulations applied via this electrode contact were stored.
         relatedStimulation (1,:) openminds.internal.mixedtype.electrodecontact.RelatedStimulation ...
-            {mustBeMinLength(relatedStimulation, 1), mustBeListOfUniqueItems(relatedStimulation)} = openminds.internal.mixedtype.electrodecontact.RelatedStimulation()
+            {openminds.internal.validator.mustBeMinLength(relatedStimulation, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedStimulation)} = openminds.internal.mixedtype.electrodecontact.RelatedStimulation()
 
         % Add one or several image files in which the electrode contact is visualized in.
         visualizedIn (1,:) openminds.core.data.File ...
-            {mustBeMinLength(visualizedIn, 1), mustBeListOfUniqueItems(visualizedIn)}
+            {openminds.internal.validator.mustBeMinLength(visualizedIn, 1), openminds.internal.validator.mustBeListOfUniqueItems(visualizedIn)}
     end
 
     properties (Access = protected)

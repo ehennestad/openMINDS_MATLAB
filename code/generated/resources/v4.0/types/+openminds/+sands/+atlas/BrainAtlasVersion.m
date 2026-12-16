@@ -106,7 +106,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add all parties that contributed to this brain atlas version as authors. Note that these authors will overwrite the author list provided for the overarching brain atlas.
         author (1,:) openminds.internal.mixedtype.brainatlasversion.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.brainatlasversion.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.brainatlasversion.Author()
 
         % Add the specific common coordinate space in which this brain atlas version exists.
         coordinateSpace (1,:) openminds.sands.atlas.CommonCoordinateSpaceVersion ...
@@ -118,7 +118,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add all parties that fulfill the role of a custodian for the research product version (e.g., a research group leader or principle investigator). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the data, metadata, and/or code of the research product version.
         custodian (1,:) openminds.internal.mixedtype.brainatlasversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.brainatlasversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.brainatlasversion.Custodian()
 
         % Enter a description (or abstract) of this research product version. Note that this version specific description will overwrite the description for the overarching dataset.
         description (1,:) string ...
@@ -138,7 +138,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the specific parcellation terminology of this brain atlas version.
         hasTerminology (1,:) openminds.sands.atlas.ParcellationTerminologyVersion ...
@@ -154,7 +154,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add all brain atlas versions that can be used alternatively to this brain atlas version.
         isAlternativeVersionOf (1,:) openminds.sands.atlas.BrainAtlasVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the brain atlas version preceding this brain atlas version.
         isNewVersionOf (1,:) openminds.sands.atlas.BrainAtlasVersion ...
@@ -162,7 +162,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.brainatlasversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.brainatlasversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.brainatlasversion.Keyword()
 
         % Add the license of this brain atlas version.
         license (1,:) openminds.core.data.License ...
@@ -178,15 +178,15 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add any other contributions to this research product version that are not covered under 'author'/'developer' or 'custodian'.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add all further publications besides the full documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version).
         relatedPublication (1,:) openminds.internal.mixedtype.brainatlasversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.brainatlasversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.brainatlasversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -198,7 +198,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Enter all channels through which a user can receive support for handling this research product version.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add the type of this brain atlas version.
         type (1,:) openminds.controlledterms.AtlasType ...
@@ -206,7 +206,7 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
 
         % Add the specimen that was used for the creation of this brain atlas version.
         usedSpecimen (1,:) openminds.internal.mixedtype.brainatlasversion.UsedSpecimen ...
-            {mustBeMinLength(usedSpecimen, 1), mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.brainatlasversion.UsedSpecimen()
+            {openminds.internal.validator.mustBeMinLength(usedSpecimen, 1), openminds.internal.validator.mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.brainatlasversion.UsedSpecimen()
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

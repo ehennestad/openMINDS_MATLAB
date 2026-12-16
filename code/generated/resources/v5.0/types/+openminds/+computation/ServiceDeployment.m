@@ -32,7 +32,7 @@ classdef ServiceDeployment < openminds.Node
     properties (SetObservable)
         % Add the software version and any other relevant research product version that was deployed.
         dependsOn (1,:) openminds.internal.mixedtype.servicedeployment.DependsOn ...
-            {mustBeMinLength(dependsOn, 1), mustBeListOfUniqueItems(dependsOn)} = openminds.internal.mixedtype.servicedeployment.DependsOn()
+            {openminds.internal.validator.mustBeMinLength(dependsOn, 1), openminds.internal.validator.mustBeListOfUniqueItems(dependsOn)} = openminds.internal.mixedtype.servicedeployment.DependsOn()
 
         % Enter the type of deployment environment, for example, 'production' or 'integration'.
         deploymentType (1,:) openminds.controlledterms.DeploymentEnvironmentType ...
@@ -40,7 +40,7 @@ classdef ServiceDeployment < openminds.Node
 
         % Enter the date and time at which this deployment ended, formatted according to ISO-8601.
         endTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
 
         % Enter a label for this service deployment.
         name (1,:) string ...
@@ -48,7 +48,7 @@ classdef ServiceDeployment < openminds.Node
 
         % Add the interfaces that have been deployed.
         provides (1,:) openminds.computation.DeployedInterface ...
-            {mustBeMinLength(provides, 1), mustBeListOfUniqueItems(provides)}
+            {openminds.internal.validator.mustBeMinLength(provides, 1), openminds.internal.validator.mustBeListOfUniqueItems(provides)}
 
         % Add the service that has been deployed.
         service (1,:) openminds.core.products.Service ...
@@ -56,11 +56,11 @@ classdef ServiceDeployment < openminds.Node
 
         % Enter the date and time at which this deployment was started, formatted according to ISO-8601.
         startTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
 
         % Add the deployed interfaces and any other relevant research product versions that are used by this deployment.
         uses (1,:) openminds.internal.mixedtype.servicedeployment.Uses ...
-            {mustBeMinLength(uses, 1), mustBeListOfUniqueItems(uses)} = openminds.internal.mixedtype.servicedeployment.Uses()
+            {openminds.internal.validator.mustBeMinLength(uses, 1), openminds.internal.validator.mustBeListOfUniqueItems(uses)} = openminds.internal.mixedtype.servicedeployment.Uses()
     end
 
     properties (Access = protected)

@@ -14,7 +14,7 @@ classdef Dependency < openminds.Node
     properties (SetObservable)
         % Add the impacts that failure of this dependency would have.
         failureImpact (1,:) openminds.controlledterms.DependencyImpact ...
-            {mustBeMinLength(failureImpact, 1), mustBeListOfUniqueItems(failureImpact)}
+            {openminds.internal.validator.mustBeMinLength(failureImpact, 1), openminds.internal.validator.mustBeListOfUniqueItems(failureImpact)}
 
         % Enter the resource that fulfils this dependency.
         fulfilledBy (1,:) openminds.internal.mixedtype.dependency.FulfilledBy ...

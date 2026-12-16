@@ -23,7 +23,7 @@ classdef Organization < openminds.Node
     properties (SetObservable)
         % Add one or several globally unique and persistent digital identifier for this organization.
         digitalIdentifier (1,:) openminds.internal.mixedtype.organization.DigitalIdentifier ...
-            {mustBeMinLength(digitalIdentifier, 1), mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.organization.DigitalIdentifier()
+            {openminds.internal.validator.mustBeMinLength(digitalIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.organization.DigitalIdentifier()
 
         % Enter the full name of the organization.
         fullName (1,:) string ...

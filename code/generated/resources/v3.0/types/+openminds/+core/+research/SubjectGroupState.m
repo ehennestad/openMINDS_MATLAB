@@ -49,11 +49,11 @@ classdef SubjectGroupState < openminds.Node
 
         % Add the age category of the subject in this state.
         ageCategory (1,:) openminds.controlledterms.AgeCategory ...
-            {mustBeMinLength(ageCategory, 1), mustBeListOfUniqueItems(ageCategory)}
+            {openminds.internal.validator.mustBeMinLength(ageCategory, 1), openminds.internal.validator.mustBeListOfUniqueItems(ageCategory)}
 
         % Add all attributes that can be ascribed to this subject group state.
         attribute (1,:) openminds.controlledterms.SubjectAttribute ...
-            {mustBeMinLength(attribute, 1), mustBeListOfUniqueItems(attribute)}
+            {openminds.internal.validator.mustBeMinLength(attribute, 1), openminds.internal.validator.mustBeListOfUniqueItems(attribute)}
 
         % Add the previous subject group state.
         descendedFrom (1,:) openminds.core.research.SubjectGroupState ...
@@ -61,7 +61,7 @@ classdef SubjectGroupState < openminds.Node
 
         % Add all preferred types of handedness of the subject group in this state.
         handedness (1,:) openminds.controlledterms.Handedness ...
-            {mustBeMinLength(handedness, 1), mustBeListOfUniqueItems(handedness)}
+            {openminds.internal.validator.mustBeMinLength(handedness, 1), openminds.internal.validator.mustBeListOfUniqueItems(handedness)}
 
         % Enter the identifier (or label) of this specimen (set) state that is used within the corresponding data files to identify this specimen (set) state.
         internalIdentifier (1,:) string ...
@@ -73,7 +73,7 @@ classdef SubjectGroupState < openminds.Node
 
         % Add all (human) diseases and/or conditions that the specimen (set) in this state has and/or is a model for.
         pathology (1,:) openminds.internal.mixedtype.subjectgroupstate.Pathology ...
-            {mustBeMinLength(pathology, 1), mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.subjectgroupstate.Pathology()
+            {openminds.internal.validator.mustBeMinLength(pathology, 1), openminds.internal.validator.mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.subjectgroupstate.Pathology()
 
         % If there is a temporal relation between the states of a specimen (set), enter the relative time that has passed between this and the preceding specimen (set) state referenced under 'descendedFrom'.
         relativeTimeIndication (1,:) openminds.internal.mixedtype.subjectgroupstate.RelativeTimeIndication ...

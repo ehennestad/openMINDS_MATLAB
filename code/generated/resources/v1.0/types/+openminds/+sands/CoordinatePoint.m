@@ -18,7 +18,7 @@ classdef CoordinatePoint < openminds.Node
 
         % Add two or three coordinates (2D: [x, y] or 3D: [x, y, z]) that define the exact location of this point in the stated space.
         coordinates (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(coordinates, 2), mustBeMaxLength(coordinates, 3)}
+            {openminds.internal.validator.mustBeMinLength(coordinates, 2), openminds.internal.validator.mustBeMaxLength(coordinates, 3)}
     end
 
     properties (Access = protected)

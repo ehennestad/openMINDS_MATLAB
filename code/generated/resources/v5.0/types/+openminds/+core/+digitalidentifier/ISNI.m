@@ -11,7 +11,7 @@ classdef ISNI < openminds.Node
     properties (SetObservable)
         % Enter the identifier for legal entities provided by the International Standard Name Identifier Assignment Agency ('International Standard Name Identifier'; ISNI) as an internationalized resource identifier (IRI) following the defined pattern (i.e., 'https://isni.org/' + ISNI).
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^https?://(www.)?isni.org/(isni/)?\d{15}[\dX]$)')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^https?://(www.)?isni.org/(isni/)?\d{15}[\dX]$)')}
     end
 
     properties (Access = protected)

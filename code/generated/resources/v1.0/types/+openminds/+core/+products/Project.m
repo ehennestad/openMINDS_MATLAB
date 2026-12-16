@@ -26,7 +26,7 @@ classdef Project < openminds.Node
     properties (SetObservable)
         % Add one or several project coordinators (person or organization).
         coordinator (1,:) openminds.internal.mixedtype.project.Coordinator ...
-            {mustBeMinLength(coordinator, 1), mustBeListOfUniqueItems(coordinator)} = openminds.internal.mixedtype.project.Coordinator()
+            {openminds.internal.validator.mustBeMinLength(coordinator, 1), openminds.internal.validator.mustBeListOfUniqueItems(coordinator)} = openminds.internal.mixedtype.project.Coordinator()
 
         % Enter a description of this project.
         description (1,:) string ...
@@ -38,7 +38,7 @@ classdef Project < openminds.Node
 
         % Add all research products or research product versions that are part of this project.
         hasResearchProducts (1,:) openminds.internal.mixedtype.project.HasResearchProducts ...
-            {mustBeMinLength(hasResearchProducts, 2), mustBeListOfUniqueItems(hasResearchProducts)} = openminds.internal.mixedtype.project.HasResearchProducts()
+            {openminds.internal.validator.mustBeMinLength(hasResearchProducts, 2), openminds.internal.validator.mustBeListOfUniqueItems(hasResearchProducts)} = openminds.internal.mixedtype.project.HasResearchProducts()
 
         % Add the uniform resource locator (URL) to the homepage of this project.
         homepage (1,:) openminds.core.miscellaneous.URL ...

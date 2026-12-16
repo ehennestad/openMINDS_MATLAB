@@ -32,7 +32,7 @@ classdef License < openminds.Node
 
         % Enter one or several webpages related to this license (e.g. homepage).
         webpage (1,:) string ...
-            {mustBeMinLength(webpage, 1), mustBeListOfUniqueItems(webpage)}
+            {openminds.internal.validator.mustBeMinLength(webpage, 1), openminds.internal.validator.mustBeListOfUniqueItems(webpage)}
     end
 
     properties (Access = protected)

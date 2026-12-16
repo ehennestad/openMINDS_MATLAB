@@ -36,7 +36,7 @@ classdef Recording < openminds.Node
 
         % Enter all channels used for this recording.
         channel (1,:) openminds.ephys.entity.Channel ...
-            {mustBeMinLength(channel, 1), mustBeListOfUniqueItems(channel)}
+            {openminds.internal.validator.mustBeMinLength(channel, 1), openminds.internal.validator.mustBeListOfUniqueItems(channel)}
 
         % Add the location of the file or file bundle in which the recorded data is stored.
         dataLocation (1,:) openminds.internal.mixedtype.recording.DataLocation ...

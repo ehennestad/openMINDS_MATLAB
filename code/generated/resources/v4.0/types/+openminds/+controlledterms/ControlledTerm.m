@@ -30,7 +30,7 @@ classdef (Abstract) ControlledTerm < openminds.base.ControlledTerm
 
         % Enter one or several synonyms (including abbreviations) for this controlled term.
         synonym (1,:) string ...
-            {mustBeMinLength(synonym, 1), mustBeListOfUniqueItems(synonym)}
+            {openminds.internal.validator.mustBeMinLength(synonym, 1), openminds.internal.validator.mustBeListOfUniqueItems(synonym)}
     end
 
     methods

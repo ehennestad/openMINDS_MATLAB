@@ -383,7 +383,7 @@ classdef (Abstract) MixedTypeSet < matlab.mixin.indexing.RedefinesParen & ...
                 elseif isa(value, 'openminds.internal.MixedTypeReference')
                     instances{i} = value;
                 else
-                    mustBeOneOf(value, obj.ALLOWED_TYPES)
+                    openminds.internal.validator.mustBeOneOf(value, obj.ALLOWED_TYPES)
                     instances{i} = value;
                 end
             end
@@ -413,7 +413,7 @@ classdef (Abstract) MixedTypeSet < matlab.mixin.indexing.RedefinesParen & ...
 
             if openminds.utility.isInstanceIRI(stringValue)
                 [typeEnum, ~] = openminds.utility.parseInstanceIRI(stringValue);
-                mustBeOneOf(typeEnum.ClassName, obj.ALLOWED_TYPES)
+                openminds.internal.validator.mustBeOneOf(typeEnum.ClassName, obj.ALLOWED_TYPES)
                 instance = obj.initializeFromIdentifier(stringValue);
             else
                 % Check if we can create a controlled instance from it
@@ -519,7 +519,7 @@ classdef (Abstract) MixedTypeSet < matlab.mixin.indexing.RedefinesParen & ...
             if openminds.utility.isInstanceIRI(identifier)
                 try
                     instance = openminds.instanceFromIRI(identifier);
-                    mustBeOneOf(instance, obj.ALLOWED_TYPES)
+                    openminds.internal.validator.mustBeOneOf(instance, obj.ALLOWED_TYPES)
                     return
                 catch cause
                     warning('openMINDS:MixedTypeSet:ControlledInstanceNotFound', ...

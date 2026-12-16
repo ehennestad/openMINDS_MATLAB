@@ -45,7 +45,7 @@ classdef Organization < openminds.Node
 
         % Enter any other known name or acronym of this organization.
         alternateName (1,:) string ...
-            {mustBeMinLength(alternateName, 1), mustBeListOfUniqueItems(alternateName)}
+            {openminds.internal.validator.mustBeMinLength(alternateName, 1), openminds.internal.validator.mustBeListOfUniqueItems(alternateName)}
 
         % Add the country where the organization was formed.
         countryOfFormation (1,:) openminds.controlledterms.SovereignState ...
@@ -53,11 +53,11 @@ classdef Organization < openminds.Node
 
         % Add all globally unique and persistent digital identifier of this organization.
         digitalIdentifier (1,:) openminds.internal.mixedtype.organization.DigitalIdentifier ...
-            {mustBeMinLength(digitalIdentifier, 1), mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.organization.DigitalIdentifier()
+            {openminds.internal.validator.mustBeMinLength(digitalIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.organization.DigitalIdentifier()
 
         % Add all parent organizations of this organization.
         hasParent (1,:) openminds.core.actors.Organization ...
-            {mustBeMinLength(hasParent, 1), mustBeListOfUniqueItems(hasParent)}
+            {openminds.internal.validator.mustBeMinLength(hasParent, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasParent)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this organization.
         homepage (1,:) string ...
@@ -73,7 +73,7 @@ classdef Organization < openminds.Node
 
         % Add all membership records (one per member) for this organization. Who is considered a qualified member is typically defined in the organization’s membership agreements.
         membership (1,:) openminds.core.miscellaneous.Membership ...
-            {mustBeMinLength(membership, 1), mustBeListOfUniqueItems(membership)}
+            {openminds.internal.validator.mustBeMinLength(membership, 1), openminds.internal.validator.mustBeListOfUniqueItems(membership)}
 
         % Enter the organization’s preferred name for use in international contexts.
         name (1,:) string ...

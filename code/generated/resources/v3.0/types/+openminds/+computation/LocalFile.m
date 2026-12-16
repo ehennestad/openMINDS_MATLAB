@@ -43,7 +43,7 @@ classdef LocalFile < openminds.Node
 
         % Add all data types that are specifically represented in this local file instance.
         dataType (1,:) openminds.controlledterms.DataType ...
-            {mustBeMinLength(dataType, 1), mustBeListOfUniqueItems(dataType)}
+            {openminds.internal.validator.mustBeMinLength(dataType, 1), openminds.internal.validator.mustBeListOfUniqueItems(dataType)}
 
         % Add the content type of this local file instance.
         format (1,:) openminds.core.data.ContentType ...

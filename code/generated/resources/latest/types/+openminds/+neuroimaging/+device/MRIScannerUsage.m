@@ -126,7 +126,7 @@ classdef MRIScannerUsage < openminds.Node
 
         % Add two diffusion encoding files: a b-value file specifying the diffusion weighting for each acquired volume and a b-vector file specifying the corresponding three-dimensional diffusion gradient directions. Ensure that both files are correctly ordered, that b-vectors are normalized, and that they are aligned with the image volumes.
         diffusionEncodingParameters (1,:) openminds.core.data.File ...
-            {mustBeMinLength(diffusionEncodingParameters, 2), mustBeMaxLength(diffusionEncodingParameters, 2)}
+            {openminds.internal.validator.mustBeMinLength(diffusionEncodingParameters, 2), openminds.internal.validator.mustBeMaxLength(diffusionEncodingParameters, 2)}
 
         % Enter the dwell time, defined as the time interval between successive data samples during signal readout, which determines the receiver bandwidth and frequency resolution. This value is typically set automatically by the sequence and can be retrieved from the sequence protocol or DICOM header.
         dwellTime (1,:) openminds.core.miscellaneous.QuantitativeValue ...
@@ -134,7 +134,7 @@ classdef MRIScannerUsage < openminds.Node
 
         % Enter the echo time (TE), defined as the interval between the center of the excitation pulse and the center of the measured echo, expressed in milliseconds. This value is specified in the sequence protocol and can be retrieved from the DICOM header.
         echoTime (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(echoTime, 1), mustBeListOfUniqueItems(echoTime)}
+            {openminds.internal.validator.mustBeMinLength(echoTime, 1), openminds.internal.validator.mustBeListOfUniqueItems(echoTime)}
 
         % Add the fat suppression technique used for this acquisition (for example, fat saturation, SPAIR, STIR, or Dixon); if no fat suppression was applied, leave this field null. This information is typically specified in the sequence protocol and can be retrieved from the DICOM header.
         fatSuppressionTechnique (1,:) openminds.controlledterms.MRIFatSuppressionTechnique ...
@@ -162,11 +162,11 @@ classdef MRIScannerUsage < openminds.Node
 
         % Enter the matrix size as the number of samples in the frequency and phase encoding directions for two-dimensional acquisitions (frequency × phase), or in the frequency, phase, and partition encoding directions for three-dimensional acquisitions (frequency × phase × partitions). This information is defined by the acquisition protocol and can be retrieved from the DICOM header.
         matrixSize (1,:) int64 ...
-            {mustBeMinLength(matrixSize, 2), mustBeMaxLength(matrixSize, 3)}
+            {openminds.internal.validator.mustBeMinLength(matrixSize, 2), openminds.internal.validator.mustBeMaxLength(matrixSize, 3)}
 
         % Add all files or file bundles containing additional information about the usage of this device.
         metadataLocation (1,:) openminds.internal.mixedtype.mriscannerusage.MetadataLocation ...
-            {mustBeMinLength(metadataLocation, 1), mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.mriscannerusage.MetadataLocation()
+            {openminds.internal.validator.mustBeMinLength(metadataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.mriscannerusage.MetadataLocation()
 
         % Enter the number of initial volumes automatically discarded by the scanner before saving data, typically to allow signal stabilization at the beginning of the acquisition. This value is defined by the acquisition protocol and can be retrieved from the DICOM header.
         numberOfDiscardedVolumes (1,:) int64 ...
@@ -186,7 +186,7 @@ classdef MRIScannerUsage < openminds.Node
 
         % Enter the phase encoding direction as a signed unit vector in the scanner or image coordinate system (for example, [±1, 0, 0], [0, ±1, 0], or [0, 0, ±1]), where the nonzero component indicates the encoding axis and the sign specifies the polarity of k-space traversal.
         phaseEncodingDirection (1,:) int64 ...
-            {mustBeMinLength(phaseEncodingDirection, 3), mustBeMaxLength(phaseEncodingDirection, 3)}
+            {openminds.internal.validator.mustBeMinLength(phaseEncodingDirection, 3), openminds.internal.validator.mustBeMaxLength(phaseEncodingDirection, 3)}
 
         % Enter the receiver bandwidth, defined as the range of frequencies sampled per pixel during signal acquisition, expressed in hertz per pixel. This value is specified in the sequence protocol and can be retrieved from the DICOM header.
         receiverBandwidth (1,:) openminds.core.miscellaneous.QuantitativeValue ...
@@ -198,7 +198,7 @@ classdef MRIScannerUsage < openminds.Node
 
         % Enter the slice plane orientation as a three-element unit normal vector [nx, ny, nz] in scanner coordinates, where each component is a dimensionless floating-point value between -1 and +1 and the vector has unit length (nx² + ny² + nz² = 1). For non-oblique acquisitions, the vector aligns with a principal axis (for example, [0, 0, 1]), and for oblique acquisitions, the components are fractional.
         sliceAngulation (1,:) double ...
-            {mustBeMinLength(sliceAngulation, 3), mustBeMaxLength(sliceAngulation, 3)}
+            {openminds.internal.validator.mustBeMinLength(sliceAngulation, 3), openminds.internal.validator.mustBeMaxLength(sliceAngulation, 3)}
 
         % Enter the slice gap, defined as the distance between adjacent slices, expressed in millimeters and excluding the slice thickness; if slice spacing is uniform, provide a single value, and if it varies across the volume, provide the corresponding range. This information is specified in the acquisition protocol and can be retrieved from the DICOM header.
         sliceGap (1,:) openminds.internal.mixedtype.mriscannerusage.SliceGap ...
@@ -234,7 +234,7 @@ classdef MRIScannerUsage < openminds.Node
 
         % Add all coils used for this acquisition, including built-in and external transmit, receive, and gradient-related coils, corresponding to the relevant DICOM coil attributes. Preferably provide structured coil descriptions; if unavailable, specify at least the device type.
         usedCoils (1,:) openminds.internal.mixedtype.mriscannerusage.UsedCoils ...
-            {mustBeMinLength(usedCoils, 2)} = openminds.internal.mixedtype.mriscannerusage.UsedCoils()
+            {openminds.internal.validator.mustBeMinLength(usedCoils, 2)} = openminds.internal.mixedtype.mriscannerusage.UsedCoils()
 
         % Add the state of the tissue sample or subject that this device was used on.
         usedSpecimen (1,:) openminds.internal.mixedtype.mriscannerusage.UsedSpecimen ...

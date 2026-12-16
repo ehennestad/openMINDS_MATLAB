@@ -14,7 +14,7 @@ classdef FilePathPattern < openminds.Node
     properties (SetObservable)
         % Add all grouping types that are defined by this file path pattern.
         groupingType (1,:) openminds.controlledterms.FileBundleGrouping ...
-            {mustBeMinLength(groupingType, 1), mustBeListOfUniqueItems(groupingType)}
+            {openminds.internal.validator.mustBeMinLength(groupingType, 1), openminds.internal.validator.mustBeListOfUniqueItems(groupingType)}
 
         % Enter the regular expression that defines this file path pattern. Note that it must have the same number of groups as stated under 'groupingType'.
         regex (1,:) string ...

@@ -11,7 +11,7 @@ classdef RightTriangle < openminds.Node
     properties (SetObservable)
         % Enter the lengths of the two perpendicular legs of this right triangle.
         perpendicularLegLengths (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(perpendicularLegLengths, 2), mustBeMaxLength(perpendicularLegLengths, 2)}
+            {openminds.internal.validator.mustBeMinLength(perpendicularLegLengths, 2), openminds.internal.validator.mustBeMaxLength(perpendicularLegLengths, 2)}
     end
 
     properties (Access = protected)

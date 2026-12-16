@@ -44,7 +44,7 @@ classdef GridVolume < openminds.Node
 
         % Enter the dimension of this grid volume.
         dimension (1,:) int64 ...
-            {mustBeMinLength(dimension, 3), mustBeMaxLength(dimension, 3)}
+            {openminds.internal.validator.mustBeMinLength(dimension, 3), openminds.internal.validator.mustBeMaxLength(dimension, 3)}
 
         % Enter a descriptive name of this grid volume preferably matching the filename.
         name (1,:) string ...
@@ -60,7 +60,7 @@ classdef GridVolume < openminds.Node
 
         % Enter the physical voxel size for this grid volume (in x,y,z order).
         voxelSize (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(voxelSize, 3), mustBeMaxLength(voxelSize, 3)}
+            {openminds.internal.validator.mustBeMinLength(voxelSize, 3), openminds.internal.validator.mustBeMaxLength(voxelSize, 3)}
     end
 
     properties (Access = protected)

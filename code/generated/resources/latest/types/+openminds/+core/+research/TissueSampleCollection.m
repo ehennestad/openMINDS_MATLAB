@@ -48,11 +48,11 @@ classdef TissueSampleCollection < openminds.Node
 
         % Add all anatomical entities that describe the anatomical location of this tissue sample collection.
         anatomicalLocation (1,:) openminds.internal.mixedtype.tissuesamplecollection.AnatomicalLocation ...
-            {mustBeMinLength(anatomicalLocation, 1), mustBeListOfUniqueItems(anatomicalLocation)} = openminds.internal.mixedtype.tissuesamplecollection.AnatomicalLocation()
+            {openminds.internal.validator.mustBeMinLength(anatomicalLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(anatomicalLocation)} = openminds.internal.mixedtype.tissuesamplecollection.AnatomicalLocation()
 
         % Add the biological sex of all specimen in this set.
         biologicalSex (1,:) openminds.controlledterms.BiologicalSex ...
-            {mustBeMinLength(biologicalSex, 1), mustBeListOfUniqueItems(biologicalSex)}
+            {openminds.internal.validator.mustBeMinLength(biologicalSex, 1), openminds.internal.validator.mustBeListOfUniqueItems(biologicalSex)}
 
         % Enter the identifier (or label) of this specimen set that is used within the corresponding data files to identify this specimen set.
         internalIdentifier (1,:) string ...
@@ -60,11 +60,11 @@ classdef TissueSampleCollection < openminds.Node
 
         % Add all tissue sample collections of which this tissue sample collection is a subcollection.
         isPartOf (1,:) openminds.core.research.TissueSampleCollection ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Add one or both sides of the body, bilateral organ or bilateral organ part that this tissue sample collection originates from.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Enter a lookup label for this specimen set that may help you to find this instance more easily.
         lookupLabel (1,:) string ...
@@ -76,19 +76,19 @@ classdef TissueSampleCollection < openminds.Node
 
         % Add the biogical origin of all tissue samples in this collection.
         origin (1,:) openminds.internal.mixedtype.tissuesamplecollection.Origin ...
-            {mustBeMinLength(origin, 1), mustBeListOfUniqueItems(origin)} = openminds.internal.mixedtype.tissuesamplecollection.Origin()
+            {openminds.internal.validator.mustBeMinLength(origin, 1), openminds.internal.validator.mustBeListOfUniqueItems(origin)} = openminds.internal.mixedtype.tissuesamplecollection.Origin()
 
         % Add the species and/or strain (a sub-type of a genetic variant of species) of all specimen in this set.
         species (1,:) openminds.internal.mixedtype.tissuesamplecollection.Species ...
-            {mustBeMinLength(species, 1), mustBeListOfUniqueItems(species)} = openminds.internal.mixedtype.tissuesamplecollection.Species()
+            {openminds.internal.validator.mustBeMinLength(species, 1), openminds.internal.validator.mustBeListOfUniqueItems(species)} = openminds.internal.mixedtype.tissuesamplecollection.Species()
 
         % Add all states in which this tissue sample collection was studied.
         studiedState (1,:) openminds.core.research.TissueSampleCollectionState ...
-            {mustBeMinLength(studiedState, 1), mustBeListOfUniqueItems(studiedState)}
+            {openminds.internal.validator.mustBeMinLength(studiedState, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedState)}
 
         % Add the type of all tissue samples in this collection.
         type (1,:) openminds.controlledterms.TissueSampleType ...
-            {mustBeMinLength(type, 1), mustBeListOfUniqueItems(type)}
+            {openminds.internal.validator.mustBeMinLength(type, 1), openminds.internal.validator.mustBeListOfUniqueItems(type)}
     end
 
     properties (Access = protected)

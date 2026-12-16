@@ -29,15 +29,15 @@ classdef Person < openminds.Node
     properties (SetObservable)
         % Enter all current and, if desired, past affiliations of this person.
         affiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(affiliation, 1), mustBeListOfUniqueItems(affiliation)}
+            {openminds.internal.validator.mustBeMinLength(affiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(affiliation)}
 
         % Enter any other known full name of this person.
         alternateName (1,:) string ...
-            {mustBeMinLength(alternateName, 1), mustBeListOfUniqueItems(alternateName)}
+            {openminds.internal.validator.mustBeMinLength(alternateName, 1), openminds.internal.validator.mustBeListOfUniqueItems(alternateName)}
 
         % Add the information about web service accounts held by this person.
         associatedAccount (1,:) openminds.core.actors.AccountInformation ...
-            {mustBeMinLength(associatedAccount, 1), mustBeListOfUniqueItems(associatedAccount)}
+            {openminds.internal.validator.mustBeMinLength(associatedAccount, 1), openminds.internal.validator.mustBeListOfUniqueItems(associatedAccount)}
 
         % Add the contact information of this person.
         contactInformation (1,:) openminds.core.actors.ContactInformation ...
@@ -45,7 +45,7 @@ classdef Person < openminds.Node
 
         % Add all globally unique and persistent digital identifier of this person.
         digitalIdentifier (1,:) openminds.core.digitalidentifier.ORCID ...
-            {mustBeMinLength(digitalIdentifier, 1), mustBeListOfUniqueItems(digitalIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(digitalIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(digitalIdentifier)}
 
         % Enter the family name of this person.
         familyName (1,:) string ...

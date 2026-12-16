@@ -38,7 +38,7 @@ classdef Service < openminds.Node
     properties (SetObservable)
         % Add all contributions to this service.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Enter a description (or abstract) of this service.
         description (1,:) string ...
@@ -58,15 +58,15 @@ classdef Service < openminds.Node
 
         % Add all relevant keywords to this service, either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.service.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.service.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.service.Keyword()
 
         % Add all further publications besides the full documentation that provide the original context for the production of this service (e.g., an original research article describing the service).
         relatedPublication (1,:) openminds.internal.mixedtype.service.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.service.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.service.RelatedPublication()
 
         % Add the scope of this service, i.e., what analysis methods does it perform, what kinds of experimental data is it intended for.
         scope (1,:) openminds.internal.mixedtype.service.Scope ...
-            {mustBeMinLength(scope, 1), mustBeListOfUniqueItems(scope)} = openminds.internal.mixedtype.service.Scope()
+            {openminds.internal.validator.mustBeMinLength(scope, 1), openminds.internal.validator.mustBeListOfUniqueItems(scope)} = openminds.internal.mixedtype.service.Scope()
 
         % Enter a short name (or alias) for this service that could be used as a shortened display title.
         shortName (1,:) string ...
@@ -74,7 +74,7 @@ classdef Service < openminds.Node
 
         % Enter all channels through which a user can receive support for using this service.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
     end
 
     properties (Access = protected)

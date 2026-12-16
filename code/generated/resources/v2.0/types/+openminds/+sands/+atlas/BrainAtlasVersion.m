@@ -71,7 +71,7 @@ classdef BrainAtlasVersion < openminds.Node
 
         % Add one or several alternative versions to this brain atlas version.
         isAlternativeVersionOf (1,:) openminds.sands.atlas.BrainAtlasVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the earlier version of this brain atlas version.
         isNewVersionOf (1,:) openminds.sands.atlas.BrainAtlasVersion ...
@@ -83,7 +83,7 @@ classdef BrainAtlasVersion < openminds.Node
 
         % Enter the date of first publication of this brain atlas version.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Enter a descriptive short name for this brain atlas version.
         shortName (1,:) string ...

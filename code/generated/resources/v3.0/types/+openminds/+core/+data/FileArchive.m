@@ -25,7 +25,7 @@ classdef FileArchive < openminds.Node
 
         % Add the data that were ingested and modified to create this file archive.
         sourceData (1,:) openminds.core.data.File ...
-            {mustBeMinLength(sourceData, 1), mustBeListOfUniqueItems(sourceData)}
+            {openminds.internal.validator.mustBeMinLength(sourceData, 1), openminds.internal.validator.mustBeListOfUniqueItems(sourceData)}
     end
 
     properties (Access = protected)

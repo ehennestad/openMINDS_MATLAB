@@ -39,7 +39,7 @@ classdef FileBundle < openminds.Node
 
         % Add all entities that played a role in the production of this file bundle (must be true for all grouped files).
         descendedFrom (1,:) openminds.internal.mixedtype.filebundle.DescendedFrom ...
-            {mustBeMinLength(descendedFrom, 1), mustBeListOfUniqueItems(descendedFrom)} = openminds.internal.mixedtype.filebundle.DescendedFrom()
+            {openminds.internal.validator.mustBeMinLength(descendedFrom, 1), openminds.internal.validator.mustBeListOfUniqueItems(descendedFrom)} = openminds.internal.mixedtype.filebundle.DescendedFrom()
 
         % If file instances within this bundle are organized and formatted according to a formal data structure use the appropriate contentType. Leave blank otherwise.
         format (1,:) openminds.core.data.ContentType ...

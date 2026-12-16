@@ -27,7 +27,7 @@ classdef ChemicalMixture < openminds.Node
 
         % Enter all components, including other mixtures, that are part of this chemical mixture.
         hasPart (1,:) openminds.chemicals.AmountOfChemical ...
-            {mustBeMinLength(hasPart, 2), mustBeListOfUniqueItems(hasPart)}
+            {openminds.internal.validator.mustBeMinLength(hasPart, 2), openminds.internal.validator.mustBeListOfUniqueItems(hasPart)}
 
         % Enter the name of this chemical mixture.
         name (1,:) string ...

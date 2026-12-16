@@ -48,11 +48,11 @@ classdef CommonCoordinateSpace < openminds.Node
 
         % Enter the origin of this common coordinate space (central point where axes intersect; 2D: [x, y] or 3D:[x, y, z]).
         axesOrigin (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(axesOrigin, 2), mustBeMaxLength(axesOrigin, 3), mustBeListOfUniqueItems(axesOrigin)}
+            {openminds.internal.validator.mustBeMinLength(axesOrigin, 2), openminds.internal.validator.mustBeMaxLength(axesOrigin, 3), openminds.internal.validator.mustBeListOfUniqueItems(axesOrigin)}
 
         % Add one or several image files used as visual representation of this common coordinate space.
         defaultImage (1,:) openminds.core.data.File ...
-            {mustBeMinLength(defaultImage, 1), mustBeListOfUniqueItems(defaultImage)}
+            {openminds.internal.validator.mustBeMinLength(defaultImage, 1), openminds.internal.validator.mustBeListOfUniqueItems(defaultImage)}
 
         % Add the globally unique and persistent digital identifier of this common coordinate space.
         digitalIdentifier (1,:) openminds.core.miscellaneous.DOI ...
@@ -80,7 +80,7 @@ classdef CommonCoordinateSpace < openminds.Node
 
         % Enter the date of first publication of this common coordinate space.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Enter a descriptive short name for this common coordinate space.
         shortName (1,:) string ...

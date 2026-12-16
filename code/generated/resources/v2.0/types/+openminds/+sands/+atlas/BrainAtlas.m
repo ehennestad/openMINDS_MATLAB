@@ -41,7 +41,7 @@ classdef BrainAtlas < openminds.Node
 
         % Add one or several brain atlas versions that belong to this brain atlas.
         hasVersion (1,:) openminds.sands.atlas.BrainAtlasVersion ...
-            {mustBeMinLength(hasVersion, 1), mustBeListOfUniqueItems(hasVersion)}
+            {openminds.internal.validator.mustBeMinLength(hasVersion, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasVersion)}
 
         % Add the uniform resource locator (URL) to the homepage of this brain atlas.
         homepage (1,:) openminds.core.miscellaneous.URL ...

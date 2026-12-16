@@ -46,7 +46,7 @@ classdef File < openminds.Node
 
         % Add all data types that are specifically represented in this file instance.
         dataType (1,:) openminds.controlledterms.DataType ...
-            {mustBeMinLength(dataType, 1), mustBeListOfUniqueItems(dataType)}
+            {openminds.internal.validator.mustBeMinLength(dataType, 1), openminds.internal.validator.mustBeListOfUniqueItems(dataType)}
 
         % Add the overarching repository to which this file instance belongs.
         fileRepository (1,:) openminds.core.data.FileRepository ...
@@ -58,11 +58,11 @@ classdef File < openminds.Node
 
         % Add all hashes that were generated for this file instance.
         hash (1,:) openminds.core.data.Hash ...
-            {mustBeMinLength(hash, 1), mustBeListOfUniqueItems(hash)}
+            {openminds.internal.validator.mustBeMinLength(hash, 1), openminds.internal.validator.mustBeListOfUniqueItems(hash)}
 
         % Add all file bundles in which this file instance is grouped into.
         isPartOf (1,:) openminds.core.data.FileBundle ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Enter the name of this file instance.
         name (1,:) string ...

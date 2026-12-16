@@ -39,7 +39,7 @@ classdef SubjectGroup < openminds.Node
 
         % Add the biological sex of all specimen in this set.
         biologicalSex (1,:) openminds.controlledterms.BiologicalSex ...
-            {mustBeMinLength(biologicalSex, 1), mustBeListOfUniqueItems(biologicalSex)}
+            {openminds.internal.validator.mustBeMinLength(biologicalSex, 1), openminds.internal.validator.mustBeListOfUniqueItems(biologicalSex)}
 
         % Enter the identifier of this specimen set that is used within the corresponding data.
         internalIdentifier (1,:) string ...
@@ -51,7 +51,7 @@ classdef SubjectGroup < openminds.Node
 
         % Add the phenotype of all specimen in this set.
         phenotype (1,:) openminds.controlledterms.Phenotype ...
-            {mustBeMinLength(phenotype, 1), mustBeListOfUniqueItems(phenotype)}
+            {openminds.internal.validator.mustBeMinLength(phenotype, 1), openminds.internal.validator.mustBeListOfUniqueItems(phenotype)}
 
         % Enter the number of specimen that belong to this set.
         quantity (1,:) int64 ...
@@ -59,15 +59,15 @@ classdef SubjectGroup < openminds.Node
 
         % Add the species of all specimen in this set.
         species (1,:) openminds.controlledterms.Species ...
-            {mustBeMinLength(species, 1), mustBeListOfUniqueItems(species)}
+            {openminds.internal.validator.mustBeMinLength(species, 1), openminds.internal.validator.mustBeListOfUniqueItems(species)}
 
         % Add the strain of all specimen in this set.
         strain (1,:) openminds.controlledterms.Strain ...
-            {mustBeMinLength(strain, 1), mustBeListOfUniqueItems(strain)}
+            {openminds.internal.validator.mustBeMinLength(strain, 1), openminds.internal.validator.mustBeListOfUniqueItems(strain)}
 
         % Add all states in which this subject group was studied.
         studiedState (1,:) openminds.core.research.SubjectGroupState ...
-            {mustBeMinLength(studiedState, 1), mustBeListOfUniqueItems(studiedState)}
+            {openminds.internal.validator.mustBeMinLength(studiedState, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedState)}
     end
 
     properties (Access = protected)

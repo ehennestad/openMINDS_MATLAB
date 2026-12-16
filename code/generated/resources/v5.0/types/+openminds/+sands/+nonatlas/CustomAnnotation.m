@@ -54,7 +54,7 @@ classdef CustomAnnotation < openminds.Node
 
         % Add all (source) files that inspired the definition of this annotation.
         inspiredBy (1,:) openminds.core.data.File ...
-            {mustBeMinLength(inspiredBy, 1), mustBeListOfUniqueItems(inspiredBy)}
+            {openminds.internal.validator.mustBeMinLength(inspiredBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(inspiredBy)}
 
         % Enter the identifier (or label) of this annotation that is used within the corresponding data files to identify this annotation.
         internalIdentifier (1,:) string ...
@@ -62,7 +62,7 @@ classdef CustomAnnotation < openminds.Node
 
         % Add one or both sides of the body, bilateral organ or bilateral organ part that this annotation is defined in.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Add the preferred viewer specification to visualize this annotation.
         preferredVisualization (1,:) openminds.sands.miscellaneous.ViewerSpecification ...

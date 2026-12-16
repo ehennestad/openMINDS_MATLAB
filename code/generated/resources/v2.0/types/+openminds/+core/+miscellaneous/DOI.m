@@ -11,7 +11,7 @@ classdef DOI < openminds.Node
     properties (SetObservable)
         % Enter the resolvable identifier (IRI) of the International Digital Object Identifier Foundation.
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^https://doi.org/10.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^https://doi.org/10.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+')}
     end
 
     properties (Access = protected)

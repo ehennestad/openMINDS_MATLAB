@@ -43,7 +43,7 @@ classdef ParcellationEntity < openminds.Node
 
         % Add one or several parcellation terminologies to which this parcellation entity belongs.
         isPartOf (1,:) openminds.sands.atlas.ParcellationTerminology ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Enter the name for this parcellation entity.
         name (1,:) string ...
@@ -59,7 +59,7 @@ classdef ParcellationEntity < openminds.Node
 
         % Add one or several relations of this parcellation entity to parcellation entities of other parcellation terminologies.
         relationAssessment (1,:) openminds.internal.mixedtype.parcellationentity.RelationAssessment ...
-            {mustBeMinLength(relationAssessment, 1), mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.parcellationentity.RelationAssessment()
+            {openminds.internal.validator.mustBeMinLength(relationAssessment, 1), openminds.internal.validator.mustBeListOfUniqueItems(relationAssessment)} = openminds.internal.mixedtype.parcellationentity.RelationAssessment()
 
         % Enter the version identifier of this parcellation entity.
         versionIdentifier (1,:) string ...

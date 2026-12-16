@@ -46,15 +46,15 @@ classdef TissueSampleCollectionState < openminds.Node
 
         % Add all technical and/or behavioral protocols associated with this specimen state.
         associatedProtocol (1,:) openminds.internal.mixedtype.tissuesamplecollectionstate.AssociatedProtocol ...
-            {mustBeMinLength(associatedProtocol, 1), mustBeListOfUniqueItems(associatedProtocol)} = openminds.internal.mixedtype.tissuesamplecollectionstate.AssociatedProtocol()
+            {openminds.internal.validator.mustBeMinLength(associatedProtocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(associatedProtocol)} = openminds.internal.mixedtype.tissuesamplecollectionstate.AssociatedProtocol()
 
         % Add all attributes that can be ascribed to this tissue sample collection state.
         attribute (1,:) openminds.controlledterms.TissueSampleAttribute ...
-            {mustBeMinLength(attribute, 1), mustBeListOfUniqueItems(attribute)}
+            {openminds.internal.validator.mustBeMinLength(attribute, 1), openminds.internal.validator.mustBeListOfUniqueItems(attribute)}
 
         % Add all specimen states used to produce or obtain this tissue sample collection state.
         descendedFrom (1,:) openminds.internal.mixedtype.tissuesamplecollectionstate.DescendedFrom ...
-            {mustBeMinLength(descendedFrom, 1), mustBeListOfUniqueItems(descendedFrom)} = openminds.internal.mixedtype.tissuesamplecollectionstate.DescendedFrom()
+            {openminds.internal.validator.mustBeMinLength(descendedFrom, 1), openminds.internal.validator.mustBeListOfUniqueItems(descendedFrom)} = openminds.internal.mixedtype.tissuesamplecollectionstate.DescendedFrom()
 
         % Enter the identifier (or label) of this specimen (set) state that is used within the corresponding data files to identify this specimen (set) state.
         internalIdentifier (1,:) string ...
@@ -66,7 +66,7 @@ classdef TissueSampleCollectionState < openminds.Node
 
         % Add all (human) diseases and/or conditions that the specimen (set) in this state has and/or is a model for.
         pathology (1,:) openminds.internal.mixedtype.tissuesamplecollectionstate.Pathology ...
-            {mustBeMinLength(pathology, 1), mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.tissuesamplecollectionstate.Pathology()
+            {openminds.internal.validator.mustBeMinLength(pathology, 1), openminds.internal.validator.mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.tissuesamplecollectionstate.Pathology()
 
         % If there is a temporal relation between the states of a specimen (set), enter the relative time that has passed between this and the preceding specimen (set) state referenced under 'descendedFrom'.
         relativeTimeIndication (1,:) openminds.internal.mixedtype.tissuesamplecollectionstate.RelativeTimeIndication ...

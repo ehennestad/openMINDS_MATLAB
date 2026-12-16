@@ -26,11 +26,11 @@ classdef Organization < openminds.Node
     properties (SetObservable)
         % Enter all current and, if necessary, past affiliations of this organization.
         affiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(affiliation, 1), mustBeListOfUniqueItems(affiliation)}
+            {openminds.internal.validator.mustBeMinLength(affiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(affiliation)}
 
         % Add all globally unique and persistent digital identifier of this organization.
         digitalIdentifier (1,:) openminds.internal.mixedtype.organization.DigitalIdentifier ...
-            {mustBeMinLength(digitalIdentifier, 1), mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.organization.DigitalIdentifier()
+            {openminds.internal.validator.mustBeMinLength(digitalIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(digitalIdentifier)} = openminds.internal.mixedtype.organization.DigitalIdentifier()
 
         % Enter the full name of this organization.
         fullName (1,:) string ...
@@ -38,7 +38,7 @@ classdef Organization < openminds.Node
 
         % Add all parent organizations of this organization.
         hasParent (1,:) openminds.core.actors.Organization ...
-            {mustBeMinLength(hasParent, 1), mustBeListOfUniqueItems(hasParent)}
+            {openminds.internal.validator.mustBeMinLength(hasParent, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasParent)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this organization.
         homepage (1,:) string ...
