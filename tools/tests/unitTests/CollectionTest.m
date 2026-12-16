@@ -45,7 +45,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(first);
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             testCase.verifyTrue(collection.hasNode(first))
             testCase.verifyTrue(collection.hasNode(second))
         end
@@ -68,7 +68,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(filePath);
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             contentTypes = collection.list("ContentType");
             testCase.assertNumElements(contentTypes, 2)
             testCase.verifySameHandle(contentTypes(1).isBasedOn, contentTypes(2))
@@ -90,7 +90,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(filePath);
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             contentTypes = collection.list("ContentType");
             testCase.assertNumElements(contentTypes, 2)
             testCase.verifySameHandle(contentTypes(1).isBasedOn, contentTypes(2))
@@ -108,7 +108,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(filePath);
 
-            testCase.verifyEqual(length(collection), 1)
+            testCase.verifyEqual(collection.NumNodes, 1)
             contentType = collection.list("ContentType");
             testCase.assertNumElements(contentType, 1)
             testCase.verifySameHandle(contentType.isBasedOn, contentType)
@@ -127,7 +127,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(first);
 
-            testCase.verifyEqual(length(collection), 3)
+            testCase.verifyEqual(collection.NumNodes, 3)
             testCase.verifyTrue(collection.hasNode(first))
             testCase.verifyTrue(collection.hasNode(second))
             testCase.verifyTrue(collection.hasNode(third))
@@ -141,7 +141,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(node);
 
-            testCase.verifyEqual(length(collection), 1)
+            testCase.verifyEqual(collection.NumNodes, 1)
             testCase.verifyTrue(collection.hasNode(node))
         end
 
@@ -156,7 +156,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(organization);
 
-            testCase.verifyEqual(length(collection), 1)
+            testCase.verifyEqual(collection.NumNodes, 1)
             testCase.verifyTrue(collection.hasNode(organization))
         end
 
@@ -175,7 +175,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection.updateLinks()
 
-            testCase.verifyEqual(length(collection), 3)
+            testCase.verifyEqual(collection.NumNodes, 3)
             testCase.verifyTrue(collection.hasNode(third))
         end
 
@@ -217,7 +217,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             second.id = validIdentifier;
             collection.add(first)
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             testCase.verifyTrue(collection.hasNode(first))
             testCase.verifyTrue(collection.hasNode(second))
         end
@@ -237,7 +237,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(parent);
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             testCase.verifyTrue(startsWith(parent.id, "_:"))
             testCase.verifyTrue(startsWith(child.id, "_:"))
             testCase.verifyNotEqual(parent.id, child.id)
@@ -255,7 +255,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(named, unnamed);
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             testCase.verifyEqual(named.id, "_:000001")
             testCase.verifyEqual(unnamed.id, "_:000002")
         end
@@ -273,7 +273,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(parent);
 
-            testCase.verifyEqual(length(collection), 2)
+            testCase.verifyEqual(collection.NumNodes, 2)
             testCase.verifyEqual(parent.id, "_:000001")
             testCase.verifyEqual(child.id, "_:000002")
         end
@@ -307,7 +307,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(datasetVersion);
 
-            testCase.verifyEqual(length(collection), 1)
+            testCase.verifyEqual(collection.NumNodes, 1)
             testCase.verifyWarningFree(@() collection.save(fullfile(pwd, "with_reference.jsonld")))
         end
     end
@@ -316,7 +316,7 @@ classdef CollectionTest < matlab.unittest.TestCase
         function testCreateEmptyCollection(testCase)
             % Test creating an empty collection
             collection = openminds.Collection();
-            testCase.verifyEqual(length(collection), 0);
+            testCase.verifyEqual(collection.NumNodes, 0);
             testCase.verifyEqual(collection.Name, "");
             testCase.verifyEqual(collection.Description, "");
         end
@@ -343,7 +343,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 % Person, ContactInformation, Organization, ORCID, RORID
             end
 
-            testCase.verifyEqual(length(collection), expectedNumNodes);
+            testCase.verifyEqual(collection.NumNodes, expectedNumNodes);
 
             testCase.verifyTrue(collection.hasNode(person));
         end
@@ -357,7 +357,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             collection.add(person);
             
-            testCase.verifyEqual(length(collection), 1); % Person
+            testCase.verifyEqual(collection.NumNodes, 1); % Person
             testCase.verifyTrue(collection.hasNode(person));
         end
         
@@ -375,7 +375,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             end
             
             % Verify that the linked nodes are also added to the collection
-            testCase.verifyGreaterThan(length(collection), 1);
+            testCase.verifyGreaterThan(collection.NumNodes, 1);
             testCase.verifyTrue(collection.hasNode(person));
 
             testCase.verifyTrue(collection.hasNode(org));
@@ -402,15 +402,15 @@ classdef CollectionTest < matlab.unittest.TestCase
         function testLength(testCase)
             % Test the length method
             collection = openminds.Collection();
-            testCase.verifyEqual(length(collection), 0);
+            testCase.verifyEqual(collection.NumNodes, 0);
             
             org = organizationWithOneId();
             collection.add(org);
-            testCase.verifyEqual(length(collection), 2); % Organization and RORID
+            testCase.verifyEqual(collection.NumNodes, 2); % Organization and RORID
             
             person = personWithOneAffiliation();
             collection.add(person);
-            testCase.verifyGreaterThan(length(collection), 2);
+            testCase.verifyGreaterThan(collection.NumNodes, 2);
         end
         
         function testHasNodeTakesAnInstanceOrAnIdentifier(testCase)
@@ -444,13 +444,13 @@ classdef CollectionTest < matlab.unittest.TestCase
             person = personWithOneAffiliation();
             
             collection.add(person);
-            initialLength = length(collection);
+            initialLength = collection.NumNodes;
             
             % Remove the person
             collection.remove(person);
             
             % Verify that the person is removed
-            testCase.verifyEqual(length(collection), initialLength - 1);
+            testCase.verifyEqual(collection.NumNodes, initialLength - 1);
             testCase.verifyFalse(collection.hasNode(person));
             
             % Verify that linked nodes still remain
@@ -464,13 +464,13 @@ classdef CollectionTest < matlab.unittest.TestCase
             person = personWithOneAffiliation();
             
             collection.add(person);
-            initialLength = length(collection);
+            initialLength = collection.NumNodes;
             
             % Remove the person by ID
             collection.remove(person.id);
             
             % Verify that the person is removed
-            testCase.verifyEqual(length(collection), initialLength - 1);
+            testCase.verifyEqual(collection.NumNodes, initialLength - 1);
             testCase.verifyFalse(collection.hasNode(person));
         end
         
@@ -536,7 +536,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Add only the person without linked types
             collection.add(person);
-            initialLength = length(collection);
+            initialLength = collection.NumNodes;
             
             newContact = openminds.core.ContactInformation( ...
                 "email", "john.smith@somewhere-else.org");
@@ -546,7 +546,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.updateLinks();
             
             % Verify that linked types are added
-            testCase.verifyGreaterThan(length(collection), initialLength);
+            testCase.verifyGreaterThan(collection.NumNodes, initialLength);
             testCase.verifyTrue(collection.hasNode(newContact));
         end
         
@@ -570,7 +570,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             newCollection.load(filePath);
             
             % Verify that the new collection has the same instances
-            testCase.verifyEqual(length(newCollection), length(collection));
+            testCase.verifyEqual(newCollection.NumNodes, collection.NumNodes);
             testCase.verifyTrue(newCollection.hasNode(person));
             testCase.verifyTrue(newCollection.hasNode(org));
         end
@@ -637,14 +637,14 @@ classdef CollectionTest < matlab.unittest.TestCase
             
             % Verify that files are created
             files = dir(fullfile(folderPath, '**', '*.jsonld'));
-            testCase.verifyEqual(length(files), length(collection));
+            testCase.verifyEqual(length(files), collection.NumNodes);
             
             % Create a new collection and load the files
             newCollection = openminds.Collection();
             newCollection.load(folderPath);
             
             % Verify that the new collection has the same instances
-            testCase.verifyEqual(length(newCollection), length(collection));
+            testCase.verifyEqual(newCollection.NumNodes, collection.NumNodes);
             testCase.verifyTrue(newCollection.hasNode(person));
             testCase.verifyTrue(newCollection.hasNode(org));
         end
@@ -656,7 +656,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             org = organizationWithOneId();
             
             collection.add(person, org);
-            expectedNumDocuments = length(collection);
+            expectedNumDocuments = collection.NumNodes;
             
             % Save the collection to a file
             filePath = 'collection.jsonld';
@@ -678,10 +678,10 @@ classdef CollectionTest < matlab.unittest.TestCase
             fileStore = openminds.store.FileMetadataStore(filePath);
 
             collection = openminds.Collection(MetadataStore=fileStore);
-            testCase.verifyEqual(length(collection), 0)
+            testCase.verifyEqual(collection.NumNodes, 0)
 
             collection.load();
-            testCase.verifyEqual(length(collection), length(saved))
+            testCase.verifyEqual(collection.NumNodes, saved.NumNodes)
         end
         
         function testCreateCollectionFromMultipleFiles(testCase)
@@ -699,7 +699,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             collection = openminds.Collection(firstFilePath, secondFilePath);
 
-            testCase.verifyEqual(length(collection), 2);
+            testCase.verifyEqual(collection.NumNodes, 2);
             testCase.verifyTrue(collection.hasNode(firstContact));
             testCase.verifyTrue(collection.hasNode(secondContact));
         end
@@ -863,7 +863,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             dataset.digitalIdentifier = openminds.internal.MixedTypeReference(referenceIRI);
 
             collection = openminds.Collection(dataset);
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
 
             filePath = "unresolved-link-collection.jsonld";
             collection.save(filePath);
@@ -889,7 +889,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 '"@type":\s*"https://openminds.om-i.org/types/DOI"', 'once'))
 
             loaded = openminds.Collection(filePath);
-            testCase.verifyEqual(length(loaded), 1)
+            testCase.verifyEqual(loaded.NumNodes, 1)
             value = loaded.list("Dataset").digitalIdentifier(1);
             testCase.verifyClass(value, "openminds.core.digitalidentifier.DOI")
             testCase.verifyEqual(value.id, referenceIRI)
@@ -927,7 +927,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = testCase.verifyWarningFree(@() openminds.Collection(atlasVersion));
             document = testCase.saveCollection(collection, "unresolved-controlled-instance.jsonld");
 
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
             testCase.verifyTrue(contains(document, testCase.MissingLicenseIRI));
             testCase.verifyFalse(contains(document, "MixedTypeReference"));
         end
@@ -949,7 +949,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = openminds.Collection(filePath);
             savedDocument = testCase.saveCollection(collection, "disallowed-library-link-saved.jsonld");
 
-            testCase.verifyEqual(length(collection), 1)
+            testCase.verifyEqual(collection.NumNodes, 1)
             testCase.verifyTrue(contains(savedDocument, speciesIRI))
             testCase.verifyFalse(contains(savedDocument, """Homo sapiens"""))
         end
@@ -977,7 +977,7 @@ classdef CollectionTest < matlab.unittest.TestCase
 
             document = testCase.saveCollection(collection, "atlas-version.jsonld");
 
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
             testCase.verifyTrue(contains(document, """versionIdentifier"": ""CCFv3, 2015"""));
             testCase.verifyTrue(contains(document, testCase.ParcellationEntityVersionIRI));
             testCase.verifyFalse(contains(document, "https://openminds.om-i.org/types/ParcellationEntityVersion"));
@@ -1005,7 +1005,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 "openMINDS:Collection:ControlledInstanceNotFound"));
             document = testCase.saveCollection(collection, "typed-reference-not-in-library.jsonld");
 
-            testCase.verifyEqual(length(collection), 2);
+            testCase.verifyEqual(collection.NumNodes, 2);
             testCase.verifyTrue(contains(document, referenceIRI));
         end
 
@@ -1021,7 +1021,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = testCase.verifyWarning(@() openminds.Collection(atlasVersion), ...
                 "openMINDS:Collection:ControlledInstanceNotFound");
 
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
         end
 
         function testUntypedReferenceOfAnotherTypeIsNotANode(testCase)
@@ -1039,7 +1039,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection = testCase.verifyWarningFree(@() openminds.Collection(atlasVersion));
             document = testCase.saveCollection(collection, "untyped-reference-of-another-type.jsonld");
 
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
             testCase.verifyTrue(contains(document, testCase.HomoSapiensIRI));
             testCase.verifyFalse(contains(document, "Homo sapiens"));
         end
@@ -1059,7 +1059,7 @@ classdef CollectionTest < matlab.unittest.TestCase
                 "openMINDS:Collection:ControlledInstanceTypeMismatch"));
             document = testCase.saveCollection(collection, "typed-reference-of-another-type.jsonld");
 
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
             testCase.verifyTrue(contains(document, testCase.HomoSapiensIRI));
             testCase.verifyFalse(contains(document, "Homo sapiens"));
         end
@@ -1082,7 +1082,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             document = testCase.saveCollection(collection, "reference-under-other-identifier.jsonld");
 
             testCase.verifySubstring(warningMessage, testCase.HomoSapiensIRI);
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
             testCase.verifyTrue(contains(document, OtherHomoSapiensIRI));
             testCase.verifyFalse(contains(document, testCase.HomoSapiensIRI));
         end
@@ -1100,7 +1100,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.save(filePath, ControlledInstances="reference");
             document = fileread(filePath);
 
-            testCase.verifyEqual(length(collection), 2);
+            testCase.verifyEqual(collection.NumNodes, 2);
             testCase.verifyTrue(contains(document, testCase.HomoSapiensIRI));
             testCase.verifyFalse(contains(document, "Homo sapiens"));
 
@@ -1168,7 +1168,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.saveCollection(collection, "missing-term.jsonld");
             reloaded = openminds.Collection("missing-term.jsonld");
 
-            testCase.verifyEqual(length(reloaded), length(collection))
+            testCase.verifyEqual(reloaded.NumNodes, collection.NumNodes)
             attribute = reloaded.list("SubjectGroupState").attribute;
             testCase.verifyEqual(attribute.id, missingTermIRI)
             testCase.verifyTrue(attribute.IsReference)
@@ -1203,7 +1203,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.saveCollection(collection, "user-term.jsonld");
             reloaded = openminds.Collection("user-term.jsonld");
 
-            testCase.verifyEqual(length(reloaded), length(collection))
+            testCase.verifyEqual(reloaded.NumNodes, collection.NumNodes)
             attribute = reloaded.list("SubjectGroupState").attribute;
             term = reloaded.list("SubjectAttribute");
             testCase.verifyEqual(attribute.id, UserTermIdentifier)
@@ -1249,7 +1249,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.save("term-reference.jsonld");
 
             reloaded = openminds.Collection("term-reference.jsonld");
-            testCase.verifyEqual(length(reloaded), length(collection));
+            testCase.verifyEqual(reloaded.NumNodes, collection.NumNodes);
 
             reloadedState = reloaded.list("SubjectGroupState");
             testCase.verifyTrue(reloadedState.attribute.isReference());
@@ -1273,7 +1273,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             collection.save("user-defined-term.jsonld");
 
             reloaded = openminds.Collection("user-defined-term.jsonld");
-            testCase.verifyEqual(length(reloaded), length(collection));
+            testCase.verifyEqual(reloaded.NumNodes, collection.NumNodes);
 
             reloadedTerm = reloaded.list("SubjectGroupState").attribute;
             testCase.verifyFalse(reloadedTerm.isReference());
@@ -1368,7 +1368,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             person.givenName = "Ada";
 
             collection = openminds.Collection(person);
-            testCase.verifyEqual(length(collection), 1);
+            testCase.verifyEqual(collection.NumNodes, 1);
 
             filePath = "iri-node-collection.jsonld";
             collection.save(filePath);
@@ -1436,7 +1436,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             person = personWithOneAffiliation();
             org = organizationWithOneId();
             collection = openminds.Collection(person, org);
-            expectedNumDocuments = length(collection);
+            expectedNumDocuments = collection.NumNodes;
             
             % Save instances to a file
             filePath = 'instances.jsonld';
