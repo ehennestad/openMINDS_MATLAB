@@ -9,5 +9,14 @@ function mustBeValidModelVersion(version)
 
     validVersions = openminds.internal.listModelVersions();
     version.Format = 'vX.Y';
-    version.validateVersion(version, validVersions{:})
+
+    % A listed version is recognised by its text form, which is much faster
+    % than comparing VersionNumber objects. The folder names carry no patch
+    % or build number, so a version with one is never listed.
+    % validateVersion runs only for an unlisted version, to raise the error.
+    isListed = version.Patch == 0 && version.Build == 0 ...
+        && any(strcmp(char(version), validVersions));
+    if ~isListed
+        version.validateVersion(version, validVersions{:})
+    end
 end

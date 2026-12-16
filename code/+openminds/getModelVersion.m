@@ -9,7 +9,7 @@ function versionNum = getModelVersion(outputType)
             {mustBeMember(outputType, ["char", "VersionNumber"])} = "char"
     end
 
-    persistent lastTic cachedVersionNumber
+    persistent lastTic cachedVersionNumber cachedVersionName
     if isempty(lastTic); lastTic = uint64(0); end
 
     if toc(lastTic) > 1
@@ -40,11 +40,16 @@ function versionNum = getModelVersion(outputType)
 
         cachedVersionNumber = openminds.internal.utility.VersionNumber(versionNames(1));
         cachedVersionNumber.Format = "vX.Y";
+        % Converting a VersionNumber to text takes tens of microseconds,
+        % and the text form is read for every controlled term and every
+        % type lookup, so it is cached with the number.
+        cachedVersionName = char(cachedVersionNumber);
         lastTic = tic();
     end
-    versionNum = cachedVersionNumber;
 
     if outputType == "char"
-        versionNum = char(versionNum);
+        versionNum = cachedVersionName;
+    else
+        versionNum = cachedVersionNumber;
     end
 end

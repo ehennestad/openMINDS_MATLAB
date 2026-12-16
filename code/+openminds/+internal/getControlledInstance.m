@@ -9,15 +9,13 @@ function data = getControlledInstance(instanceName, schemaName, versionNumber, o
     arguments
         instanceName (1,1) string
         schemaName (1,1) string
-        versionNumber (1,1) openminds.internal.utility.VersionNumber ...
-            {openminds.mustBeValidModelVersion(versionNumber)} = missing
+        % Untyped: see resolveModelVersion below
+        versionNumber = missing
         options.FileSource (1,1) string ...
             {mustBeMember(options.FileSource, ["local", "github"])} = "local"
     end
 
-    if ismissing(versionNumber)
-        versionNumber = openminds.getModelVersion("VersionNumber");
-    end
+    versionNumber = resolveModelVersion(versionNumber);
 
     versionNumber = string(versionNumber);
 
@@ -85,4 +83,33 @@ function fileParts = getRelativeInstanceFileParts(instanceName, schemaName)
 
     fileName = instanceName + ".jsonld";
     fileParts = ["terminologies", schemaName, fileName];
+end
+
+function versionNumber = resolveModelVersion(versionSpecification)
+% resolveModelVersion - Return a model version, or the selected one if none is given
+%
+%   With no input, returns the model version on the search path, as a
+%   VersionNumber. Otherwise converts versionSpecification (a VersionNumber,
+%   a number such as 4, or text such as "v4.0" or "latest") to a
+%   VersionNumber and errors if the toolbox has no generated types for it.
+%
+%   A version input declared as a VersionNumber with a validator would
+%   convert and validate its default on every call. Here the selected
+%   version comes from the cache in openminds.getModelVersion.
+
+    arguments
+        versionSpecification = missing
+    end
+
+    if isscalar(versionSpecification) && ismissing(versionSpecification)
+        versionNumber = openminds.getModelVersion("VersionNumber");
+        return
+    end
+
+    if isa(versionSpecification, "openminds.internal.utility.VersionNumber")
+        versionNumber = versionSpecification;
+    else
+        versionNumber = openminds.internal.utility.VersionNumber(versionSpecification);
+    end
+    openminds.mustBeValidModelVersion(versionNumber)
 end
