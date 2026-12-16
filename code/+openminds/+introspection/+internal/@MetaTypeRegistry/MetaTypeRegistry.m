@@ -161,6 +161,32 @@ classdef MetaTypeRegistry < handle & matlab.mixin.SetGet & matlab.mixin.Scalar
         end
     end
 
+    methods (Access = private)
+        function metaType = createMetaType(obj, keyName)
+        % createMetaType - Return the MetaType for a type name or class name
+        %
+        %   Returns the MetaType stored under the type name if there is one,
+        %   and creates and stores it otherwise.
+
+            obj.validateKey(keyName)
+
+            if any(ismember(obj.AvailableTypes, keyName))
+                typeEnum = openminds.enum.Types(keyName);
+            else
+                typeEnum = openminds.enum.Types.fromClassName(keyName);
+            end
+
+            typeName = string(typeEnum);
+            if isKey(obj.Registry, typeName)
+                metaType = obj.Registry(typeName);
+                metaType = metaType{1};
+            else
+                metaType = openminds.introspection.MetaType(typeEnum.ClassName);
+                obj.Registry(typeName) = {metaType};
+            end
+        end
+    end
+
     methods (Access=protected)
         function varargout = parenReference(obj, indexOp)
         % parenReference - Implements obj(...) indexing behavior
@@ -168,33 +194,21 @@ classdef MetaTypeRegistry < handle & matlab.mixin.SetGet & matlab.mixin.Scalar
         % This method allows retrieving Type objects using either their type name
         % or class name as a key, e.g., registry('Person') or registry('openminds.core.Person')
             
-            % Extract the key name from the indexing operation
-            keyName = indexOp(1).Indices{1};
+            keyName = string(indexOp(1).Indices{1});
 
-            obj.validateKey(keyName)
-
-            if any(ismember(obj.AvailableTypes, keyName))
-                % Key is a type name (e.g., 'Person')
-                typeEnum = openminds.enum.Types(keyName);
-            else
-                % Key is a class name (e.g., 'openminds.core.Person')
-                typeEnum = openminds.enum.Types.fromClassName(keyName);
-                keyName = string(typeEnum);
-            end
-
-            % Check if the type is already in the registry
+            % Each MetaType is stored under its type name and under every
+            % other key it was requested by, usually its class name, so a
+            % repeated lookup skips validation and name resolution. Those
+            % compare the key against every type of the model version, and
+            % the serializer looks up the type of every node it writes.
             if isKey(obj.Registry, keyName)
-                % Retrieve from cache
                 metaType = obj.Registry(keyName);
-                if iscell(metaType)
-                    metaType = metaType{1};
-                end
+                metaType = metaType{1};
             else
-                % Create and cache a new object
-                metaType = openminds.introspection.MetaType(typeEnum.ClassName);
+                metaType = obj.createMetaType(keyName);
                 obj.Registry(keyName) = {metaType};
             end
-            
+
             % Handle the output based on the indexing operation
             if isscalar(indexOp)
                 varargout{1} = metaType;
