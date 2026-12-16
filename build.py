@@ -7,6 +7,8 @@ from pipeline.utils import (
     clone_sources,
     TARGET_ROOT,
     SchemaLoader,
+    InstanceLoader,
+    save_instance_snapshot,
     initialise_jinja_templates,
     save_resource_files,
     save_enumeration_classes,
@@ -21,6 +23,7 @@ print("***************************************")
 # Step 1 - clone central repository in main branch to get the latest sources
 clone_sources()
 schema_loader = SchemaLoader()
+instance_loader = InstanceLoader()
 if os.path.exists(TARGET_ROOT):
     shutil.rmtree(TARGET_ROOT)
 
@@ -62,6 +65,8 @@ for schema_version in schema_loader.get_schema_versions():
         schema_version, schema_loader.schemas_sources, class_name_map, jinja_templates)
     
     save_overlay_files(schema_version, schema_loader, jinja_templates)
+
+    save_instance_snapshot(schema_version, instance_loader)
 
     save_enumeration_classes("Types", schema_version, schema_loader, jinja_templates["types_enumeration"])
     save_enumeration_classes("Modules", schema_version, schema_loader, jinja_templates["modules_enumeration"])
