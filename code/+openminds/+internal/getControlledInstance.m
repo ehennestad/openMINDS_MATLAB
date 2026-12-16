@@ -48,8 +48,21 @@ function data = getOnlineInstance(instanceName, schemaName, versionNumber)
 end
 
 function data = getOfflineInstance(instanceName, schemaName, versionNumber)
+% Reading a document decodes JSON, and a document read from a file is kept
+% for the session: reading many documents that use the same terms, such as
+% a species or a unit, would otherwise read the same file once per use.
 
-    filePath = getOfflineFilepath(instanceName, schemaName, versionNumber);
+    persistent documentsByPath
+    if isempty(documentsByPath)
+        documentsByPath = containers.Map('KeyType', 'char', 'ValueType', 'any');
+    end
+
+    filePath = char(getOfflineFilepath(instanceName, schemaName, versionNumber));
+
+    if isKey(documentsByPath, filePath)
+        data = documentsByPath(filePath);
+        return
+    end
 
     if ~isfile(filePath)
         error('File does not exist')
@@ -57,6 +70,7 @@ function data = getOfflineInstance(instanceName, schemaName, versionNumber)
 
     jsonStr = fileread(filePath);
     data = openminds.internal.utility.json.decode(jsonStr);
+    documentsByPath(filePath) = data;
 end
 
 function pathStr = getOnlineFilepath(instanceName, schemaName, versionNumber)
