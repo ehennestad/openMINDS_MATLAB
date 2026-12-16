@@ -83,8 +83,8 @@ class DatetimePropertyTest(unittest.TestCase):
         generated = self.generate({"type": "string", "_formats": ["date"]})
         self.assertEqual(
             self.declaration(generated),
-            f"(1,:)  ... {{mustBeScalarDateTimeOrText({PROPERTY_NAME}), "
-            f"mustBeValidDate({PROPERTY_NAME})}} = datetime.empty(1,0)",
+            f"(1,:)  ... {{openminds.internal.validator.mustBeScalarDateTimeOrText({PROPERTY_NAME}), "
+            f"openminds.internal.validator.mustBeValidDate({PROPERTY_NAME})}} = datetime.empty(1,0)",
         )
 
     def test_date_time_or_time_property_is_declared_without_a_format_validator(self):
@@ -93,7 +93,7 @@ class DatetimePropertyTest(unittest.TestCase):
         generated = self.generate({"type": "string", "_formats": ["date-time", "time"]})
         self.assertEqual(
             self.declaration(generated),
-            f"(1,:)  ... {{mustBeScalarDateTimeOrText({PROPERTY_NAME})}}"
+            f"(1,:)  ... {{openminds.internal.validator.mustBeScalarDateTimeOrText({PROPERTY_NAME})}}"
             f" = datetime.empty(1,0)",
         )
 
@@ -103,7 +103,7 @@ class DatetimePropertyTest(unittest.TestCase):
         generated = self.generate({"type": "string", "_formats": ["date", "date-time"]})
         self.assertEqual(
             self.declaration(generated),
-            f"(1,:)  ... {{mustBeScalarDateTimeOrText({PROPERTY_NAME})}}"
+            f"(1,:)  ... {{openminds.internal.validator.mustBeScalarDateTimeOrText({PROPERTY_NAME})}}"
             f" = datetime.empty(1,0)",
         )
 
@@ -111,8 +111,8 @@ class DatetimePropertyTest(unittest.TestCase):
         generated = self.generate({"type": "string", "_formats": ["time"]})
         self.assertEqual(
             self.declaration(generated),
-            f"(1,:)  ... {{mustBeScalarDateTimeOrText({PROPERTY_NAME}), "
-            f"mustBeValidTime({PROPERTY_NAME})}} = datetime.empty(1,0)",
+            f"(1,:)  ... {{openminds.internal.validator.mustBeScalarDateTimeOrText({PROPERTY_NAME}), "
+            f"openminds.internal.validator.mustBeValidTime({PROPERTY_NAME})}} = datetime.empty(1,0)",
         )
 
     def test_date_time_only_property_is_declared_without_a_format_validator(self):
@@ -121,7 +121,7 @@ class DatetimePropertyTest(unittest.TestCase):
         generated = self.generate({"type": "string", "_formats": ["date-time"]})
         self.assertEqual(
             self.declaration(generated),
-            f"(1,:)  ... {{mustBeScalarDateTimeOrText({PROPERTY_NAME})}}"
+            f"(1,:)  ... {{openminds.internal.validator.mustBeScalarDateTimeOrText({PROPERTY_NAME})}}"
             f" = datetime.empty(1,0)",
         )
 

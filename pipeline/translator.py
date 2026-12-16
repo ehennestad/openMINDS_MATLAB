@@ -396,6 +396,10 @@ class MATLABSchemaBuilder(object):
 
 # # # LOCAL UTILITY FUNCTIONS # # #
 
+# Namespace of the toolbox's own property validators. MATLAB's built-in
+# validators, such as mustBeScalarOrEmpty, are named without it.
+TOOLBOX_VALIDATOR_NAMESPACE = "openminds.internal.validator"
+
 def _create_matlab_name(json_name):
     """Remove the openMINDS prefix from a name"""
     property_name = _get_openminds_property_name(json_name)
@@ -780,16 +784,16 @@ def _create_property_validator_functions(name, property_info):
     if _is_datetime_format(property_info):
         # One date as datetime or as text. mustBeScalarOrEmpty would refuse a
         # character vector, which is not a scalar.
-        validation_functions += [f'mustBeScalarDateTimeOrText({property_name})']
+        validation_functions += [f'{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeScalarDateTimeOrText({property_name})']
 
         # A property whose formats include "date-time" accepts a date and a
         # time, so neither format validator applies to it.
         formats = property_info.get("_formats")
         if "date-time" not in formats:
             if "date" in formats:
-                validation_functions += [f"mustBeValidDate({property_name})"]
+                validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeValidDate({property_name})"]
             elif "time" in formats:
-                validation_functions += [f"mustBeValidTime({property_name})"]
+                validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeValidTime({property_name})"]
 
     if isinstance( property_info.get("type"), list ):
         validation_functions += [f'mustBeA({property_name}, ["numeric", "string"])']
@@ -805,20 +809,20 @@ def _create_property_validator_functions(name, property_info):
         if has_min_items and has_max_items:
             min_items = property_info['minItems']
             max_items = property_info['maxItems']
-            validation_functions += [f"mustBeMinLength({name}, {min_items})"]
-            validation_functions += [f"mustBeMaxLength({name}, {max_items})"]
+            validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeMinLength({name}, {min_items})"]
+            validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeMaxLength({name}, {max_items})"]
         elif has_min_items:
-            validation_functions += [f"mustBeMinLength({name}, {property_info['minItems']})"]
+            validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeMinLength({name}, {property_info['minItems']})"]
         elif has_max_items:
-            validation_functions += [f"mustBeMaxLength({name}, {property_info['maxItems']})"]
+            validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeMaxLength({name}, {property_info['maxItems']})"]
 
     if property_info.get('uniqueItems') is True:
-        validation_functions += [f"mustBeListOfUniqueItems({name})"]
+        validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeListOfUniqueItems({name})"]
 
     if 'minLength' in property_info or 'maxLength' in property_info:
         min_length = property_info.get('minLength', 0)
         max_length = property_info.get('maxLength', float('inf'))
-        validation_functions += [f"mustBeValidStringLength({name}, {min_length}, {max_length})"]
+        validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustBeValidStringLength({name}, {min_length}, {max_length})"]
 
     if 'pattern' in property_info:
         if 'archive.softwareheritage' in property_info['pattern']:
@@ -827,7 +831,7 @@ def _create_property_validator_functions(name, property_info):
         else:
             escaped_str_pattern = property_info['pattern']
 
-        validation_functions += [f"mustMatchPattern({name}, '{escaped_str_pattern}')"]
+        validation_functions += [f"{TOOLBOX_VALIDATOR_NAMESPACE}.mustMatchPattern({name}, '{escaped_str_pattern}')"]
 
     if any(key in property_info for key in ('minimum', 'maximum', 'exclusiveMinimum', 'exclusiveMaximum')):
         if property_info.get("type") == "integer":
