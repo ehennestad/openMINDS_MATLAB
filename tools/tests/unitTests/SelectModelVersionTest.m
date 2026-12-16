@@ -51,6 +51,24 @@ classdef SelectModelVersionTest < matlab.unittest.TestCase
             testCase.verifyFalse(ismember("AnatomicalAtlas", membersInMemory), ...
                 'The previous version''s Types enumeration must not stay in memory.')
         end
+
+        function testTypeLookupAfterASwitchUsesTheSelectedVersion(testCase)
+        % fromInstance and fromClassName keep the registry between calls.
+        % A lookup before a switch must not leave them with the previous
+        % version's registry: BrainAtlas is a type of v3.0 and not of v5.0.
+
+            import ommtest.helper.ModelVersionFixture
+
+            testCase.applyFixture(ModelVersionFixture("v5.0"))
+            openminds.introspection.fromClassName("Person");
+
+            testCase.applyFixture(ModelVersionFixture("v3.0"))
+
+            metaType = openminds.introspection.fromClassName("BrainAtlas");
+            testCase.verifyClass(metaType, "openminds.introspection.MetaType")
+            testCase.verifyFalse(ismember("AnatomicalAtlas", typesInMemory()), ...
+                'The previous version''s Types enumeration must not stay in memory.')
+        end
     end
 end
 
