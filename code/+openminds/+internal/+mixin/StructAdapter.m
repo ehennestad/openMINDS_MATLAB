@@ -182,7 +182,7 @@ classdef StructAdapter < handle & matlab.mixin.SetGet
 
                     value = propertyValues{iProp};
                     if isStructValue(iProp)
-                        instances = obj(i).instancesFromStructs(propertyNames{iProp}, value);
+                        instances = buildPropertyValue(obj(i), propertyNames{iProp}, value);
                         if ~isempty(instances)
                             value = instances;
                         end
@@ -391,6 +391,22 @@ function mustBeSameLengthAs(S, obj)
         error("mustBeSameLengthAs:DimensionMismatch", ...
             "The length of struct array must be the same length as the object array.\n" + ...
             "Got %d and %d.", numel(S), numel(obj));
+    end
+end
+
+function instances = buildPropertyValue(obj, propertyName, structs)
+% buildPropertyValue - Build structs into a property's class, naming the property on failure
+%
+%   The constructor's error names the rule the value breaks but not the
+%   property, which a reader of a document needs to find the value. The
+%   error is raised again with the property name in front of its message
+%   and the same identifier, and the original error as its cause.
+
+    try
+        instances = obj.instancesFromStructs(propertyName, structs);
+    catch cause
+        exception = MException(cause.identifier, "%s: %s", propertyName, cause.message);
+        throw(exception.addCause(cause))
     end
 end
 
