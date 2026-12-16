@@ -3,6 +3,13 @@ classdef TypesEnumeration
     properties (SetAccess=immutable)
         ClassName (1,1) string
         AliasClassName (1,1) string
+    end
+
+    properties (Dependent, SetAccess=immutable)
+        % TypeIRI - The @type of the type. Read from the class's X_TYPE
+        % constant when asked, because reading it loads the class, and
+        % building every member of the enumeration would otherwise load
+        % every type class of the model.
         TypeIRI (1,1) string
     end
 
@@ -10,7 +17,10 @@ classdef TypesEnumeration
         function obj = TypesEnumeration(name)
             obj.ClassName = name;
             obj.AliasClassName = obj.createAliasClassName();
-            obj.TypeIRI = obj.getTypeIRI();
+        end
+
+        function typeIRI = get.TypeIRI(obj)
+            typeIRI = obj.getTypeIRI();
         end
     end
 
