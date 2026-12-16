@@ -204,7 +204,19 @@ classdef (Abstract) Deserializer < handle
             dropped = struct('Identifier', {}, 'Properties', {});
             seenIdentifiers = strings(1, 0);
 
-            for i = 1:numel(rawStructs)
+            % Each entry of unreadable and dropped is tagged with the
+            % position of its node, so they can be put in document order
+            % after the nodes are built in buildOrder.
+            unreadableOrigin = zeros(1, 0);
+            droppedOrigin = zeros(1, 0);
+
+            order = buildOrder(rawStructs);
+            for k = 1:numel(order)
+                if k > 1
+                    unreadableOrigin(end+1:numel(unreadable)) = order(k-1);
+                    droppedOrigin(end+1:numel(dropped)) = order(k-1);
+                end
+                i = order(k);
                 node = rawStructs{i};
 
                 if ~hasType(node)
@@ -301,6 +313,15 @@ classdef (Abstract) Deserializer < handle
                         'Reason', string(ME.message)); %#ok<AGROW>
                 end
             end
+
+            if ~isempty(order)
+                unreadableOrigin(end+1:numel(unreadable)) = order(end);
+                droppedOrigin(end+1:numel(dropped)) = order(end);
+            end
+            [~, unreadableOrder] = sort(unreadableOrigin);
+            unreadable = unreadable(unreadableOrder);
+            [~, droppedOrder] = sort(droppedOrigin);
+            dropped = dropped(droppedOrder);
 
             instances = instances(~cellfun(@isempty, instances));
         end
@@ -621,4 +642,55 @@ function label = unidentifiedNodeLabel()
 % How a report names a node that has no @id in the document.
 
     label = "<node without an identifier>";
+end
+
+function order = buildOrder(rawStructs)
+% Order in which instantiateAll builds the nodes: grouped by @type.
+%
+%   Building a run of nodes of one class is about twice as fast as
+%   building the same nodes when the class changes from one node to the
+%   next. Nodes whose identifier another node also carries are built
+%   last, in document order, because the first of them that can be read
+%   is the one kept.
+
+    numNodes = numel(rawStructs);
+    order = zeros(1, 0);
+    if numNodes == 0
+        return
+    end
+
+    typeKeys = strings(1, numNodes);
+    identifiers = strings(1, numNodes);
+    for i = 1:numNodes
+        typeKeys(i) = typeKey(rawStructs{i});
+        try
+            identifier = openminds.internal.utility.getStructIdentifier(rawStructs{i});
+        catch
+            % An @id that is not text is reported when the node is built.
+            identifier = "";
+        end
+        if isscalar(identifier)
+            identifiers(i) = identifier;
+        end
+    end
+
+    [~, ~, identifierGroup] = unique(identifiers);
+    groupSize = accumarray(identifierGroup(:), 1);
+    isRepeated = reshape(groupSize(identifierGroup) > 1, 1, []) & identifiers ~= "";
+
+    unrepeated = find(~isRepeated);
+    [~, byType] = sort(typeKeys(unrepeated));
+    order = [unrepeated(byType), find(isRepeated)];
+end
+
+function key = typeKey(node)
+% The @type of a parsed node as one string, or "" when it has none.
+    key = "";
+    if hasType(node)
+        typeValue = node.at_type;
+        if iscell(typeValue)
+            typeValue = typeValue(cellfun(@(t) ischar(t) || isstring(t), typeValue));
+        end
+        key = strjoin(string(typeValue), " ");
+    end
 end
