@@ -35,7 +35,7 @@ classdef Consortium < openminds.Node
 
         % Add all membership records (one per member) for this consortium.
         memberships (1,:) openminds.core.miscellaneous.Membership ...
-            {mustBeMinLength(memberships, 2), mustBeListOfUniqueItems(memberships)}
+            {openminds.internal.validator.mustBeMinLength(memberships, 2), openminds.internal.validator.mustBeListOfUniqueItems(memberships)}
 
         % Enter a short name (or alias) for this consortium that could be used as a shortened display title (e.g., for web services with too little space to display the full name).
         shortName (1,:) string ...

@@ -39,7 +39,7 @@ classdef FileRepository < openminds.Node
 
         % Add all content type patterns that identify matching content types for files within this file repository.
         contentTypePattern (1,:) openminds.core.data.ContentTypePattern ...
-            {mustBeMinLength(contentTypePattern, 1), mustBeListOfUniqueItems(contentTypePattern)}
+            {openminds.internal.validator.mustBeMinLength(contentTypePattern, 1), openminds.internal.validator.mustBeListOfUniqueItems(contentTypePattern)}
 
         % If the files and file bundles within this repository are organised and formatted according to a formal data structure, add the content type of this formal data structure. Leave blank if no formal data structure has been applied.
         format (1,:) openminds.core.data.ContentType ...

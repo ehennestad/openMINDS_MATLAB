@@ -28,11 +28,11 @@ classdef Protocol < openminds.Node
 
         % Add all study options this protocol offers.
         studyOption (1,:)  ...
-            {mustBeMinLength(studyOption, 1), mustBeListOfUniqueItems(studyOption)}
+            {openminds.internal.validator.mustBeMinLength(studyOption, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyOption)}
 
         % Add all techniques that were used in this protocol.
         technique (1,:) openminds.controlledterms.Technique ...
-            {mustBeMinLength(technique, 1), mustBeListOfUniqueItems(technique)}
+            {openminds.internal.validator.mustBeMinLength(technique, 1), openminds.internal.validator.mustBeListOfUniqueItems(technique)}
     end
 
     properties (Access = protected)

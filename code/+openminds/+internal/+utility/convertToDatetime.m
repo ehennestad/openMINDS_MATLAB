@@ -24,7 +24,8 @@ function value = convertToDatetime(value, propertyName)
 %     value - datetime. Text that cannot be read raises the error
 %             OPENMINDS_MATLAB:PropertyValidators:InvalidDateTimeText.
 %
-%   See also openminds.internal.utility.parseIsoDateTime, mustBeScalarDateTimeOrText
+%   See also openminds.internal.utility.parseIsoDateTime,
+%   openminds.internal.validator.mustBeScalarDateTimeOrText
 
     arguments
         value {mustBeA(value, ["datetime", "string", "char"])}

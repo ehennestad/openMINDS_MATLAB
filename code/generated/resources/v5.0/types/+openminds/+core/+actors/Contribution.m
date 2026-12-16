@@ -14,7 +14,7 @@ classdef Contribution < openminds.Node
     properties (SetObservable)
         % Add all contributors who made this contribution, in the desired display order.
         contributor (1,:) openminds.internal.mixedtype.contribution.Contributor ...
-            {mustBeMinLength(contributor, 1), mustBeListOfUniqueItems(contributor)} = openminds.internal.mixedtype.contribution.Contributor()
+            {openminds.internal.validator.mustBeMinLength(contributor, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributor)} = openminds.internal.mixedtype.contribution.Contributor()
 
         % Add the type of contribution.
         type (1,:) openminds.controlledterms.ContributionType ...

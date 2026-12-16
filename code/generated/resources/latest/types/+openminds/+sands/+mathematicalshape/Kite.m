@@ -14,7 +14,7 @@ classdef Kite < openminds.Node
     properties (SetObservable)
         % Enter the two common leg lengths (for the shorter and longer leg pairs) of this kite.
         legLengths (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(legLengths, 2), mustBeMaxLength(legLengths, 2)}
+            {openminds.internal.validator.mustBeMinLength(legLengths, 2), openminds.internal.validator.mustBeMaxLength(legLengths, 2)}
 
         % Enter the length of the symmetry diagonal of this kite.
         symmetryDiagonalLength (1,:) openminds.core.miscellaneous.QuantitativeValue ...

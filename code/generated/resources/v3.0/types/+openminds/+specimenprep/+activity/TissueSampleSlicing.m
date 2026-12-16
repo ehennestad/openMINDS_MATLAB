@@ -31,7 +31,7 @@ classdef TissueSampleSlicing < openminds.Node
 
         % Add the state of the tissue sample slice or collection of slices that resulted from this activity.
         output (1,:) openminds.internal.mixedtype.tissuesampleslicing.Output ...
-            {mustBeMinLength(output, 1), mustBeListOfUniqueItems(output)} = openminds.internal.mixedtype.tissuesampleslicing.Output()
+            {openminds.internal.validator.mustBeMinLength(output, 1), openminds.internal.validator.mustBeListOfUniqueItems(output)} = openminds.internal.mixedtype.tissuesampleslicing.Output()
 
         % Enter the temperature at which the tissue sample was sliced during the activity.
         temperature (1,:) openminds.internal.mixedtype.tissuesampleslicing.Temperature ...

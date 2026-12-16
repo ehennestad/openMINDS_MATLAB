@@ -26,7 +26,7 @@ classdef Project < openminds.Node
     properties (SetObservable)
         % Add all parties that coordinate this project.
         coordinator (1,:) openminds.internal.mixedtype.project.Coordinator ...
-            {mustBeMinLength(coordinator, 1), mustBeListOfUniqueItems(coordinator)} = openminds.internal.mixedtype.project.Coordinator()
+            {openminds.internal.validator.mustBeMinLength(coordinator, 1), openminds.internal.validator.mustBeListOfUniqueItems(coordinator)} = openminds.internal.mixedtype.project.Coordinator()
 
         % Enter a description of this project.
         description (1,:) string ...
@@ -38,7 +38,7 @@ classdef Project < openminds.Node
 
         % Add all research product (versions) that are part of this project.
         hasPart (1,:) openminds.internal.mixedtype.project.HasPart ...
-            {mustBeMinLength(hasPart, 2), mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.project.HasPart()
+            {openminds.internal.validator.mustBeMinLength(hasPart, 2), openminds.internal.validator.mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.project.HasPart()
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this project.
         homepage (1,:) string ...

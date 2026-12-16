@@ -57,7 +57,7 @@ classdef CranialWindowPreparation < openminds.Node
 
         % Add any user-defined parameters grouped in context-specific sets that are not covered in the standardized properties of this activity.
         customPropertySet (1,:) openminds.core.research.CustomPropertySet ...
-            {mustBeMinLength(customPropertySet, 1), mustBeListOfUniqueItems(customPropertySet)}
+            {openminds.internal.validator.mustBeMinLength(customPropertySet, 1), openminds.internal.validator.mustBeListOfUniqueItems(customPropertySet)}
 
         % Enter a description of this activity.
         description (1,:) string ...
@@ -69,11 +69,11 @@ classdef CranialWindowPreparation < openminds.Node
 
         % Enter the date and/or time on when this activity ended, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         endTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(endTime)} = datetime.empty(1,0)
 
         % Add the state of the subject which received the cranial window before this activity.
         input (1,:) openminds.core.research.SubjectState ...
-            {mustBeMinLength(input, 1), mustBeListOfUniqueItems(input)}
+            {openminds.internal.validator.mustBeMinLength(input, 1), openminds.internal.validator.mustBeListOfUniqueItems(input)}
 
         % Add the dataset version in which this activity was conducted.
         isPartOf (1,:) openminds.core.products.DatasetVersion ...
@@ -85,11 +85,11 @@ classdef CranialWindowPreparation < openminds.Node
 
         % Add the state of the subject which received the cranial window as a result of this activity.
         output (1,:) openminds.core.research.SubjectState ...
-            {mustBeMinLength(output, 1), mustBeListOfUniqueItems(output)}
+            {openminds.internal.validator.mustBeMinLength(output, 1), openminds.internal.validator.mustBeListOfUniqueItems(output)}
 
         % Add all agents that performed this activity.
         performedBy (1,:) openminds.internal.mixedtype.cranialwindowpreparation.PerformedBy ...
-            {mustBeMinLength(performedBy, 1), mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.cranialwindowpreparation.PerformedBy()
+            {openminds.internal.validator.mustBeMinLength(performedBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(performedBy)} = openminds.internal.mixedtype.cranialwindowpreparation.PerformedBy()
 
         % Add the initial preparation type for this activity.
         preparationDesign (1,:) openminds.controlledterms.PreparationType ...
@@ -97,7 +97,7 @@ classdef CranialWindowPreparation < openminds.Node
 
         % Add all protocols used during this activity.
         protocol (1,:) openminds.core.research.Protocol ...
-            {mustBeMinLength(protocol, 1), mustBeListOfUniqueItems(protocol)}
+            {openminds.internal.validator.mustBeMinLength(protocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(protocol)}
 
         % Add the reinforcement type of the cranial window.
         reinforcementType (1,:) openminds.controlledterms.CranialWindowReinforcementType ...
@@ -105,11 +105,11 @@ classdef CranialWindowPreparation < openminds.Node
 
         % Enter the date and/or time on when this activity started, formatted as either '2023-02-07T16:00:00+00:00' (date-time) or '16:00:00+00:00' (time).
         startTime (1,:)  ...
-            {mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(startTime)} = datetime.empty(1,0)
 
         % Add all study targets of this activity.
         studyTarget (1,:) openminds.internal.mixedtype.cranialwindowpreparation.StudyTarget ...
-            {mustBeMinLength(studyTarget, 1), mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.cranialwindowpreparation.StudyTarget()
+            {openminds.internal.validator.mustBeMinLength(studyTarget, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.cranialwindowpreparation.StudyTarget()
     end
 
     properties (Access = protected)

@@ -14,7 +14,7 @@ classdef Affiliation < openminds.Node
     properties (SetObservable)
         % Add all organizations (in display order) with which the specified individual is affiliated.
         organization (1,:) openminds.core.actors.Organization ...
-            {mustBeMinLength(organization, 1), mustBeListOfUniqueItems(organization)}
+            {openminds.internal.validator.mustBeMinLength(organization, 1), openminds.internal.validator.mustBeListOfUniqueItems(organization)}
 
         % Add the individual to whom this affiliation belongs.
         person (1,:) openminds.core.actors.Person ...

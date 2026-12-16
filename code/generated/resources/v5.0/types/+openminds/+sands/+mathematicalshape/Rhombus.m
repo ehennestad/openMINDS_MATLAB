@@ -11,7 +11,7 @@ classdef Rhombus < openminds.Node
     properties (SetObservable)
         % Enter the lengths of the two perpendicular diagonals of this rhombus.
         diagonalLengths (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(diagonalLengths, 2), mustBeMaxLength(diagonalLengths, 2)}
+            {openminds.internal.validator.mustBeMinLength(diagonalLengths, 2), openminds.internal.validator.mustBeMaxLength(diagonalLengths, 2)}
     end
 
     properties (Access = protected)

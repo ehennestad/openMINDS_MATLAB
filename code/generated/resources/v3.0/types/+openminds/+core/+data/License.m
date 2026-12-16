@@ -32,7 +32,7 @@ classdef License < openminds.Node & openminds.internal.mixin.HasControlledInstan
 
         % Enter the internationalized resource identifiers (IRIs) to webpages related to this license (e.g., a homepage).
         webpage (1,:) string ...
-            {mustBeMinLength(webpage, 1), mustBeListOfUniqueItems(webpage)}
+            {openminds.internal.validator.mustBeMinLength(webpage, 1), openminds.internal.validator.mustBeListOfUniqueItems(webpage)}
     end
 
     properties (Access = protected)

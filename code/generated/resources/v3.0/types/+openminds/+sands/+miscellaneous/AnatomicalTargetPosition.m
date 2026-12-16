@@ -24,11 +24,11 @@ classdef AnatomicalTargetPosition < openminds.Node
 
         % Add all anatomical entities that describe the target position(s).
         anatomicalTarget (1,:) openminds.internal.mixedtype.anatomicaltargetposition.AnatomicalTarget ...
-            {mustBeMinLength(anatomicalTarget, 1), mustBeListOfUniqueItems(anatomicalTarget)} = openminds.internal.mixedtype.anatomicaltargetposition.AnatomicalTarget()
+            {openminds.internal.validator.mustBeMinLength(anatomicalTarget, 1), openminds.internal.validator.mustBeListOfUniqueItems(anatomicalTarget)} = openminds.internal.mixedtype.anatomicaltargetposition.AnatomicalTarget()
 
         % Add all coordinate points that describe the spatial location of the anatomical target structure(s).
         spatialLocation (1,:) openminds.sands.miscellaneous.CoordinatePoint ...
-            {mustBeMinLength(spatialLocation, 1), mustBeListOfUniqueItems(spatialLocation)}
+            {openminds.internal.validator.mustBeMinLength(spatialLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(spatialLocation)}
 
         % Add the target identification type that best describes how the this anatomical target position was identified.
         targetIdentificationType (1,:) openminds.controlledterms.AnatomicalIdentificationType ...

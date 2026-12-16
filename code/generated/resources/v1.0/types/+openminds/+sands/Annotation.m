@@ -50,11 +50,11 @@ classdef Annotation < openminds.Node
 
         % Enter the preferred display color (RGB) for this annotation.
         displayColor (1,:) int64 ...
-            {mustBeMinLength(displayColor, 3), mustBeMaxLength(displayColor, 3)}
+            {openminds.internal.validator.mustBeMinLength(displayColor, 3), openminds.internal.validator.mustBeMaxLength(displayColor, 3)}
 
         % Add one or several (source) images that inspired the definition of this annotation.
         inspiredBy (1,:) openminds.sands.Image ...
-            {mustBeMinLength(inspiredBy, 1), mustBeListOfUniqueItems(inspiredBy)}
+            {openminds.internal.validator.mustBeMinLength(inspiredBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(inspiredBy)}
 
         % Enter the identifier used for this annotation within the file it is stored in.
         internalIdentifier (1,:) string ...
@@ -62,15 +62,15 @@ classdef Annotation < openminds.Node
 
         % Add one or both sides of the body or bilateral organ that this annotation is defined in.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Add one or several anatomical entities that name this annotation.
         namingTerm (1,:) openminds.sands.AnatomicalEntity ...
-            {mustBeMinLength(namingTerm, 1), mustBeListOfUniqueItems(namingTerm)}
+            {openminds.internal.validator.mustBeMinLength(namingTerm, 1), openminds.internal.validator.mustBeListOfUniqueItems(namingTerm)}
 
         % Add one or several anatomical entities of registered brain atlas annotations to which this annotation is related to.
         relatedAtlasTerm (1,:) openminds.sands.AnatomicalEntity ...
-            {mustBeMinLength(relatedAtlasTerm, 1)}
+            {openminds.internal.validator.mustBeMinLength(relatedAtlasTerm, 1)}
 
         % Add the image in which this annotation is visualized in.
         visualizedIn (1,:) openminds.sands.Image ...

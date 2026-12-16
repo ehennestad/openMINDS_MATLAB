@@ -18,7 +18,7 @@ classdef Contribution < openminds.Node
 
         % Add the party that performed the contribution.
         type (1,:) openminds.controlledterms.ContributionType ...
-            {mustBeMinLength(type, 1), mustBeListOfUniqueItems(type)}
+            {openminds.internal.validator.mustBeMinLength(type, 1), openminds.internal.validator.mustBeListOfUniqueItems(type)}
     end
 
     properties (Access = protected)

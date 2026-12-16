@@ -27,11 +27,11 @@ classdef CustomCoordinateSpace < openminds.Node
 
         % Enter the origin (central point where all axes intersect) of this custom coordinate space for two-dimensional spaces as [x, y] or for three-dimensional space as [x, y, z].
         axesOrigin (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(axesOrigin, 2), mustBeMaxLength(axesOrigin, 3), mustBeListOfUniqueItems(axesOrigin)}
+            {openminds.internal.validator.mustBeMinLength(axesOrigin, 2), openminds.internal.validator.mustBeMaxLength(axesOrigin, 3), openminds.internal.validator.mustBeListOfUniqueItems(axesOrigin)}
 
         % Add all image files used as visual representation of this custom coordinate space.
         defaultImage (1,:) openminds.core.data.File ...
-            {mustBeMinLength(defaultImage, 1), mustBeListOfUniqueItems(defaultImage)}
+            {openminds.internal.validator.mustBeMinLength(defaultImage, 1), openminds.internal.validator.mustBeListOfUniqueItems(defaultImage)}
 
         % Enter a descriptive name for this custom coordinate space.
         name (1,:) string ...

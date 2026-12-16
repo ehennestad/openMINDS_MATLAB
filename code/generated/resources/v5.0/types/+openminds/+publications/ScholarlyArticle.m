@@ -67,15 +67,15 @@ classdef ScholarlyArticle < openminds.Node
 
         % Add all references this creative work cites.
         citedPublication (1,:) openminds.internal.mixedtype.scholarlyarticle.CitedPublication ...
-            {mustBeMinLength(citedPublication, 1), mustBeListOfUniqueItems(citedPublication)} = openminds.internal.mixedtype.scholarlyarticle.CitedPublication()
+            {openminds.internal.validator.mustBeMinLength(citedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(citedPublication)} = openminds.internal.mixedtype.scholarlyarticle.CitedPublication()
 
         % Add all individual, organisational, or consortial contributions to this creative work.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Add all affiliations for the individual contributors to this research product version.
         contributorAffiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(contributorAffiliation, 1), mustBeListOfUniqueItems(contributorAffiliation)}
+            {openminds.internal.validator.mustBeMinLength(contributorAffiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributorAffiliation)}
 
         % Enter the copyright information of this creative work.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -83,7 +83,7 @@ classdef ScholarlyArticle < openminds.Node
 
         % Enter the date on which this creative work was created, formatted as '2023-02-07'.
         creationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(creationDate), mustBeValidDate(creationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(creationDate), openminds.internal.validator.mustBeValidDate(creationDate)} = datetime.empty(1,0)
 
         % Add the globally unique and persistent digital identifier of this creative work.
         digitalIdentifier (1,:) openminds.core.digitalidentifier.DOI ...
@@ -91,7 +91,7 @@ classdef ScholarlyArticle < openminds.Node
 
         % Add all funding information of this creative work.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Add the publication issue or volume this scholarly article is part of.
         isPartOf (1,:) openminds.internal.mixedtype.scholarlyarticle.IsPartOf ...
@@ -99,11 +99,11 @@ classdef ScholarlyArticle < openminds.Node
 
         % Add all relevant keywords to this creative work either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.scholarlyarticle.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.scholarlyarticle.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.scholarlyarticle.Keyword()
 
         % Enter the date on which this creative work was last modified, formatted as '2023-02-07'.
         modificationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(modificationDate), mustBeValidDate(modificationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(modificationDate), openminds.internal.validator.mustBeValidDate(modificationDate)} = datetime.empty(1,0)
 
         % Enter the name (or title) of this creative work.
         name (1,:) string ...
@@ -115,11 +115,11 @@ classdef ScholarlyArticle < openminds.Node
 
         % Enter the date on which this creative work was published, formatted as '2023-02-07'.
         publicationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(publicationDate), mustBeValidDate(publicationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(publicationDate), openminds.internal.validator.mustBeValidDate(publicationDate)} = datetime.empty(1,0)
 
         % Add all licenses and available data usage agreements applicable to this creative work.
         usageCondition (1,:) openminds.internal.mixedtype.scholarlyarticle.UsageCondition ...
-            {mustBeMinLength(usageCondition, 1), mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.scholarlyarticle.UsageCondition()
+            {openminds.internal.validator.mustBeMinLength(usageCondition, 1), openminds.internal.validator.mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.scholarlyarticle.UsageCondition()
 
         % Enter the version identifier of this creative work.
         versionIdentifier (1,:) string ...

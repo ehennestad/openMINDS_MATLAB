@@ -113,15 +113,15 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Enter the coordinate point in the native anatomical space of the template as [x, y] or [x, y, z] for two- or three-dimensional spaces, respectively, that has been defined as the origin of the anatomical space of this common coordinate framework version (i.e., as the central point where all axes intersect).
         axesOrigin (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(axesOrigin, 2), mustBeMaxLength(axesOrigin, 3), mustBeListOfUniqueItems(axesOrigin)}
+            {openminds.internal.validator.mustBeMinLength(axesOrigin, 2), openminds.internal.validator.mustBeMaxLength(axesOrigin, 3), openminds.internal.validator.mustBeListOfUniqueItems(axesOrigin)}
 
         % Add all individual, organisational, or consortial contributions to this research product version. These values override the inherited values from the version-independent product.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Add all affiliations for the individual contributors to this research product version.
         contributorAffiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(contributorAffiliation, 1), mustBeListOfUniqueItems(contributorAffiliation)}
+            {openminds.internal.validator.mustBeMinLength(contributorAffiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributorAffiliation)}
 
         % Enter the copyright information of this research product version.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -129,7 +129,7 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Add all image files used as visual representation of this common coordinate framework version.
         defaultImage (1,:) openminds.core.data.File ...
-            {mustBeMinLength(defaultImage, 1), mustBeListOfUniqueItems(defaultImage)}
+            {openminds.internal.validator.mustBeMinLength(defaultImage, 1), openminds.internal.validator.mustBeListOfUniqueItems(defaultImage)}
 
         % Enter a description (or abstract) of this research product version. This value overrides the inherited value from the version-independent product.
         description (1,:) string ...
@@ -149,7 +149,7 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product version. This value overrides the inherited value from the version-independent product.
         homepage (1,:) string ...
@@ -165,7 +165,7 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Add all common coordinate framework versions that can be used alternatively to this common coordinate framework version.
         isVariantOf (1,:) openminds.sands.atlas.CommonCoordinateFrameworkVersion ...
-            {mustBeMinLength(isVariantOf, 1), mustBeListOfUniqueItems(isVariantOf)}
+            {openminds.internal.validator.mustBeMinLength(isVariantOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isVariantOf)}
 
         % Add the version-independent information about this common coordinate framework.
         isVersionOf (1,:) openminds.sands.atlas.CommonCoordinateFramework ...
@@ -173,7 +173,7 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms. This value overrides the inherited value from the version-independent product.
         keyword (1,:) openminds.internal.mixedtype.commoncoordinateframeworkversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.Keyword()
 
         % Add the native unit that is used for this common coordinate framework version.
         nativeUnit (1,:) openminds.controlledterms.UnitOfMeasurement ...
@@ -181,7 +181,7 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Enter the internationalized resource identifiers (IRIs) to the related ontological terms matching this common coordinate framework version.
         ontologyIdentifier (1,:) string ...
-            {mustBeMinLength(ontologyIdentifier, 1), mustBeListOfUniqueItems(ontologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(ontologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(ontologyIdentifier)}
 
         % Add the relevant publication status indicating the current lifecycle state of the resource (published, embargoed, disposed, retracted, etc.).
         publicationStatus (1,:) openminds.controlledterms.PublicationStatus ...
@@ -189,11 +189,11 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Add all further publications besides the documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version). This value overrides the inherited value from the version-independent product.
         relatedPublication (1,:) openminds.internal.mixedtype.commoncoordinateframeworkversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -205,15 +205,15 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
 
         % Enter all channels through which a user can receive support for handling this research product version. This value overrides the inherited value from the version-independent product.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add all licenses and available data usage agreements applicable to this product version.
         usageCondition (1,:) openminds.internal.mixedtype.commoncoordinateframeworkversion.UsageCondition ...
-            {mustBeMinLength(usageCondition, 1), mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.UsageCondition()
+            {openminds.internal.validator.mustBeMinLength(usageCondition, 1), openminds.internal.validator.mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.UsageCondition()
 
         % Add the specimen(s) that were used in the creation of this common coordinate framework version.
         usedSpecimen (1,:) openminds.internal.mixedtype.commoncoordinateframeworkversion.UsedSpecimen ...
-            {mustBeMinLength(usedSpecimen, 1), mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.UsedSpecimen()
+            {openminds.internal.validator.mustBeMinLength(usedSpecimen, 1), openminds.internal.validator.mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.commoncoordinateframeworkversion.UsedSpecimen()
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

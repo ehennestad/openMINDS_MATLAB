@@ -14,7 +14,7 @@ classdef FileRepositoryStructure < openminds.Node
     properties (SetObservable)
         % Add all file path patterns that define this file repository structure.
         filePathPattern (1,:) openminds.core.data.FilePathPattern ...
-            {mustBeMinLength(filePathPattern, 1), mustBeListOfUniqueItems(filePathPattern)}
+            {openminds.internal.validator.mustBeMinLength(filePathPattern, 1), openminds.internal.validator.mustBeListOfUniqueItems(filePathPattern)}
 
         % Enter a lookup label for this file repository structure.
         lookupLabel (1,:) string ...

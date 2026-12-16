@@ -38,7 +38,7 @@ classdef AtlasAnnotation < openminds.Node
     properties (SetObservable)
         % Enter the coordinates of the anchor point for this annotation (e.g., its centroid in two dimensional space as [x, y] or in three dimensional space as [x, y, z]).
         anchorPoint (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(anchorPoint, 2), mustBeMaxLength(anchorPoint, 3)}
+            {openminds.internal.validator.mustBeMinLength(anchorPoint, 2), openminds.internal.validator.mustBeMaxLength(anchorPoint, 3)}
 
         % Add the protocol execution defining the criteria that were applied to produce this annotation.
         criteria (1,:) openminds.core.research.ProtocolExecution ...
@@ -54,7 +54,7 @@ classdef AtlasAnnotation < openminds.Node
 
         % Add all (source) files that inspired the definition of this annotation.
         inspiredBy (1,:) openminds.core.data.File ...
-            {mustBeMinLength(inspiredBy, 1), mustBeListOfUniqueItems(inspiredBy)}
+            {openminds.internal.validator.mustBeMinLength(inspiredBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(inspiredBy)}
 
         % Enter the identifier (or label) of this annotation that is used within the corresponding data files to identify this annotation.
         internalIdentifier (1,:) string ...
@@ -62,7 +62,7 @@ classdef AtlasAnnotation < openminds.Node
 
         % Add one or both sides of the body, bilateral organ or bilateral organ part that this annotation is defined in.
         laterality (1,:) openminds.controlledterms.Laterality ...
-            {mustBeMinLength(laterality, 1), mustBeMaxLength(laterality, 2), mustBeListOfUniqueItems(laterality)}
+            {openminds.internal.validator.mustBeMinLength(laterality, 1), openminds.internal.validator.mustBeMaxLength(laterality, 2), openminds.internal.validator.mustBeListOfUniqueItems(laterality)}
 
         % Add the preferred viewer specification to visualize this annotation.
         preferredVisualization (1,:) openminds.sands.miscellaneous.ViewerSpecification ...

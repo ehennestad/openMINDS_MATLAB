@@ -67,11 +67,11 @@ classdef Book < openminds.Node
 
         % Add all parties that contributed to this creative work as authors.
         author (1,:) openminds.internal.mixedtype.book.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.book.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.book.Author()
 
         % Add all references this creative work cites.
         citedPublication (1,:) openminds.internal.mixedtype.book.CitedPublication ...
-            {mustBeMinLength(citedPublication, 1), mustBeListOfUniqueItems(citedPublication)} = openminds.internal.mixedtype.book.CitedPublication()
+            {openminds.internal.validator.mustBeMinLength(citedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(citedPublication)} = openminds.internal.mixedtype.book.CitedPublication()
 
         % Enter the copyright information of this creative work.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -79,11 +79,11 @@ classdef Book < openminds.Node
 
         % Enter the date on which this creative work was created, formatted as '2023-02-07'.
         creationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(creationDate), mustBeValidDate(creationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(creationDate), openminds.internal.validator.mustBeValidDate(creationDate)} = datetime.empty(1,0)
 
         % Add all parties that fulfill the role of a custodian for this creative work (e.g., a corresponding author). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the creative work.
         custodian (1,:) openminds.internal.mixedtype.book.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.book.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.book.Custodian()
 
         % Add the globally unique and persistent digital identifier of this creative work.
         digitalIdentifier (1,:) openminds.internal.mixedtype.book.DigitalIdentifier ...
@@ -91,15 +91,15 @@ classdef Book < openminds.Node
 
         % Add all persons that edited this creative work.
         editor (1,:) openminds.core.actors.Person ...
-            {mustBeMinLength(editor, 1), mustBeListOfUniqueItems(editor)}
+            {openminds.internal.validator.mustBeMinLength(editor, 1), openminds.internal.validator.mustBeListOfUniqueItems(editor)}
 
         % Add all funding information of this creative work.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Add all relevant keywords to this creative work either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.book.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.book.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.book.Keyword()
 
         % Add the license of this creative work.
         license (1,:) openminds.core.data.License ...
@@ -107,7 +107,7 @@ classdef Book < openminds.Node
 
         % Enter the date on which this creative work was last modified, formatted as '2023-02-07'.
         modificationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(modificationDate), mustBeValidDate(modificationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(modificationDate), openminds.internal.validator.mustBeValidDate(modificationDate)} = datetime.empty(1,0)
 
         % Enter the name (or title) of this creative work.
         name (1,:) string ...
@@ -115,7 +115,7 @@ classdef Book < openminds.Node
 
         % Enter the date on which this creative work was published, formatted as '2023-02-07'.
         publicationDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(publicationDate), mustBeValidDate(publicationDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(publicationDate), openminds.internal.validator.mustBeValidDate(publicationDate)} = datetime.empty(1,0)
 
         % Add the party (private or commercial) that published this creative work.
         publisher (1,:) openminds.internal.mixedtype.book.Publisher ...

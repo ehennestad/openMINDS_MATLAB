@@ -57,11 +57,11 @@ classdef Model < openminds.Node
 
         % Add all individual, organisational, or consortial contributions to this research product. Inherited by all product versions unless overridden at the version level.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Add all affiliations for the individual contributors to this research product. Inherited by all product versions unless overridden at the version level.
         contributorAffiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(contributorAffiliation, 1), mustBeListOfUniqueItems(contributorAffiliation)}
+            {openminds.internal.validator.mustBeMinLength(contributorAffiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributorAffiliation)}
 
         % Enter a description (or abstract) of this research product. Inherited by all product versions unless overridden at the version level.
         description (1,:) string ...
@@ -89,11 +89,11 @@ classdef Model < openminds.Node
 
         % Add all relevant keywords to this research product either by adding controlled terms or by suggesting new terms. Inherited by all product versions unless overridden at the version level.
         keyword (1,:) openminds.internal.mixedtype.model.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.model.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.model.Keyword()
 
         % Add all further publications besides the documentation that provide the original context for the production of this research product (e.g., an original research article that used or produced the data of this research product). Inherited by all product versions unless overridden at the version level.
         relatedPublication (1,:) openminds.internal.mixedtype.model.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.model.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.model.RelatedPublication()
 
         % Add the scope of this computational model.
         scope (1,:) openminds.controlledterms.ModelScope ...
@@ -105,11 +105,11 @@ classdef Model < openminds.Node
 
         % Add all study targets of this computational model.
         studyTarget (1,:) openminds.internal.mixedtype.model.StudyTarget ...
-            {mustBeMinLength(studyTarget, 1), mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.model.StudyTarget()
+            {openminds.internal.validator.mustBeMinLength(studyTarget, 1), openminds.internal.validator.mustBeListOfUniqueItems(studyTarget)} = openminds.internal.mixedtype.model.StudyTarget()
 
         % Enter all channels through which a user can receive support for handling this research product. Inherited by all product versions unless overridden at the version level.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
     end
 
     properties (Access = protected)

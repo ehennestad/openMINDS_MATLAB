@@ -14,11 +14,11 @@ classdef Copyright < openminds.Node
     properties (SetObservable)
         % Add one or several persons or organisations that hold the copyright.
         holder (1,:) openminds.internal.mixedtype.copyright.Holder ...
-            {mustBeMinLength(holder, 1), mustBeListOfUniqueItems(holder)} = openminds.internal.mixedtype.copyright.Holder()
+            {openminds.internal.validator.mustBeMinLength(holder, 1), openminds.internal.validator.mustBeListOfUniqueItems(holder)} = openminds.internal.mixedtype.copyright.Holder()
 
         % Enter the year during which the copyright was first asserted.
         year (1,:) string ...
-            {mustBeScalarOrEmpty(year), mustMatchPattern(year, '([0-9]{4})')}
+            {mustBeScalarOrEmpty(year), openminds.internal.validator.mustMatchPattern(year, '([0-9]{4})')}
     end
 
     properties (Access = protected)

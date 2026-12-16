@@ -35,7 +35,7 @@ classdef TissueSampleCollectionState < openminds.Node
 
         % Add the pathology of the specimen (set) in this state.
         pathology (1,:) openminds.internal.mixedtype.tissuesamplecollectionstate.Pathology ...
-            {mustBeMinLength(pathology, 1), mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.tissuesamplecollectionstate.Pathology()
+            {openminds.internal.validator.mustBeMinLength(pathology, 1), openminds.internal.validator.mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.tissuesamplecollectionstate.Pathology()
 
         % Add the weight of the specimen (set) in this state.
         weight (1,:) openminds.internal.mixedtype.tissuesamplecollectionstate.Weight ...

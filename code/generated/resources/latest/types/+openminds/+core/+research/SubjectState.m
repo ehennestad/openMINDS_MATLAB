@@ -56,11 +56,11 @@ classdef SubjectState < openminds.Node
 
         % Add all technical and/or behavioral protocols associated with this specimen state.
         associatedProtocol (1,:) openminds.internal.mixedtype.subjectstate.AssociatedProtocol ...
-            {mustBeMinLength(associatedProtocol, 1), mustBeListOfUniqueItems(associatedProtocol)} = openminds.internal.mixedtype.subjectstate.AssociatedProtocol()
+            {openminds.internal.validator.mustBeMinLength(associatedProtocol, 1), openminds.internal.validator.mustBeListOfUniqueItems(associatedProtocol)} = openminds.internal.mixedtype.subjectstate.AssociatedProtocol()
 
         % Add all attributes that can be ascribed to this subject state.
         attribute (1,:) openminds.controlledterms.SubjectAttribute ...
-            {mustBeMinLength(attribute, 1), mustBeListOfUniqueItems(attribute)}
+            {openminds.internal.validator.mustBeMinLength(attribute, 1), openminds.internal.validator.mustBeListOfUniqueItems(attribute)}
 
         % Add the previous subject state.
         descendedFrom (1,:) openminds.core.research.SubjectState ...
@@ -80,7 +80,7 @@ classdef SubjectState < openminds.Node
 
         % Add all (human) diseases and/or conditions that the specimen (set) in this state has and/or is a model for.
         pathology (1,:) openminds.internal.mixedtype.subjectstate.Pathology ...
-            {mustBeMinLength(pathology, 1), mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.subjectstate.Pathology()
+            {openminds.internal.validator.mustBeMinLength(pathology, 1), openminds.internal.validator.mustBeListOfUniqueItems(pathology)} = openminds.internal.mixedtype.subjectstate.Pathology()
 
         % If there is a temporal relation between the states of a specimen (set), enter the relative time that has passed between this and the preceding specimen (set) state referenced under 'descendedFrom'.
         relativeTimeIndication (1,:) openminds.internal.mixedtype.subjectstate.RelativeTimeIndication ...

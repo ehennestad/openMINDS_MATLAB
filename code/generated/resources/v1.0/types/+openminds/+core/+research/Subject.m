@@ -40,7 +40,7 @@ classdef Subject < openminds.Node
 
         % Add all subject groups of which this subject is a member.
         isPartOf (1,:) openminds.core.research.SubjectGroup ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Enter a lookup label for this specimen that may help you to more easily find it again.
         lookupLabel (1,:) string ...
@@ -60,7 +60,7 @@ classdef Subject < openminds.Node
 
         % Add all states in which this subject was studied.
         studiedState (1,:) openminds.core.research.SubjectState ...
-            {mustBeMinLength(studiedState, 1), mustBeListOfUniqueItems(studiedState)}
+            {openminds.internal.validator.mustBeMinLength(studiedState, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedState)}
     end
 
     properties (Access = protected)

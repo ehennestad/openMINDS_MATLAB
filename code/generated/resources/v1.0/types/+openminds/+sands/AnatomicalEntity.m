@@ -32,7 +32,7 @@ classdef AnatomicalEntity < openminds.Node
 
         % Add one or several relations of this anatomical entity to other anatomical entities that are used elsewhere to describe (roughly) the same anatomical location.
         otherAnatomicalRelation (1,:) openminds.sands.AnatomicalEntityRelation ...
-            {mustBeMinLength(otherAnatomicalRelation, 1), mustBeListOfUniqueItems(otherAnatomicalRelation)}
+            {openminds.internal.validator.mustBeMinLength(otherAnatomicalRelation, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherAnatomicalRelation)}
     end
 
     properties (Access = protected)

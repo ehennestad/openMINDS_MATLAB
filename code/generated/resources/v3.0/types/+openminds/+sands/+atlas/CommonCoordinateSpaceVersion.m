@@ -110,11 +110,11 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Add all parties that contributed to this common coordinate space version as authors. Note that these authors will overwrite the author list provided for the overarching common coordinate space.
         author (1,:) openminds.internal.mixedtype.commoncoordinatespaceversion.Author ...
-            {mustBeMinLength(author, 1), mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.commoncoordinatespaceversion.Author()
+            {openminds.internal.validator.mustBeMinLength(author, 1), openminds.internal.validator.mustBeListOfUniqueItems(author)} = openminds.internal.mixedtype.commoncoordinatespaceversion.Author()
 
         % Enter the origin (central point where all axes intersect) of this common coordinate space version for two-dimensional spaces as [x, y] or for three-dimensional space as [x, y, z].
         axesOrigin (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(axesOrigin, 2), mustBeMaxLength(axesOrigin, 3), mustBeListOfUniqueItems(axesOrigin)}
+            {openminds.internal.validator.mustBeMinLength(axesOrigin, 2), openminds.internal.validator.mustBeMaxLength(axesOrigin, 3), openminds.internal.validator.mustBeListOfUniqueItems(axesOrigin)}
 
         % Enter the copyright information of this research product version.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -122,11 +122,11 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Add all parties that fulfill the role of a custodian for the research product version (e.g., a research group leader or principle investigator). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the data, metadata, and/or code of the research product version.
         custodian (1,:) openminds.internal.mixedtype.commoncoordinatespaceversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.commoncoordinatespaceversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.commoncoordinatespaceversion.Custodian()
 
         % Add all image files used as visual representation of this common coordinate space version.
         defaultImage (1,:) openminds.core.data.File ...
-            {mustBeMinLength(defaultImage, 1), mustBeListOfUniqueItems(defaultImage)}
+            {openminds.internal.validator.mustBeMinLength(defaultImage, 1), openminds.internal.validator.mustBeListOfUniqueItems(defaultImage)}
 
         % Enter a description (or abstract) of this research product version. Note that this version specific description will overwrite the description for the overarching dataset.
         description (1,:) string ...
@@ -146,7 +146,7 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product version.
         homepage (1,:) string ...
@@ -158,7 +158,7 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Add all common coordinate space versions that can be used alternatively to this common coordinate space version.
         isAlternativeVersionOf (1,:) openminds.sands.atlas.CommonCoordinateSpaceVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the common coordinate space version preceding this common coordinate space version.
         isNewVersionOf (1,:) openminds.sands.atlas.CommonCoordinateSpaceVersion ...
@@ -166,7 +166,7 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.commoncoordinatespaceversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.commoncoordinatespaceversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.commoncoordinatespaceversion.Keyword()
 
         % Add the license of this common coordinate space version.
         license (1,:) openminds.core.data.License ...
@@ -178,19 +178,19 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Enter the internationalized resource identifiers (IRIs) to the related ontological terms matching this common coordinate space version.
         ontologyIdentifier (1,:) string ...
-            {mustBeMinLength(ontologyIdentifier, 1), mustBeListOfUniqueItems(ontologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(ontologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(ontologyIdentifier)}
 
         % Add any other contributions to this research product version that are not covered under 'author'/'developer' or 'custodian'.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add all further publications besides the full documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version).
         relatedPublication (1,:) openminds.internal.mixedtype.commoncoordinatespaceversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.commoncoordinatespaceversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.commoncoordinatespaceversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -202,11 +202,11 @@ classdef CommonCoordinateSpaceVersion < openminds.Node & openminds.internal.mixi
 
         % Enter all channels through which a user can receive support for handling this research product version.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add the specimen that was used for the creation of this common coordinate space version.
         usedSpecimen (1,:) openminds.internal.mixedtype.commoncoordinatespaceversion.UsedSpecimen ...
-            {mustBeMinLength(usedSpecimen, 1), mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.commoncoordinatespaceversion.UsedSpecimen()
+            {openminds.internal.validator.mustBeMinLength(usedSpecimen, 1), openminds.internal.validator.mustBeListOfUniqueItems(usedSpecimen)} = openminds.internal.mixedtype.commoncoordinatespaceversion.UsedSpecimen()
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

@@ -55,7 +55,7 @@ classdef File < openminds.Node
 
         % Add one or several bundles in which this single file can be grouped.
         isPartOf (1,:) openminds.core.data.FileBundle ...
-            {mustBeMinLength(isPartOf, 1), mustBeListOfUniqueItems(isPartOf)}
+            {openminds.internal.validator.mustBeMinLength(isPartOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isPartOf)}
 
         % Enter the name of this single file.
         name (1,:) string ...

@@ -45,7 +45,7 @@ classdef ElectrodeUsage < openminds.Node
 
         % Add all files or file bundles containing additional information about the usage of this device.
         metadataLocation (1,:) openminds.internal.mixedtype.electrodeusage.MetadataLocation ...
-            {mustBeMinLength(metadataLocation, 1), mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.electrodeusage.MetadataLocation()
+            {openminds.internal.validator.mustBeMinLength(metadataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.electrodeusage.MetadataLocation()
 
         % Add the coordinate point that best describes the spatial location of the electrode contact during its use.
         spatialLocation (1,:) openminds.sands.miscellaneous.CoordinatePoint ...

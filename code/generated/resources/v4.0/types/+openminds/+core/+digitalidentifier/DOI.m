@@ -11,7 +11,7 @@ classdef DOI < openminds.Node
     properties (SetObservable)
         % Enter the unique and persistent object identifier provided by the International Digital Object Identifier Foundation ('Digital Object Identifier'; DOI) as an internationalized resource identifier (IRI) following the defined pattern (i.e., 'https://doi.org/' + DOI).
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^https://doi.org/10.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^https://doi.org/10.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+')}
     end
 
     properties (Access = protected)

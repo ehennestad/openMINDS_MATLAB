@@ -18,7 +18,7 @@ classdef Trapezoid < openminds.Node
 
         % Enter the lengths of the major and minor bases of this trapezoid.
         baseLengths (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(baseLengths, 2), mustBeMaxLength(baseLengths, 2)}
+            {openminds.internal.validator.mustBeMinLength(baseLengths, 2), openminds.internal.validator.mustBeMaxLength(baseLengths, 2)}
     end
 
     properties (Access = protected)

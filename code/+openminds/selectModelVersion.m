@@ -47,9 +47,6 @@ function selectModelVersion(versionNumber)
     rootPath = openminds.toolboxdir();
 
     addpath(rootPath)
-    % Property validators are unpackaged functions, so their folder needs to
-    % be on the path in its own right.
-    addpath( fullfile(rootPath, 'validators') )
     addpath( genpath( fullfile(rootPath, 'livescripts') ) )
 
     % Get version number as string matching version numbers of version folders

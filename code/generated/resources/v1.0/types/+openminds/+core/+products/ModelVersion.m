@@ -94,15 +94,15 @@ classdef ModelVersion < openminds.Node
 
         % Add one or several custodians (person or organization) that are responsible for this research product version.
         custodian (1,:) openminds.internal.mixedtype.modelversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.modelversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.modelversion.Custodian()
 
         % If necessary, enter a version specific description (abstract) for this research product version (max. 2000 characters, incl. spaces; no references). If left blank, the research product version will inherit the 'description' of it's corresponding research product.
         description (1,:) string ...
-            {mustBeScalarOrEmpty(description), mustBeValidStringLength(description, 0, 2000)}
+            {mustBeScalarOrEmpty(description), openminds.internal.validator.mustBeValidStringLength(description, 0, 2000)}
 
         % If necessary, add one or several developers (person or organization) that contributed to the code implementation of this model version. Note that these developers will overwrite the once provided in the model product this version belongs to.
         developer (1,:) openminds.internal.mixedtype.modelversion.Developer ...
-            {mustBeMinLength(developer, 1), mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.modelversion.Developer()
+            {openminds.internal.validator.mustBeMinLength(developer, 1), openminds.internal.validator.mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.modelversion.Developer()
 
         % Add the globally unique and persistent digital identifier of this research product version.
         digitalIdentifier (1,:) openminds.internal.mixedtype.modelversion.DigitalIdentifier ...
@@ -122,7 +122,7 @@ classdef ModelVersion < openminds.Node
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Add the uniform resource locator (URL) to the homepage of this research product version.
         homepage (1,:) openminds.core.miscellaneous.URL ...
@@ -134,11 +134,11 @@ classdef ModelVersion < openminds.Node
 
         % Add the data that was used as input for this model version.
         inputData (1,:) openminds.internal.mixedtype.modelversion.InputData ...
-            {mustBeMinLength(inputData, 1), mustBeListOfUniqueItems(inputData)} = openminds.internal.mixedtype.modelversion.InputData()
+            {openminds.internal.validator.mustBeMinLength(inputData, 1), openminds.internal.validator.mustBeListOfUniqueItems(inputData)} = openminds.internal.mixedtype.modelversion.InputData()
 
         % Add all model versions that can be used alternatively to this model version.
         isAlternativeVersionOf (1,:) openminds.core.products.ModelVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the model version preceding this model version.
         isNewVersionOf (1,:) openminds.core.products.ModelVersion ...
@@ -146,27 +146,27 @@ classdef ModelVersion < openminds.Node
 
         % Enter custom keywords to this research product version.
         keyword (1,:) string ...
-            {mustBeMinLength(keyword, 1), mustBeMaxLength(keyword, 5), mustBeListOfUniqueItems(keyword)}
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeMaxLength(keyword, 5), openminds.internal.validator.mustBeListOfUniqueItems(keyword)}
 
         % Add at least one license for this model version.
         license (1,:) openminds.core.data.License ...
-            {mustBeMinLength(license, 1), mustBeListOfUniqueItems(license)}
+            {openminds.internal.validator.mustBeMinLength(license, 1), openminds.internal.validator.mustBeListOfUniqueItems(license)}
 
         % Add the contributions for each involved person or organization going beyond being an author, custodian or developer of this research product version.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add the data that was generated as output of this model version.
         outputData (1,:) openminds.internal.mixedtype.modelversion.OutputData ...
-            {mustBeMinLength(outputData, 1), mustBeListOfUniqueItems(outputData)} = openminds.internal.mixedtype.modelversion.OutputData()
+            {openminds.internal.validator.mustBeMinLength(outputData, 1), openminds.internal.validator.mustBeListOfUniqueItems(outputData)} = openminds.internal.mixedtype.modelversion.OutputData()
 
         % Add further publications besides the documentation (e.g. an original research article) providing the original context for the production of this research product version.
         relatedPublication (1,:) openminds.internal.mixedtype.modelversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.modelversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.modelversion.RelatedPublication()
 
         % Enter the date (actual or intended) of the first broadcast/publication of this research product version.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -174,11 +174,11 @@ classdef ModelVersion < openminds.Node
 
         % Enter a short name (alias) for this research product version (max. 30 characters, no space).
         shortName (1,:) string ...
-            {mustBeScalarOrEmpty(shortName), mustBeValidStringLength(shortName, 0, 30)}
+            {mustBeScalarOrEmpty(shortName), openminds.internal.validator.mustBeValidStringLength(shortName, 0, 30)}
 
         % Enter all channels through which a user can receive support for handling this research product.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

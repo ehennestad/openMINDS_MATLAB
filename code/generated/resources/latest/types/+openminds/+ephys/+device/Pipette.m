@@ -35,7 +35,7 @@ classdef Pipette < openminds.Node
     properties (SetObservable)
         % Add all relevant contributions (e.g., ownership, maintenance) for this device.
         contribution (1,:) openminds.internal.mixedtype.pipette.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)} = openminds.internal.mixedtype.pipette.Contribution()
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)} = openminds.internal.mixedtype.pipette.Contribution()
 
         % Enter a short description of the device. Describe the device itself for a custom-built device or note device-specific peculiarities or deviations from the standard product for a manufacturer-defined device.
         description (1,:) string ...

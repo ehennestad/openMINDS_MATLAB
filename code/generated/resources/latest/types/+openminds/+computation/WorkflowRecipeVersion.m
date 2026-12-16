@@ -90,11 +90,11 @@ classdef WorkflowRecipeVersion < openminds.Node
 
         % Add all individual, organisational, or consortial contributions to this research product version. These values override the inherited values from the version-independent product.
         contribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)}
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)}
 
         % Add all affiliations for the individual contributors to this research product version.
         contributorAffiliation (1,:) openminds.core.actors.Affiliation ...
-            {mustBeMinLength(contributorAffiliation, 1), mustBeListOfUniqueItems(contributorAffiliation)}
+            {openminds.internal.validator.mustBeMinLength(contributorAffiliation, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributorAffiliation)}
 
         % Enter the copyright information of this research product version.
         copyright (1,:) openminds.core.data.Copyright ...
@@ -122,11 +122,11 @@ classdef WorkflowRecipeVersion < openminds.Node
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Add all entities that are components of this workflow recipe version (e.g., other workflow recipe versions or software used in this workflow).
         hasPart (1,:) openminds.internal.mixedtype.workflowrecipeversion.HasPart ...
-            {mustBeMinLength(hasPart, 1), mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.workflowrecipeversion.HasPart()
+            {openminds.internal.validator.mustBeMinLength(hasPart, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.workflowrecipeversion.HasPart()
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product version. This value overrides the inherited value from the version-independent product.
         homepage (1,:) string ...
@@ -142,7 +142,7 @@ classdef WorkflowRecipeVersion < openminds.Node
 
         % Add all workflow recipe versions that can be used alternatively to this workflow recipe version.
         isVariantOf (1,:) openminds.computation.WorkflowRecipeVersion ...
-            {mustBeMinLength(isVariantOf, 1), mustBeListOfUniqueItems(isVariantOf)}
+            {openminds.internal.validator.mustBeMinLength(isVariantOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isVariantOf)}
 
         % Add the version-independent information about this workflow recipe.
         isVersionOf (1,:) openminds.computation.WorkflowRecipe ...
@@ -150,7 +150,7 @@ classdef WorkflowRecipeVersion < openminds.Node
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms. This value overrides the inherited value from the version-independent product.
         keyword (1,:) openminds.internal.mixedtype.workflowrecipeversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.workflowrecipeversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.workflowrecipeversion.Keyword()
 
         % Add the relevant publication status indicating the current lifecycle state of the resource (published, embargoed, disposed, retracted, etc.).
         publicationStatus (1,:) openminds.controlledterms.PublicationStatus ...
@@ -158,11 +158,11 @@ classdef WorkflowRecipeVersion < openminds.Node
 
         % Add all further publications besides the documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version). This value overrides the inherited value from the version-independent product.
         relatedPublication (1,:) openminds.internal.mixedtype.workflowrecipeversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.workflowrecipeversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.workflowrecipeversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -174,11 +174,11 @@ classdef WorkflowRecipeVersion < openminds.Node
 
         % Enter all channels through which a user can receive support for handling this research product version. This value overrides the inherited value from the version-independent product.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add all licenses and available data usage agreements applicable to this product version.
         usageCondition (1,:) openminds.internal.mixedtype.workflowrecipeversion.UsageCondition ...
-            {mustBeMinLength(usageCondition, 1), mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.workflowrecipeversion.UsageCondition()
+            {openminds.internal.validator.mustBeMinLength(usageCondition, 1), openminds.internal.validator.mustBeListOfUniqueItems(usageCondition)} = openminds.internal.mixedtype.workflowrecipeversion.UsageCondition()
 
         % Enter the version identifier of this research product version.
         versionIdentifier (1,:) string ...

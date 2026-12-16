@@ -14,7 +14,7 @@ classdef Contribution < openminds.Node
     properties (SetObservable)
         % Add one or several type of contributions made by the stated contributor.
         contributionType (1,:) openminds.controlledterms.ContributionType ...
-            {mustBeMinLength(contributionType, 1), mustBeListOfUniqueItems(contributionType)}
+            {openminds.internal.validator.mustBeMinLength(contributionType, 1), openminds.internal.validator.mustBeListOfUniqueItems(contributionType)}
 
         % Add the contributing person or organization.
         contributor (1,:) openminds.internal.mixedtype.contribution.Contributor ...

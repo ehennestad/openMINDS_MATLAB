@@ -11,7 +11,7 @@ classdef SingleColor < openminds.Node
     properties (SetObservable)
         % Enter the Hex color code following the define pattern (e.g., #000000 or #C0C0C0).
         value (1,:) string ...
-            {mustBeScalarOrEmpty(value), mustMatchPattern(value, '^#[0-9A-Fa-f]{6}$')}
+            {mustBeScalarOrEmpty(value), openminds.internal.validator.mustMatchPattern(value, '^#[0-9A-Fa-f]{6}$')}
     end
 
     properties (Access = protected)

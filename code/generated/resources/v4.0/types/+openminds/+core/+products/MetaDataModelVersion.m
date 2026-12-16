@@ -94,7 +94,7 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all parties that fulfill the role of a custodian for the research product version (e.g., a research group leader or principle investigator). Custodians are typically the main contact in case of misconduct, obtain permission from the contributors to publish personal information, and maintain the content and quality of the data, metadata, and/or code of the research product version.
         custodian (1,:) openminds.internal.mixedtype.metadatamodelversion.Custodian ...
-            {mustBeMinLength(custodian, 1), mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.metadatamodelversion.Custodian()
+            {openminds.internal.validator.mustBeMinLength(custodian, 1), openminds.internal.validator.mustBeListOfUniqueItems(custodian)} = openminds.internal.mixedtype.metadatamodelversion.Custodian()
 
         % Enter a description (or abstract) of this research product version. Note that this version specific description will overwrite the description for the overarching dataset.
         description (1,:) string ...
@@ -102,7 +102,7 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all parties that developed this (meta)data model version. Note that these developers will overwrite the developer list provided for the overarching (meta)data model.
         developer (1,:) openminds.internal.mixedtype.metadatamodelversion.Developer ...
-            {mustBeMinLength(developer, 1), mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.metadatamodelversion.Developer()
+            {openminds.internal.validator.mustBeMinLength(developer, 1), openminds.internal.validator.mustBeListOfUniqueItems(developer)} = openminds.internal.mixedtype.metadatamodelversion.Developer()
 
         % Add the globally unique and persistent digital identifier of this research product version.
         digitalIdentifier (1,:) openminds.internal.mixedtype.metadatamodelversion.DigitalIdentifier ...
@@ -118,7 +118,7 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all funding information of this research product version.
         funding (1,:) openminds.core.miscellaneous.Funding ...
-            {mustBeMinLength(funding, 1), mustBeListOfUniqueItems(funding)}
+            {openminds.internal.validator.mustBeMinLength(funding, 1), openminds.internal.validator.mustBeListOfUniqueItems(funding)}
 
         % Enter the internationalized resource identifier (IRI) to the homepage of this research product version.
         homepage (1,:) string ...
@@ -130,7 +130,7 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all (meta)data model versions that can be used alternatively to this (meta)data model version.
         isAlternativeVersionOf (1,:) openminds.core.products.MetaDataModelVersion ...
-            {mustBeMinLength(isAlternativeVersionOf, 1), mustBeListOfUniqueItems(isAlternativeVersionOf)}
+            {openminds.internal.validator.mustBeMinLength(isAlternativeVersionOf, 1), openminds.internal.validator.mustBeListOfUniqueItems(isAlternativeVersionOf)}
 
         % Add the (meta)data version preceding this (meta)data model version.
         isNewVersionOf (1,:) openminds.core.products.MetaDataModelVersion ...
@@ -138,7 +138,7 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all relevant keywords to this research product version either by adding controlled terms or by suggesting new terms.
         keyword (1,:) openminds.internal.mixedtype.metadatamodelversion.Keyword ...
-            {mustBeMinLength(keyword, 1), mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.metadatamodelversion.Keyword()
+            {openminds.internal.validator.mustBeMinLength(keyword, 1), openminds.internal.validator.mustBeListOfUniqueItems(keyword)} = openminds.internal.mixedtype.metadatamodelversion.Keyword()
 
         % Add the license of this (meta)data model version.
         license (1,:) openminds.core.data.License ...
@@ -146,15 +146,15 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add any other contributions to this research product version that are not covered under 'author'/'developer' or 'custodian'.
         otherContribution (1,:) openminds.core.actors.Contribution ...
-            {mustBeMinLength(otherContribution, 1), mustBeListOfUniqueItems(otherContribution)}
+            {openminds.internal.validator.mustBeMinLength(otherContribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherContribution)}
 
         % Add all further publications besides the full documentation that provide the original context for the production of this research product version (e.g., an original research article that used or produced the data of this research product version).
         relatedPublication (1,:) openminds.internal.mixedtype.metadatamodelversion.RelatedPublication ...
-            {mustBeMinLength(relatedPublication, 1), mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.metadatamodelversion.RelatedPublication()
+            {openminds.internal.validator.mustBeMinLength(relatedPublication, 1), openminds.internal.validator.mustBeListOfUniqueItems(relatedPublication)} = openminds.internal.mixedtype.metadatamodelversion.RelatedPublication()
 
         % Enter the date (actual or intended) on which this research product version was first release, formatted as 'YYYY-MM-DD'.
         releaseDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(releaseDate), mustBeValidDate(releaseDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(releaseDate), openminds.internal.validator.mustBeValidDate(releaseDate)} = datetime.empty(1,0)
 
         % Add the file repository of this research product version.
         repository (1,:) openminds.core.data.FileRepository ...
@@ -162,7 +162,7 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all content types in which (meta)data compliant with this (meta)data model version can be stored in.
         serializationFormat (1,:) openminds.core.data.ContentType ...
-            {mustBeMinLength(serializationFormat, 1), mustBeListOfUniqueItems(serializationFormat)}
+            {openminds.internal.validator.mustBeMinLength(serializationFormat, 1), openminds.internal.validator.mustBeListOfUniqueItems(serializationFormat)}
 
         % Enter a short name (or alias) for this research product version that could be used as a shortened display title (e.g., for web services with too little space to display the full name).
         shortName (1,:) string ...
@@ -170,11 +170,11 @@ classdef MetaDataModelVersion < openminds.Node
 
         % Add all content types in which the schemas of this (meta)data model version are stored in.
         specificationFormat (1,:) openminds.core.data.ContentType ...
-            {mustBeMinLength(specificationFormat, 1), mustBeListOfUniqueItems(specificationFormat)}
+            {openminds.internal.validator.mustBeMinLength(specificationFormat, 1), openminds.internal.validator.mustBeListOfUniqueItems(specificationFormat)}
 
         % Enter all channels through which a user can receive support for handling this research product version.
         supportChannel (1,:) string ...
-            {mustBeMinLength(supportChannel, 1), mustBeListOfUniqueItems(supportChannel)}
+            {openminds.internal.validator.mustBeMinLength(supportChannel, 1), openminds.internal.validator.mustBeListOfUniqueItems(supportChannel)}
 
         % Add the type of this (meta)data model version.
         type (1,:) openminds.controlledterms.MetaDataModelType ...

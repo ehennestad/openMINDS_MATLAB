@@ -39,7 +39,7 @@ classdef ParcellationEntity < openminds.Node & openminds.internal.mixin.HasContr
 
         % Enter any alternate names, including any alternative abbreviations, for this parcellation entity.
         alternateName (1,:) string ...
-            {mustBeMinLength(alternateName, 1), mustBeListOfUniqueItems(alternateName)}
+            {openminds.internal.validator.mustBeMinLength(alternateName, 1), openminds.internal.validator.mustBeListOfUniqueItems(alternateName)}
 
         % Enter the definition for this parcellation entity.
         definition (1,:) string ...
@@ -47,11 +47,11 @@ classdef ParcellationEntity < openminds.Node & openminds.internal.mixin.HasContr
 
         % Add all anatomical parent structures for this parcellation entity as defined within the corresponding brain atlas.
         hasParent (1,:) openminds.sands.atlas.ParcellationEntity ...
-            {mustBeMinLength(hasParent, 1), mustBeListOfUniqueItems(hasParent)}
+            {openminds.internal.validator.mustBeMinLength(hasParent, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasParent)}
 
         % Add all versions of this parcellation entity.
         hasVersion (1,:) openminds.sands.atlas.ParcellationEntityVersion ...
-            {mustBeMinLength(hasVersion, 1), mustBeListOfUniqueItems(hasVersion)}
+            {openminds.internal.validator.mustBeMinLength(hasVersion, 1), openminds.internal.validator.mustBeListOfUniqueItems(hasVersion)}
 
         % Enter a lookup label for this parcellation entity that may help you to find this instance more easily.
         lookupLabel (1,:) string ...
@@ -63,7 +63,7 @@ classdef ParcellationEntity < openminds.Node & openminds.internal.mixin.HasContr
 
         % Enter the internationalized resource identifiers (IRIs) to the related ontological terms matching this parcellation entity.
         ontologyIdentifier (1,:) string ...
-            {mustBeMinLength(ontologyIdentifier, 1), mustBeListOfUniqueItems(ontologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(ontologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(ontologyIdentifier)}
 
         % Add the related anatomical entity as defined by the UBERON ontology.
         relatedUBERONTerm (1,:) openminds.internal.mixedtype.parcellationentity.RelatedUBERONTerm ...

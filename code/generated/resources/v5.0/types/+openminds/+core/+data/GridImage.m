@@ -41,7 +41,7 @@ classdef GridImage < openminds.Node
 
         % Enter the dimension of this grid image in pixels.
         dimension (1,:) int64 ...
-            {mustBeMinLength(dimension, 2), mustBeMaxLength(dimension, 2)}
+            {openminds.internal.validator.mustBeMinLength(dimension, 2), openminds.internal.validator.mustBeMaxLength(dimension, 2)}
 
         % Enter a descriptive name of this grid image preferably matching the filename.
         name (1,:) string ...
@@ -53,7 +53,7 @@ classdef GridImage < openminds.Node
 
         % Enter the physical pixel size for this grid image (in x,y order).
         pixelSize (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(pixelSize, 2), mustBeMaxLength(pixelSize, 2)}
+            {openminds.internal.validator.mustBeMinLength(pixelSize, 2), openminds.internal.validator.mustBeMaxLength(pixelSize, 2)}
     end
 
     properties (Access = protected)

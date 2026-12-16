@@ -29,7 +29,7 @@ classdef MRICoilUsage < openminds.Node
     properties (SetObservable)
         % Only applicable to radiofrequency (RF) coils! Enter the active coil element identifier(s) corresponding to the transmitting and/or receiving elements that were electrically active during this acquisition; the number of identifiers typically matches the number of physical elements in the selected RF coil and may be fewer if some elements were disabled.
         activeElement (1,:) string ...
-            {mustBeMinLength(activeElement, 1), mustBeListOfUniqueItems(activeElement)}
+            {openminds.internal.validator.mustBeMinLength(activeElement, 1), openminds.internal.validator.mustBeListOfUniqueItems(activeElement)}
 
         % Add the MRI Coil used.
         device (1,:) openminds.neuroimaging.device.MRICoil ...
@@ -41,7 +41,7 @@ classdef MRICoilUsage < openminds.Node
 
         % Add all files or file bundles containing additional information about the usage of this device.
         metadataLocation (1,:) openminds.internal.mixedtype.mricoilusage.MetadataLocation ...
-            {mustBeMinLength(metadataLocation, 1), mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.mricoilusage.MetadataLocation()
+            {openminds.internal.validator.mustBeMinLength(metadataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.mricoilusage.MetadataLocation()
 
         % Add the anatomical mounting location of the coil, indicating where the coil was positioned on or around the subject (for example, head, neck, knee, or torso). This information is typically applicable to radiofrequency (RF) coils and may be omitted for gradient or shim systems.
         mountingLocation (1,:) openminds.controlledterms.ExternalBodyRegion ...

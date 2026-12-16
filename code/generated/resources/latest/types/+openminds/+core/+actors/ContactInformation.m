@@ -11,7 +11,7 @@ classdef ContactInformation < openminds.Node
     properties (SetObservable)
         % Enter all relevant contact email addresses.
         email (1,:) string ...
-            {mustBeMinLength(email, 1), mustBeListOfUniqueItems(email)}
+            {openminds.internal.validator.mustBeMinLength(email, 1), openminds.internal.validator.mustBeListOfUniqueItems(email)}
     end
 
     properties (Access = protected)

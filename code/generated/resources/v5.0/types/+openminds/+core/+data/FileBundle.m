@@ -40,11 +40,11 @@ classdef FileBundle < openminds.Node
 
         % Add all entities that defined which files were grouped into this file bundle. Note that the schema types of the instances stated here, need to match the ones stated under 'groupingType'.
         groupedBy (1,:) openminds.internal.mixedtype.filebundle.GroupedBy ...
-            {mustBeMinLength(groupedBy, 1), mustBeListOfUniqueItems(groupedBy)} = openminds.internal.mixedtype.filebundle.GroupedBy()
+            {openminds.internal.validator.mustBeMinLength(groupedBy, 1), openminds.internal.validator.mustBeListOfUniqueItems(groupedBy)} = openminds.internal.mixedtype.filebundle.GroupedBy()
 
         % Add all grouping types that were used to define this file bundle. Note that the grouping types define the possible schema type of the instances stated under 'groupedBy'.
         groupingType (1,:) openminds.controlledterms.FileBundleGrouping ...
-            {mustBeMinLength(groupingType, 1), mustBeListOfUniqueItems(groupingType)}
+            {openminds.internal.validator.mustBeMinLength(groupingType, 1), openminds.internal.validator.mustBeListOfUniqueItems(groupingType)}
 
         % Add the hash that was generated for this file bundle.
         hash (1,:) openminds.core.data.Hash ...

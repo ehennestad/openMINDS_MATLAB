@@ -24,7 +24,7 @@ classdef QuantitativeValue < openminds.Node
 
         % Enter the measurement uncertainty of this quantitative value.
         uncertainty (1,:) double ...
-            {mustBeMinLength(uncertainty, 2), mustBeMaxLength(uncertainty, 2)}
+            {openminds.internal.validator.mustBeMinLength(uncertainty, 2), openminds.internal.validator.mustBeMaxLength(uncertainty, 2)}
 
         % Add the unit of measurement of this quantitative value.
         unit (1,:) openminds.controlledterms.UnitOfMeasurement ...

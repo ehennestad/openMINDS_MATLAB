@@ -23,13 +23,13 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
             org = organizationWithTwoIds(); % From oneOffs
             
             % Should pass for property value of unique mixed types
-            mustBeListOfUniqueItems(org.digitalIdentifier)
+            openminds.internal.validator.mustBeListOfUniqueItems(org.digitalIdentifier)
 
             nonUniqueDigitalIdentifiers = [...
                 org.digitalIdentifier, org.digitalIdentifier(1)];
             
             testCase.verifyError(...
-                @() mustBeListOfUniqueItems(nonUniqueDigitalIdentifiers), ...
+                @() openminds.internal.validator.mustBeListOfUniqueItems(nonUniqueDigitalIdentifiers), ...
                 'OPENMINDS_MATLAB:PropertyValidator:InstancesMustBeUnique')
 
             % Simulate unresolved mixed type references.
@@ -39,13 +39,13 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
             uniqueDigitalIdentifiers = [digitalIdentifierA, digitalIdentifierB];
 
             % Should pass for different ids
-            mustBeListOfUniqueItems(uniqueDigitalIdentifiers)
+            openminds.internal.validator.mustBeListOfUniqueItems(uniqueDigitalIdentifiers)
             
             % Verify error for non-unique ids
             digitalIdentifierC = DigitalIdentifier(struct('at_id', '_:000001'));
             nonUniqueDigitalIdentifiers = [uniqueDigitalIdentifiers, digitalIdentifierC];
             testCase.verifyError(...
-                @()  mustBeListOfUniqueItems(nonUniqueDigitalIdentifiers), ...
+                @()  openminds.internal.validator.mustBeListOfUniqueItems(nonUniqueDigitalIdentifiers), ...
                 'OPENMINDS_MATLAB:PropertyValidator:InstancesMustBeUnique')
         end
         
@@ -54,76 +54,77 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
             subjectB = openminds.core.Subject();
 
             % Should pass for unique items
-            mustBeListOfUniqueItems([subjectA, subjectB])
+            openminds.internal.validator.mustBeListOfUniqueItems([subjectA, subjectB])
 
             % Should fail for non-unique items
             testCase.verifyError(...
-                @() mustBeListOfUniqueItems([subjectA, subjectA]), ...
+                @() openminds.internal.validator.mustBeListOfUniqueItems([subjectA, subjectA]), ...
                 'OPENMINDS_MATLAB:PropertyValidator:InstancesMustBeUnique')
         end
 
         function testMustBeListOfUniqueItemsForStrings(testCase)
 
             % Should pass for list of unique string
-            mustBeListOfUniqueItems({'a', 'b'})
+            openminds.internal.validator.mustBeListOfUniqueItems({'a', 'b'})
 
-            mustBeListOfUniqueItems(["a", "b"])
+            openminds.internal.validator.mustBeListOfUniqueItems(["a", "b"])
 
             testCase.verifyError(...
-                @() mustBeListOfUniqueItems({'a', 'a'}), ...
+                @() openminds.internal.validator.mustBeListOfUniqueItems({'a', 'a'}), ...
                 'OPENMINDS_MATLAB:PropertyValidator:ValuesMustBeUnique')
 
             testCase.verifyError(...
-                @() mustBeListOfUniqueItems(["a", "a"]), ...
+                @() openminds.internal.validator.mustBeListOfUniqueItems(["a", "a"]), ...
                 'OPENMINDS_MATLAB:PropertyValidator:ValuesMustBeUnique')
 
             testCase.verifyError(...
-                @() mustBeListOfUniqueItems(["a", "b", "a"]), ...
+                @() openminds.internal.validator.mustBeListOfUniqueItems(["a", "b", "a"]), ...
                 'OPENMINDS_MATLAB:PropertyValidator:ValuesMustBeUnique')
         end
 
         function testMustBeOneOf(testCase)
             % Verify that validator works for the different alias names
-            mustBeOneOf(openminds.core.Person(), 'openminds.Person')
-            mustBeOneOf(openminds.core.Person(), 'openminds.core.Person')
-            mustBeOneOf(openminds.core.Person(), 'openminds.core.actors.Person')
+            openminds.internal.validator.mustBeOneOf(openminds.core.Person(), 'openminds.Person')
+            openminds.internal.validator.mustBeOneOf(openminds.core.Person(), 'openminds.core.Person')
+            openminds.internal.validator.mustBeOneOf(openminds.core.Person(), 'openminds.core.actors.Person')
 
             % Verify that validator works for lists of types 
-            mustBeOneOf(...
+            openminds.internal.validator.mustBeOneOf(...
                 {openminds.core.Person(), openminds.core.Organization}, ...
                 {'openminds.Person', 'openminds.Organization'})
             
             % Verify that validator fails is mismatch of given types and allowed types 
             testCase.verifyError( ...
-                @() mustBeOneOf({openminds.core.Person(), openminds.core.Organization}, {'openminds.Person'}), ...
+                @() openminds.internal.validator.mustBeOneOf( ...
+                    {openminds.core.Person(), openminds.core.Organization}, {'openminds.Person'}), ...
                 'OPENMINDS_MATLAB:PropertyValidators:MustBeTypeOf')
         end
 
         function testMustBeMinAndMaxLength(testCase)
             testValue = 1:5;
 
-            mustBeMinLength(testValue, 5)
-            mustBeMinLength(testValue, 4)
-            mustBeMinLength([], 1)
+            openminds.internal.validator.mustBeMinLength(testValue, 5)
+            openminds.internal.validator.mustBeMinLength(testValue, 4)
+            openminds.internal.validator.mustBeMinLength([], 1)
 
             testCase.verifyError(...
-                @() mustBeMinLength(testValue, 6), ...
+                @() openminds.internal.validator.mustBeMinLength(testValue, 6), ...
                 'OPENMINDS_MATLAB:PropertyValidators:ListIsTooShort')
 
-            mustBeMaxLength(testValue, 5)
-            mustBeMaxLength(testValue, 6)
-            mustBeMaxLength([], 1)
+            openminds.internal.validator.mustBeMaxLength(testValue, 5)
+            openminds.internal.validator.mustBeMaxLength(testValue, 6)
+            openminds.internal.validator.mustBeMaxLength([], 1)
 
             testCase.verifyError(...
-                @() mustBeMaxLength(testValue, 4), ...
+                @() openminds.internal.validator.mustBeMaxLength(testValue, 4), ...
                 'OPENMINDS_MATLAB:PropertyValidators:ListIsTooLong')
         end
 
         function testMustBeValidEmail(testCase)
-            mustBeValidEmail('eivihe@uio.no')
+            openminds.internal.validator.mustBeValidEmail('eivihe@uio.no')
 
             testCase.verifyError(...
-                @() mustBeValidEmail('eivihe@uio'), ...
+                @() openminds.internal.validator.mustBeValidEmail('eivihe@uio'), ...
                 'OPENMINDS_MATLAB:PropertyValidators:InvalidEmail')
         end
 
@@ -131,20 +132,20 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
             testValue = "hello";
             
             % Test function when value exactly matches the required length
-            mustBeValidStringLength(testValue, 1, 5)
+            openminds.internal.validator.mustBeValidStringLength(testValue, 1, 5)
             
             % Test function when value is inside the required length
             % interval
-            mustBeValidStringLength(testValue, 0, 6)
+            openminds.internal.validator.mustBeValidStringLength(testValue, 0, 6)
 
             % Test function when value is too long
             testCase.verifyError(...
-                @() mustBeValidStringLength(testValue, 1, 4), ...
+                @() openminds.internal.validator.mustBeValidStringLength(testValue, 1, 4), ...
                 'OPENMINDS_MATLAB:PropertyValidators:InvalidStringLength')
 
             % Test function when value is too long
             testCase.verifyError(...
-                @() mustBeValidStringLength(testValue, 10, 15), ...
+                @() openminds.internal.validator.mustBeValidStringLength(testValue, 10, 15), ...
                 'OPENMINDS_MATLAB:PropertyValidators:InvalidStringLength')
         end
 
@@ -156,44 +157,45 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
 
 
             % Test function when value is a valid time
-            mustBeValidTime(validTime)
+            openminds.internal.validator.mustBeValidTime(validTime)
 
             % Test function when datetime contains a year
             testCase.verifyWarning(...
-                @() mustBeValidTime(inValidTime), ...
+                @() openminds.internal.validator.mustBeValidTime(inValidTime), ...
                 'OPENMINDS_MATLAB:PropertyValidators:InvalidTime')
 
             % Test function when there is no time info
             testCase.verifyWarning(...
-                @() mustBeValidTime(inValidTimeNoTime), ...
+                @() openminds.internal.validator.mustBeValidTime(inValidTimeNoTime), ...
                 'OPENMINDS_MATLAB:PropertyValidators:InvalidTime')
         end
 
         function testMustBeScalarDateTimeOrTextPasses(testCase, ValidDateTimeValue)
-            testCase.verifyWarningFree(@() mustBeScalarDateTimeOrText(ValidDateTimeValue))
+            testCase.verifyWarningFree(@() openminds.internal.validator.mustBeScalarDateTimeOrText(ValidDateTimeValue))
         end
 
         function testMustBeScalarDateTimeOrTextRefuses(testCase, InvalidDateTimeValue)
-            testCase.verifyError(@() mustBeScalarDateTimeOrText(InvalidDateTimeValue), ...
+            testCase.verifyError(@() openminds.internal.validator.mustBeScalarDateTimeOrText(InvalidDateTimeValue), ...
                 "OPENMINDS_MATLAB:PropertyValidators:InvalidDateTimeValue")
         end
 
         function testMustBeValidDateReadsText(testCase)
-            mustBeValidDate("2024-03-05")
+            openminds.internal.validator.mustBeValidDate("2024-03-05")
 
-            testCase.verifyError(@() mustBeValidDate("2024-03-05T10:00:00"), ...
+            testCase.verifyError(@() openminds.internal.validator.mustBeValidDate("2024-03-05T10:00:00"), ...
                 "OPENMINDS_MATLAB:PropertyValidators:InvalidDate")
-            testCase.verifyError(@() mustBeValidDate("not a date"), ...
+            testCase.verifyError(@() openminds.internal.validator.mustBeValidDate("not a date"), ...
                 "OPENMINDS_MATLAB:PropertyValidators:InvalidDateTimeText")
         end
 
         function testMustBeValidDateTakesDatetimeWithTime(testCase)
         % The time of day of a datetime is left out when it is written.
-            testCase.verifyWarningFree(@() mustBeValidDate(datetime(2024, 3, 5, 10, 30, 0)))
+            testCase.verifyWarningFree( ...
+                @() openminds.internal.validator.mustBeValidDate(datetime(2024, 3, 5, 10, 30, 0)))
         end
 
         function testMustBeValidTimeRefusesUnreadableText(testCase)
-            testCase.verifyError(@() mustBeValidTime("not a date"), ...
+            testCase.verifyError(@() openminds.internal.validator.mustBeValidTime("not a date"), ...
                 "OPENMINDS_MATLAB:PropertyValidators:InvalidDateTimeText")
         end
     end

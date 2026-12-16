@@ -23,7 +23,7 @@ classdef LaunchConfiguration < openminds.Node
     properties (SetObservable)
         % Enter all command line arguments for this launch configuration.
         argument (1,:) string ...
-            {mustBeMinLength(argument, 1)}
+            {openminds.internal.validator.mustBeMinLength(argument, 1)}
 
         % Enter a short text describing this launch configuration.
         description (1,:) string ...

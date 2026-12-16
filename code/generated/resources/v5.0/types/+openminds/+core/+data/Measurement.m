@@ -35,11 +35,11 @@ classdef Measurement < openminds.Node
 
         % Enter the date and time on which this measurement was made, formatted as '2023-02-07T16:00:00+00:00'.
         timestamp (1,:)  ...
-            {mustBeScalarDateTimeOrText(timestamp)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(timestamp)} = datetime.empty(1,0)
 
         % Enter all values that were measured at the same time and are of the same measured quantity.
         value (1,:) openminds.internal.mixedtype.measurement.Value ...
-            {mustBeMinLength(value, 1), mustBeListOfUniqueItems(value)} = openminds.internal.mixedtype.measurement.Value()
+            {openminds.internal.validator.mustBeMinLength(value, 1), openminds.internal.validator.mustBeListOfUniqueItems(value)} = openminds.internal.mixedtype.measurement.Value()
     end
 
     properties (Access = protected)

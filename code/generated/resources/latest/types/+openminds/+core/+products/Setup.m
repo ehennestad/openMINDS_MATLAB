@@ -30,7 +30,7 @@ classdef Setup < openminds.Node
 
         % Add all components, including other setups, that are part of this setup. Note that a setup should not be only composed of software.
         hasPart (1,:) openminds.internal.mixedtype.setup.HasPart ...
-            {mustBeMinLength(hasPart, 2), mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.setup.HasPart()
+            {openminds.internal.validator.mustBeMinLength(hasPart, 2), openminds.internal.validator.mustBeListOfUniqueItems(hasPart)} = openminds.internal.mixedtype.setup.HasPart()
 
         % Enter the geographic location of this setup. This may include room number, building, institution and/or city.
         location (1,:) string ...
@@ -38,7 +38,7 @@ classdef Setup < openminds.Node
 
         % Add the manufacturer (private or industrial) that constructed this setup.
         manufacturer (1,:) openminds.internal.mixedtype.setup.Manufacturer ...
-            {mustBeMinLength(manufacturer, 1), mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.setup.Manufacturer()
+            {openminds.internal.validator.mustBeMinLength(manufacturer, 1), openminds.internal.validator.mustBeListOfUniqueItems(manufacturer)} = openminds.internal.mixedtype.setup.Manufacturer()
 
         % Enter a descriptive name for this setup.
         name (1,:) string ...
@@ -46,7 +46,7 @@ classdef Setup < openminds.Node
 
         % Add all types that describe this setup.
         type (1,:) openminds.controlledterms.SetupType ...
-            {mustBeMinLength(type, 1), mustBeListOfUniqueItems(type)}
+            {openminds.internal.validator.mustBeMinLength(type, 1), openminds.internal.validator.mustBeListOfUniqueItems(type)}
     end
 
     properties (Access = protected)

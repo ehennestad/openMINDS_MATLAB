@@ -17,7 +17,7 @@ classdef Electrode < openminds.Node
     properties (SetObservable)
         % Add one or several electrical contacts of this electrode.
         electrodeContact (1,:) openminds.sands.nonatlas.ElectrodeContact ...
-            {mustBeMinLength(electrodeContact, 1), mustBeListOfUniqueItems(electrodeContact)}
+            {openminds.internal.validator.mustBeMinLength(electrodeContact, 1), openminds.internal.validator.mustBeListOfUniqueItems(electrodeContact)}
 
         % Enter the identifier used for this electrode within the file it is stored in.
         internalIdentifier (1,:) string ...

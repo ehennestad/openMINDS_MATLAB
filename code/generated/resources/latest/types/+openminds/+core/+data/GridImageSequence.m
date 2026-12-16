@@ -47,7 +47,7 @@ classdef GridImageSequence < openminds.Node
 
         % Enter the common dimension of the consecutive grid images (frames) in pixels.
         dimension (1,:) int64 ...
-            {mustBeMinLength(dimension, 2), mustBeMaxLength(dimension, 2)}
+            {openminds.internal.validator.mustBeMinLength(dimension, 2), openminds.internal.validator.mustBeMaxLength(dimension, 2)}
 
         % Enter a descriptive name of this grid image sequence preferably matching the filename.
         name (1,:) string ...
@@ -63,7 +63,7 @@ classdef GridImageSequence < openminds.Node
 
         % Enter the common physical pixel size for the consecutive grid images (frames) (in x,y order).
         pixelSize (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(pixelSize, 2), mustBeMaxLength(pixelSize, 2)}
+            {openminds.internal.validator.mustBeMinLength(pixelSize, 2), openminds.internal.validator.mustBeMaxLength(pixelSize, 2)}
 
         % Enter the rate at which consecutive grid images (frames) are captured in a sequence, preferably measured in Hertz (Hz).
         temporalSamplingFrequency (1,:) openminds.core.miscellaneous.QuantitativeValue ...

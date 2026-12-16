@@ -18,11 +18,11 @@ classdef (Abstract) ControlledTerm < openminds.base.ControlledTerm
 
         % Enter all internationalized resource identifiers (IRIs) pointing to cross-references to external databases or registries that are equivalent to this term (e.g., Wikidata). Do not repeat the preferred cross-reference.
         otherCrossReference (1,:) string ...
-            {mustBeMinLength(otherCrossReference, 1), mustBeListOfUniqueItems(otherCrossReference)}
+            {openminds.internal.validator.mustBeMinLength(otherCrossReference, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherCrossReference)}
 
         % Enter all internationalized resource identifiers (IRIs) pointing to ontology entries that are equivalent to this term (e.g., UBERON). Do not repeat the preferred ontology identifier.
         otherOntologyIdentifier (1,:) string ...
-            {mustBeMinLength(otherOntologyIdentifier, 1), mustBeListOfUniqueItems(otherOntologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(otherOntologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(otherOntologyIdentifier)}
 
         % Enter the internationalized resource identifier (IRI) pointing to the preferred cross-reference to an external database or registry (e.g., KnowledgeSpace).
         preferredCrossReference (1,:) string ...
@@ -34,7 +34,7 @@ classdef (Abstract) ControlledTerm < openminds.base.ControlledTerm
 
         % Enter one or several synonyms (including abbreviations) for this controlled term.
         synonym (1,:) string ...
-            {mustBeMinLength(synonym, 1), mustBeListOfUniqueItems(synonym)}
+            {openminds.internal.validator.mustBeMinLength(synonym, 1), openminds.internal.validator.mustBeListOfUniqueItems(synonym)}
     end
 
     methods

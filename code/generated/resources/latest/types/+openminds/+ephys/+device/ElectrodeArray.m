@@ -45,7 +45,7 @@ classdef ElectrodeArray < openminds.Node
 
         % Add all relevant contributions (e.g., ownership, maintenance) for this device.
         contribution (1,:) openminds.internal.mixedtype.electrodearray.Contribution ...
-            {mustBeMinLength(contribution, 1), mustBeListOfUniqueItems(contribution)} = openminds.internal.mixedtype.electrodearray.Contribution()
+            {openminds.internal.validator.mustBeMinLength(contribution, 1), openminds.internal.validator.mustBeListOfUniqueItems(contribution)} = openminds.internal.mixedtype.electrodearray.Contribution()
 
         % Enter a short description of the device. Describe the device itself for a custom-built device or note device-specific peculiarities or deviations from the standard product for a manufacturer-defined device.
         description (1,:) string ...
@@ -53,7 +53,7 @@ classdef ElectrodeArray < openminds.Node
 
         % Enter the identifiers for each electrode of this electrode array. Note that the number of identifiers should match the number of electrodes of the array as stated under 'numberOfElectrodes'.
         electrodeIdentifier (1,:) string ...
-            {mustBeMinLength(electrodeIdentifier, 2), mustBeListOfUniqueItems(electrodeIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(electrodeIdentifier, 2), openminds.internal.validator.mustBeListOfUniqueItems(electrodeIdentifier)}
 
         % Add the insulator material of this electrode array.
         insulatorMaterial (1,:) openminds.internal.mixedtype.electrodearray.InsulatorMaterial ...

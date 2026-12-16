@@ -33,7 +33,7 @@ classdef SubjectGroup < openminds.Node
 
         % Add the biological sex of all specimen in this set.
         biologicalSex (1,:) openminds.controlledterms.BiologicalSex ...
-            {mustBeMinLength(biologicalSex, 1), mustBeListOfUniqueItems(biologicalSex)}
+            {openminds.internal.validator.mustBeMinLength(biologicalSex, 1), openminds.internal.validator.mustBeListOfUniqueItems(biologicalSex)}
 
         % Enter the identifier (or label) of this specimen set that is used within the corresponding data files to identify this specimen set.
         internalIdentifier (1,:) string ...
@@ -49,11 +49,11 @@ classdef SubjectGroup < openminds.Node
 
         % Add the species and/or strain (a sub-type of a genetic variant of species) of all specimen in this set.
         species (1,:) openminds.internal.mixedtype.subjectgroup.Species ...
-            {mustBeMinLength(species, 1), mustBeListOfUniqueItems(species)} = openminds.internal.mixedtype.subjectgroup.Species()
+            {openminds.internal.validator.mustBeMinLength(species, 1), openminds.internal.validator.mustBeListOfUniqueItems(species)} = openminds.internal.mixedtype.subjectgroup.Species()
 
         % Add all states in which this subject group was studied.
         studiedState (1,:) openminds.core.research.SubjectGroupState ...
-            {mustBeMinLength(studiedState, 1), mustBeListOfUniqueItems(studiedState)}
+            {openminds.internal.validator.mustBeMinLength(studiedState, 1), openminds.internal.validator.mustBeListOfUniqueItems(studiedState)}
     end
 
     properties (Access = protected)

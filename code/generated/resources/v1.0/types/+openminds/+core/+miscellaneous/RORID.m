@@ -11,7 +11,7 @@ classdef RORID < openminds.Node
     properties (SetObservable)
         % Enter the resolvable identifier (IRI) of the Research Organization Registry.
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^https://ror.org/0([0-9]|[^ILO]|[a-z]){6}[0-9]{2}$')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^https://ror.org/0([0-9]|[^ILO]|[a-z]){6}[0-9]{2}$')}
     end
 
     properties (Access = protected)

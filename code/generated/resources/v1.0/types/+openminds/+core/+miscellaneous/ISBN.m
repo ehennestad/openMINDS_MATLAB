@@ -11,7 +11,7 @@ classdef ISBN < openminds.Node
     properties (SetObservable)
         % Enter the International Standard Book Number (ISBN-13) of the International ISBN Agency.
         identifier (1,:) string ...
-            {mustBeScalarOrEmpty(identifier), mustMatchPattern(identifier, '^([0-9]{3}-|)[0-9]{1}-[0-9]{3}-[0-9]{5}-[0-9]{1}$')}
+            {mustBeScalarOrEmpty(identifier), openminds.internal.validator.mustMatchPattern(identifier, '^([0-9]{3}-|)[0-9]{1}-[0-9]{3}-[0-9]{5}-[0-9]{1}$')}
     end
 
     properties (Access = protected)

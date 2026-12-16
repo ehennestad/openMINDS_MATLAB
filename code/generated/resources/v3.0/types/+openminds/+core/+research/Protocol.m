@@ -35,11 +35,11 @@ classdef Protocol < openminds.Node
 
         % Add all stimulus types used with this protocol.
         stimulusType (1,:) openminds.internal.mixedtype.protocol.StimulusType ...
-            {mustBeMinLength(stimulusType, 1), mustBeListOfUniqueItems(stimulusType)} = openminds.internal.mixedtype.protocol.StimulusType()
+            {openminds.internal.validator.mustBeMinLength(stimulusType, 1), openminds.internal.validator.mustBeListOfUniqueItems(stimulusType)} = openminds.internal.mixedtype.protocol.StimulusType()
 
         % Add all techniques (including stimulation approaches and/or techniques) that were used in this protocol.
         technique (1,:) openminds.internal.mixedtype.protocol.Technique ...
-            {mustBeMinLength(technique, 1), mustBeListOfUniqueItems(technique)} = openminds.internal.mixedtype.protocol.Technique()
+            {openminds.internal.validator.mustBeMinLength(technique, 1), openminds.internal.validator.mustBeListOfUniqueItems(technique)} = openminds.internal.mixedtype.protocol.Technique()
     end
 
     properties (Access = protected)

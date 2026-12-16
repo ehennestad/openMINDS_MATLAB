@@ -46,7 +46,7 @@ classdef SlicingDeviceUsage < openminds.Node
 
         % Add all files or file bundles containing additional information about the usage of this device.
         metadataLocation (1,:) openminds.internal.mixedtype.slicingdeviceusage.MetadataLocation ...
-            {mustBeMinLength(metadataLocation, 1), mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.slicingdeviceusage.MetadataLocation()
+            {openminds.internal.validator.mustBeMinLength(metadataLocation, 1), openminds.internal.validator.mustBeListOfUniqueItems(metadataLocation)} = openminds.internal.mixedtype.slicingdeviceusage.MetadataLocation()
 
         % Enter the oscillation amplitude of the blade from the slicing device during its use.
         oscillationAmplitude (1,:) openminds.core.miscellaneous.QuantitativeValue ...
@@ -58,7 +58,7 @@ classdef SlicingDeviceUsage < openminds.Node
 
         % Enter all slicing angles (intentional or unintentional) in relation to the slicing plane used during this activity.
         slicingAngle (1,:) openminds.internal.mixedtype.slicingdeviceusage.SlicingAngle ...
-            {mustBeMinLength(slicingAngle, 1), mustBeMaxLength(slicingAngle, 2)} = openminds.internal.mixedtype.slicingdeviceusage.SlicingAngle()
+            {openminds.internal.validator.mustBeMinLength(slicingAngle, 1), openminds.internal.validator.mustBeMaxLength(slicingAngle, 2)} = openminds.internal.mixedtype.slicingdeviceusage.SlicingAngle()
 
         % Add the anatomical plane that best describes the slicing direction of the tissue sample(s) during the use of this slicing device.
         slicingPlane (1,:) openminds.controlledterms.AnatomicalPlane ...

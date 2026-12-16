@@ -30,7 +30,7 @@ classdef ContentType < openminds.Node
 
         % Enter one or several file extensions associated with this content type.
         fileExtension (1,:) string ...
-            {mustBeMinLength(fileExtension, 1), mustBeListOfUniqueItems(fileExtension)}
+            {openminds.internal.validator.mustBeMinLength(fileExtension, 1), openminds.internal.validator.mustBeListOfUniqueItems(fileExtension)}
 
         % Enter the name (iana-inspired convention) of this content type.
         name (1,:) string ...
@@ -46,7 +46,7 @@ classdef ContentType < openminds.Node
 
         % Enter one or several synonyms of this content type.
         synonym (1,:) string ...
-            {mustBeMinLength(synonym, 1), mustBeListOfUniqueItems(synonym)}
+            {openminds.internal.validator.mustBeMinLength(synonym, 1), openminds.internal.validator.mustBeListOfUniqueItems(synonym)}
     end
 
     properties (Access = protected)

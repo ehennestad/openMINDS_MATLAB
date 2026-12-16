@@ -17,7 +17,7 @@ classdef Affiliation < openminds.Node
     properties (SetObservable)
         % Enter the end date of this affiliation, formatted as 'YYYY-MM-DD'. Leave blank if this affiliation is still current.
         endDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(endDate), mustBeValidDate(endDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(endDate), openminds.internal.validator.mustBeValidDate(endDate)} = datetime.empty(1,0)
 
         % Add the organization or consortium another party was or still is a member of.
         memberOf (1,:) openminds.internal.mixedtype.affiliation.MemberOf ...
@@ -25,7 +25,7 @@ classdef Affiliation < openminds.Node
 
         % Enter the start date of this affiliation, formatted as 'YYYY-MM-DD'.
         startDate (1,:)  ...
-            {mustBeScalarDateTimeOrText(startDate), mustBeValidDate(startDate)} = datetime.empty(1,0)
+            {openminds.internal.validator.mustBeScalarDateTimeOrText(startDate), openminds.internal.validator.mustBeValidDate(startDate)} = datetime.empty(1,0)
     end
 
     properties (Access = protected)

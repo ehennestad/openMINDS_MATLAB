@@ -50,11 +50,11 @@ classdef Strain < openminds.Node
     properties (SetObservable)
         % Enter all identifiers for this strain, excluding its ontological identifiers or RRID (e.g., identifiers from the Mouse Genome Informatics (MGI) database or Rat Genome Database (RGD)).
         alternateIdentifier (1,:) string ...
-            {mustBeMinLength(alternateIdentifier, 1), mustBeListOfUniqueItems(alternateIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(alternateIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(alternateIdentifier)}
 
         % Add the background strain that explains the majority of the genetic background and/or causes the majority of the prominent traits. If two strains contributed equally, state both.
         backgroundStrain (1,:) openminds.core.research.Strain ...
-            {mustBeMinLength(backgroundStrain, 1), mustBeMaxLength(backgroundStrain, 2), mustBeListOfUniqueItems(backgroundStrain)}
+            {openminds.internal.validator.mustBeMinLength(backgroundStrain, 1), openminds.internal.validator.mustBeMaxLength(backgroundStrain, 2), openminds.internal.validator.mustBeListOfUniqueItems(backgroundStrain)}
 
         % Add the breeding type for this strain.
         breedingType (1,:) openminds.controlledterms.BreedingType ...
@@ -70,7 +70,7 @@ classdef Strain < openminds.Node
 
         % Add all (human) diseases and/or conditions that this strain is a model for.
         diseaseModel (1,:) openminds.internal.mixedtype.strain.DiseaseModel ...
-            {mustBeMinLength(diseaseModel, 1), mustBeListOfUniqueItems(diseaseModel)} = openminds.internal.mixedtype.strain.DiseaseModel()
+            {openminds.internal.validator.mustBeMinLength(diseaseModel, 1), openminds.internal.validator.mustBeListOfUniqueItems(diseaseModel)} = openminds.internal.mixedtype.strain.DiseaseModel()
 
         % Add the genetic background type of this strain.
         geneticStrainType (1,:) openminds.controlledterms.GeneticStrainType ...
@@ -78,7 +78,7 @@ classdef Strain < openminds.Node
 
         % Enter the laboratory code assigned by the Institute of Laboratory Animal Research (ILAR) for the investigator or organization that has created this strain following the defined pattern (e.g., Aaa).
         laboratoryCode (1,:) string ...
-            {mustBeScalarOrEmpty(laboratoryCode), mustMatchPattern(laboratoryCode, '^[A-Z]([a-z]?)+$')}
+            {mustBeScalarOrEmpty(laboratoryCode), openminds.internal.validator.mustMatchPattern(laboratoryCode, '^[A-Z]([a-z]?)+$')}
 
         % Enter the name of this strain.
         name (1,:) string ...
@@ -86,7 +86,7 @@ classdef Strain < openminds.Node
 
         % Enter the internationalized resource identifiers (IRIs) to the related ontological terms matching this strain.
         ontologyIdentifier (1,:) string ...
-            {mustBeMinLength(ontologyIdentifier, 1), mustBeListOfUniqueItems(ontologyIdentifier)}
+            {openminds.internal.validator.mustBeMinLength(ontologyIdentifier, 1), openminds.internal.validator.mustBeListOfUniqueItems(ontologyIdentifier)}
 
         % Enter a short description for the phenotype of this strain.
         phenotype (1,:) string ...
@@ -102,7 +102,7 @@ classdef Strain < openminds.Node
 
         % Enter any synonyms (including abbreviations) of this strain.
         synonym (1,:) string ...
-            {mustBeMinLength(synonym, 1), mustBeListOfUniqueItems(synonym)}
+            {openminds.internal.validator.mustBeMinLength(synonym, 1), openminds.internal.validator.mustBeListOfUniqueItems(synonym)}
     end
 
     properties (Access = protected)

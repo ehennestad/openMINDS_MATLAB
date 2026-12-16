@@ -26,7 +26,7 @@ classdef BehavioralProtocol < openminds.Node
     properties (SetObservable)
         % Add all sources in which this behavioral protocol is described in detail.
         describedIn (1,:) openminds.internal.mixedtype.behavioralprotocol.DescribedIn ...
-            {mustBeMinLength(describedIn, 1), mustBeListOfUniqueItems(describedIn)} = openminds.internal.mixedtype.behavioralprotocol.DescribedIn()
+            {openminds.internal.validator.mustBeMinLength(describedIn, 1), openminds.internal.validator.mustBeListOfUniqueItems(describedIn)} = openminds.internal.mixedtype.behavioralprotocol.DescribedIn()
 
         % Enter a description of this behavioral protocol.
         description (1,:) string ...
@@ -42,11 +42,11 @@ classdef BehavioralProtocol < openminds.Node
 
         % Add all stimulation approaches and/or techniques used within this behavioral protocol.
         stimulation (1,:) openminds.internal.mixedtype.behavioralprotocol.Stimulation ...
-            {mustBeMinLength(stimulation, 1), mustBeListOfUniqueItems(stimulation)} = openminds.internal.mixedtype.behavioralprotocol.Stimulation()
+            {openminds.internal.validator.mustBeMinLength(stimulation, 1), openminds.internal.validator.mustBeListOfUniqueItems(stimulation)} = openminds.internal.mixedtype.behavioralprotocol.Stimulation()
 
         % Add all stimulus types used within this behavioral protocol.
         stimulusType (1,:) openminds.internal.mixedtype.behavioralprotocol.StimulusType ...
-            {mustBeMinLength(stimulusType, 1), mustBeListOfUniqueItems(stimulusType)} = openminds.internal.mixedtype.behavioralprotocol.StimulusType()
+            {openminds.internal.validator.mustBeMinLength(stimulusType, 1), openminds.internal.validator.mustBeListOfUniqueItems(stimulusType)} = openminds.internal.mixedtype.behavioralprotocol.StimulusType()
     end
 
     properties (Access = protected)

@@ -18,7 +18,7 @@ classdef Triangle < openminds.Node
 
         % Enter the lengths of the two sides meeting at the apex of this triangle.
         legLengths (1,:) openminds.core.miscellaneous.QuantitativeValue ...
-            {mustBeMinLength(legLengths, 2), mustBeMaxLength(legLengths, 2)}
+            {openminds.internal.validator.mustBeMinLength(legLengths, 2), openminds.internal.validator.mustBeMaxLength(legLengths, 2)}
     end
 
     properties (Access = protected)
