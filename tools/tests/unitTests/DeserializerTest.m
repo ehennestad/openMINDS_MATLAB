@@ -1720,8 +1720,10 @@ classdef DeserializerTest < matlab.unittest.TestCase
                 '"sideLength": {"@id": "_:value-1"}}'], DeserializerTest.TypeIRI);
             document = DeserializerTest.collectionDocument(squareNode);
 
+            % The required check of the first round finds the embedded
+            % value without its required properties.
             DeserializerTest.verifyStrictReadFails(testCase, document, ...
-                ["_:square-1", "sideLength", "_:value-1"])
+                ["_:square-1", "sideLength"])
         end
     end
 
