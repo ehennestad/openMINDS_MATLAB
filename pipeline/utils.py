@@ -70,6 +70,11 @@ class InstanceLoader(object):
     def get_instance_versions(self) -> List[str]:
         return os.listdir(self.instances_sources)
 
+    def get_commit(self) -> str:
+        """The commit of the openMINDS_instances clone the instances are read from."""
+        repository_root = os.path.dirname(self.instances_sources)
+        return Repo(repository_root).head.commit.hexsha
+
     def find_instances(self, version:str, schema_name:str=None) -> List[str]:
         instance_paths = _find_all_instances(self.instances_sources, version)
 
@@ -372,6 +377,56 @@ def _get_module_names(schema_loader, version):
         for schema_file in schema_loader.find_schemas(version)
     }
     return sorted(module_names)
+
+
+# Folder of a model version's build that holds its instance snapshot. MATLAB's
+# genpath leaves out folders named "resources", so the snapshot stays off the
+# search path when the version's folder is added to it.
+INSTANCE_SNAPSHOT_FOLDER = os.path.join("resources", "instances")
+
+INSTANCES_REPOSITORY_URL = "https://github.com/openMetadataInitiative/openMINDS_instances"
+
+
+def save_instance_snapshot(version, instance_loader):
+    """Write the instances of a model version as one JSON file per instance folder.
+
+    The instances of openMINDS_instances are stored one document per file, in
+    folders such as terminologies/species. The snapshot holds one file per
+    folder, terminologies/species.json, with the folder's documents as a list
+    sorted by "@id". Keys are sorted and the JSON is indented, so a rebuild
+    gives a readable diff. snapshot.json records the commit of
+    openMINDS_instances that the snapshot was read from.
+
+    A model version without an instance folder, such as v1.0 and v2.0, gets no
+    snapshot.
+    """
+    instance_paths = instance_loader.find_instances(version)
+    if not instance_paths:
+        return
+
+    version_root = os.path.join(instance_loader.instances_sources, version)
+    documents_by_folder = {}
+    for instance_path in instance_paths:
+        folder = os.path.relpath(os.path.dirname(instance_path), version_root)
+        with open(instance_path, "r", encoding="utf-8") as instance_file:
+            documents_by_folder.setdefault(folder, []).append(json.load(instance_file))
+
+    snapshot_root = os.path.join(TARGET_ROOT, version, INSTANCE_SNAPSHOT_FOLDER)
+    for folder, documents in documents_by_folder.items():
+        documents.sort(key=lambda document: document["@id"])
+        _write_json_file(os.path.join(snapshot_root, folder + ".json"), documents)
+
+    _write_json_file(os.path.join(snapshot_root, "snapshot.json"), {
+        "repository": INSTANCES_REPOSITORY_URL,
+        "commit": instance_loader.get_commit(),
+    })
+
+
+def _write_json_file(target_file_path, data):
+    os.makedirs(os.path.dirname(target_file_path), exist_ok=True)
+    with open(target_file_path, "w", encoding="utf-8", newline="\n") as target_file:
+        json.dump(data, target_file, indent=2, sort_keys=True, ensure_ascii=False)
+        target_file.write("\n")
 
 
 def _write_generated_file(target_file_path, text):
