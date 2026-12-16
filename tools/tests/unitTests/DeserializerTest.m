@@ -1552,7 +1552,7 @@ classdef DeserializerTest < matlab.unittest.TestCase
             testCase.verifyLength(instances, 2)
             project = DeserializerTest.findByClass(instances, "openminds.core.products.Project");
             dataset = DeserializerTest.findByClass(instances, "openminds.core.products.Dataset");
-            testCase.verifySameHandle(project.hasPart, dataset)
+            testCase.verifySameHandle(project.hasPart.Instances{1}, dataset)
             testCase.verifyEqual([project.SchemaViolations.Property], "hasPart")
             testCase.verifyEqual([project.SchemaViolations.Identifier], ...
                 "OPENMINDS_MATLAB:PropertyValidators:ListIsTooShort")
