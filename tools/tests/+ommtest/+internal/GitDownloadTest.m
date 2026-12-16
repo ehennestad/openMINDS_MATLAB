@@ -23,8 +23,8 @@ classdef GitDownloadTest < matlab.unittest.TestCase
         % another.
             firstTarget = fullfile(pwd, "first");
             secondTarget = fullfile(pwd, "second");
-            evalc('openminds.internal.utility.git.downloadRepository("TargetDirectory", firstTarget)');
-            evalc('openminds.internal.utility.git.downloadRepository("TargetDirectory", secondTarget)');
+            downloadQuietly(firstTarget)
+            downloadQuietly(secondTarget)
 
             testCase.verifyTrue(isfolder(fullfile(secondTarget, "openMINDS-main")))
         end
@@ -149,4 +149,9 @@ function names = folderNames(folderPath)
     L = dir(folderPath);
     L(startsWith({L.name}, ".")) = [];
     names = string({L.name});
+end
+
+function downloadQuietly(targetDirectory) %#ok<INUSD> used in the evalc text
+% Download the repository into targetDirectory without its progress output.
+    evalc('openminds.internal.utility.git.downloadRepository("TargetDirectory", targetDirectory)');
 end
