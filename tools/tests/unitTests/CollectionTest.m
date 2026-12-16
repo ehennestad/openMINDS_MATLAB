@@ -681,7 +681,7 @@ classdef CollectionTest < matlab.unittest.TestCase
             testCase.verifyEqual(collection.NumNodes, 0)
 
             collection.load();
-            testCase.verifyEqual(collection.NumNodes, length(saved))
+            testCase.verifyEqual(collection.NumNodes, saved.NumNodes)
         end
         
         function testCreateCollectionFromMultipleFiles(testCase)
