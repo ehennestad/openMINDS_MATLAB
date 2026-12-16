@@ -6,10 +6,9 @@ function tf = isInstanceIRI(name)
 %   function verifies if `name` meets the conditions to be identified as an
 %   instance IRI by:
 %
-%       1. Parsing the IRI scheme and host, then checking if they match
-%          the expected base IRI for openMINDS instances.
-%       2. Verifying that the path within the IRI starts with "instances",
-%          indicating a instance.
+%       1. Checking that it starts with an openMINDS base IRI, of either
+%          namespace, followed by a slash.
+%       2. Checking that the first segment of the path is "instances".
 %
 %   Input:
 %       name - A string containing the IRI to be validated as an instance.
@@ -22,25 +21,26 @@ function tf = isInstanceIRI(name)
 %       instanceIRI = "https://openminds.om-i.org/instances/ageCategory/adolescent"
 %       tf = openminds.utility.isInstanceIRI(instanceIRI);
 %
-%   See also: matlab.net.URI, openminds.constant.BaseIRI
+%   See also: openminds.constant.BaseIRI
 
+    % The IRI is compared as text rather than parsed with matlab.net.URI,
+    % which takes about a millisecond. Documents are checked IRI by IRI
+    % while they are read.
+    name = string(name);
     tf = false;
-    if ~startsWith(name, "http")
+
+    if startsWith(name, openminds.constant.BaseIRI(4) + "/")
+        baseIRI = openminds.constant.BaseIRI(4);
+    elseif startsWith(name, openminds.constant.BaseIRI(3) + "/")
+        baseIRI = openminds.constant.BaseIRI(3);
+    else
         return
     end
 
-    URI = matlab.net.URI(name);
-    
-    isValidUrl = sprintf("%s://%s", URI.Scheme, URI.Host) == openminds.constant.BaseIRI("latest") ...
-        || sprintf("%s://%s", URI.Scheme, URI.Host) == openminds.constant.BaseIRI(3);
-    
-    % The path is empty for an IRI with a host and nothing else, and its
-    % first segment is "" for one ending in a slash. Neither names an
-    % instance, and neither may index the first segment.
-    URIPath = string(URI.Path);
-    URIPath(URIPath == "") = [];
+    % Empty segments come from repeated slashes or a trailing slash, and
+    % name nothing.
+    pathSegments = split(extractAfter(name, strlength(baseIRI)), "/");
+    pathSegments(pathSegments == "") = [];
 
-    isInstanceUrl = ~isempty(URIPath) && URIPath(1) == "instances";
-
-    tf = isValidUrl && isInstanceUrl;
+    tf = ~isempty(pathSegments) && pathSegments(1) == "instances";
 end

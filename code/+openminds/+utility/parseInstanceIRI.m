@@ -34,14 +34,14 @@ function varargout = parseInstanceIRI(instanceIRI)
         instanceIRI (1,1) string
     end
 
-    URI = matlab.net.URI(instanceIRI);
-    
-    % Path is an empty double, not a string, for an IRI with a host and
-    % nothing else, so it is converted before being compared or indexed,
-    % as isInstanceIRI does. The error carries an identifier because a
-    % caller holding an arbitrary IRI has to be able to tell this apart
-    % from a genuine failure.
-    URIPath = string(URI.Path);
+    % The path is read as text rather than parsed with matlab.net.URI,
+    % which takes about a millisecond per IRI: it is everything after the
+    % host, and empty segments from repeated or trailing slashes name
+    % nothing. The error carries an identifier because a caller holding an
+    % arbitrary IRI has to be able to tell this apart from a genuine
+    % failure.
+    URIPath = split(extractAfter(instanceIRI, "://"), "/");
+    URIPath = URIPath(2:end);
     URIPath(URIPath=="")=[];
 
     if isempty(URIPath) || URIPath(1) ~= "instances"
