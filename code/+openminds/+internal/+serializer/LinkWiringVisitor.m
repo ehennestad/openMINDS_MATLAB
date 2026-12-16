@@ -89,11 +89,16 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         end
 
         function children = doForEmbeddedEdge(obj, ~, ~, children)
-        % An embedded instance is written inline, so it is never a stub.
-        % It can still hold stubs of its own.
+        % An embedded instance belongs to the node that holds it, so its
+        % edges are expanded without visiting it. A visit would match it
+        % with other instances by identifier: an embedded value written
+        % as a link, {"@id": ...}, carries the identifier of another node,
+        % and whichever of the two was visited first would stand for
+        % both, so the result would depend on the order of the nodes.
+        % The embedded instance can still hold stubs of its own.
 
             for i = 1:numel(children)
-                children{i} = obj.visit(children{i});
+                obj.expandEdges(children{i});
             end
         end
 
