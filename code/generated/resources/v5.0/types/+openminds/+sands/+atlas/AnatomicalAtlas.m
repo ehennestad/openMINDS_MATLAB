@@ -146,8 +146,24 @@ classdef AnatomicalAtlas < openminds.Node & openminds.internal.mixin.HasControll
         function obj = AnatomicalAtlas(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.AnatomicalAtlas
+                propValues.abbreviation
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.fullName
+                propValues.hasTerminology
+                propValues.homepage
+                propValues.howToCite
+                propValues.keyword
+                propValues.ontologyIdentifier
+                propValues.relatedPublication
+                propValues.shortName
+                propValues.supportChannel
+                propValues.usedTaxon
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

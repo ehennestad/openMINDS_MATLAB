@@ -66,8 +66,18 @@ classdef TermSuggestion < openminds.controlledterms.ControlledTerm
         function obj = TermSuggestion(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.TermSuggestion
+                propValues.addExistingTerminology
+                propValues.definition
+                propValues.description
+                propValues.name
+                propValues.otherCrossReference
+                propValues.otherOntologyIdentifier
+                propValues.preferredCrossReference
+                propValues.preferredOntologyIdentifier
+                propValues.suggestNewTerminology
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

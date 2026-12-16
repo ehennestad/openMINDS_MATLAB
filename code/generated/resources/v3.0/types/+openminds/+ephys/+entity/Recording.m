@@ -87,8 +87,16 @@ classdef Recording < openminds.Node
         function obj = Recording(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.ephys.entity.Recording
+                propValues.additionalRemarks
+                propValues.channel
+                propValues.dataLocation
+                propValues.internalIdentifier
+                propValues.name
+                propValues.previousRecording
+                propValues.recordedWith
+                propValues.samplingFrequency
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

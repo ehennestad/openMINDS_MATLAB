@@ -95,8 +95,17 @@ classdef FileBundle < openminds.Node
         function obj = FileBundle(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.data.FileBundle
+                propValues.content
+                propValues.descendedFrom
+                propValues.format
+                propValues.groupedBy
+                propValues.hash
+                propValues.isPartOf
+                propValues.name
+                propValues.patternOfFilenames
+                propValues.storageSize
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

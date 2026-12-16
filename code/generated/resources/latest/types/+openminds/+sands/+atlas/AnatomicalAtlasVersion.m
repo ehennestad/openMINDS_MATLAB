@@ -262,8 +262,39 @@ classdef AnatomicalAtlasVersion < openminds.Node & openminds.internal.mixin.HasC
         function obj = AnatomicalAtlasVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.AnatomicalAtlasVersion
+                propValues.abbreviation
+                propValues.accessibility
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.coordinateFramework
+                propValues.copyright
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.fullName
+                propValues.funding
+                propValues.hasTerminology
+                propValues.homepage
+                propValues.howToCite
+                propValues.isPrecededBy
+                propValues.isVariantOf
+                propValues.isVersionOf
+                propValues.keyword
+                propValues.majorVersionIdentifier
+                propValues.ontologyIdentifier
+                propValues.publicationStatus
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.type
+                propValues.usageCondition
+                propValues.usedSpecimen
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

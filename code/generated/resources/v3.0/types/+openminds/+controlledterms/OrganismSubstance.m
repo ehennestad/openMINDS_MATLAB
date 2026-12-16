@@ -50,8 +50,15 @@ classdef OrganismSubstance < openminds.controlledterms.ControlledTerm
         function obj = OrganismSubstance(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.OrganismSubstance
+                propValues.definition
+                propValues.description
+                propValues.interlexIdentifier
+                propValues.knowledgeSpaceLink
+                propValues.name
+                propValues.preferredOntologyIdentifier
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

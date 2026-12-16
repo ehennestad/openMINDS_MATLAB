@@ -280,8 +280,41 @@ classdef SoftwareVersion < openminds.Node
         function obj = SoftwareVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.products.SoftwareVersion
+                propValues.accessibility
+                propValues.applicationCategory
+                propValues.copyright
+                propValues.custodian
+                propValues.description
+                propValues.developer
+                propValues.device
+                propValues.digitalIdentifier
+                propValues.feature
+                propValues.fullDocumentation
+                propValues.fullName
+                propValues.funding
+                propValues.hasPart
+                propValues.homepage
+                propValues.howToCite
+                propValues.inputFormat
+                propValues.isAlternativeVersionOf
+                propValues.isNewVersionOf
+                propValues.keyword
+                propValues.language
+                propValues.license
+                propValues.operatingSystem
+                propValues.otherContribution
+                propValues.outputFormat
+                propValues.programmingLanguage
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.requirement
+                propValues.shortName
+                propValues.supportChannel
+                propValues.versionIdentifier
+                propValues.versionInnovation
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

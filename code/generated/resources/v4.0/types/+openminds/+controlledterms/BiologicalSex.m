@@ -50,8 +50,15 @@ classdef BiologicalSex < openminds.controlledterms.ControlledTerm
         function obj = BiologicalSex(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.BiologicalSex
+                propValues.definition
+                propValues.description
+                propValues.interlexIdentifier
+                propValues.knowledgeSpaceLink
+                propValues.name
+                propValues.preferredOntologyIdentifier
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

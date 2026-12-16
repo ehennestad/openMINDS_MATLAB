@@ -140,8 +140,23 @@ classdef Model < openminds.Node
         function obj = Model(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.products.Model
+                propValues.abstractionLevel
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.fullName
+                propValues.homepage
+                propValues.howToCite
+                propValues.keyword
+                propValues.relatedPublication
+                propValues.scope
+                propValues.shortName
+                propValues.studyTarget
+                propValues.supportChannel
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

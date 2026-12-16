@@ -47,8 +47,11 @@ classdef BehavioralTask < openminds.Node
         function obj = BehavioralTask(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.research.BehavioralTask
+                propValues.description
+                propValues.fullName
+                propValues.shortName
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

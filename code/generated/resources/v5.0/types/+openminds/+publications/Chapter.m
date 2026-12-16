@@ -154,8 +154,25 @@ classdef Chapter < openminds.Node
         function obj = Chapter(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.publications.Chapter
+                propValues.IRI
+                propValues.abstract
+                propValues.citedPublication
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.creationDate
+                propValues.digitalIdentifier
+                propValues.funding
+                propValues.isPartOf
+                propValues.keyword
+                propValues.modificationDate
+                propValues.name
+                propValues.pagination
+                propValues.publicationDate
+                propValues.usageCondition
+                propValues.versionIdentifier
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

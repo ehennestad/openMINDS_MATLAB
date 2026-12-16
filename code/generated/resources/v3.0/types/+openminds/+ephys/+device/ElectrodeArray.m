@@ -131,8 +131,22 @@ classdef ElectrodeArray < openminds.Node
         function obj = ElectrodeArray(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.ephys.device.ElectrodeArray
+                propValues.conductorMaterial
+                propValues.description
+                propValues.deviceType
+                propValues.digitalIdentifier
+                propValues.electrodeIdentifier
+                propValues.insulatorMaterial
+                propValues.internalIdentifier
+                propValues.intrinsicResistance
+                propValues.lookupLabel
+                propValues.manufacturer
+                propValues.name
+                propValues.numberOfElectrodes
+                propValues.owner
+                propValues.serialNumber
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

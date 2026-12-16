@@ -78,8 +78,15 @@ classdef BrainAtlas < openminds.Node
         function obj = BrainAtlas(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.BrainAtlas
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.fullName
+                propValues.hasVersion
+                propValues.homepage
+                propValues.howToCite
+                propValues.shortName
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

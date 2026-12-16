@@ -62,8 +62,13 @@ classdef LivePaperSection < openminds.Node
         function obj = LivePaperSection(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.publications.LivePaperSection
+                propValues.description
+                propValues.isPartOf
+                propValues.name
+                propValues.order
+                propValues.type
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

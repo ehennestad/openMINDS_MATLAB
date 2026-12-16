@@ -217,8 +217,33 @@ classdef WorkflowRecipeVersion < openminds.Node
         function obj = WorkflowRecipeVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.computation.WorkflowRecipeVersion
+                propValues.accessibility
+                propValues.copyright
+                propValues.custodian
+                propValues.description
+                propValues.developer
+                propValues.digitalIdentifier
+                propValues.format
+                propValues.fullDocumentation
+                propValues.fullName
+                propValues.funding
+                propValues.hasPart
+                propValues.homepage
+                propValues.howToCite
+                propValues.isAlternativeVersionOf
+                propValues.isNewVersionOf
+                propValues.keyword
+                propValues.license
+                propValues.otherContribution
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.versionIdentifier
+                propValues.versionInnovation
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

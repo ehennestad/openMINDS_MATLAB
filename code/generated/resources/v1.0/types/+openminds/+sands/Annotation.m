@@ -104,8 +104,18 @@ classdef Annotation < openminds.Node
         function obj = Annotation(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.Annotation
+                propValues.bestViewPoint
+                propValues.criteria
+                propValues.criteriaQualityType
+                propValues.displayColor
+                propValues.inspiredBy
+                propValues.internalIdentifier
+                propValues.laterality
+                propValues.namingTerm
+                propValues.relatedAtlasTerm
+                propValues.visualizedIn
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

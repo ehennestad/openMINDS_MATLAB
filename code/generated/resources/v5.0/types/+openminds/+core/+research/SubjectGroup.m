@@ -86,8 +86,16 @@ classdef SubjectGroup < openminds.Node
         function obj = SubjectGroup(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.research.SubjectGroup
+                propValues.additionalRemarks
+                propValues.biologicalSex
+                propValues.internalIdentifier
+                propValues.isPartOf
+                propValues.lookupLabel
+                propValues.numberOfSubjects
+                propValues.species
+                propValues.studiedState
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

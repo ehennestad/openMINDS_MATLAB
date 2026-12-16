@@ -79,8 +79,15 @@ classdef GridImage < openminds.Node
         function obj = GridImage(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.data.GridImage
+                propValues.additionalRemarks
+                propValues.coordinateFramework
+                propValues.dataLocation
+                propValues.dimension
+                propValues.name
+                propValues.obtainedWith
+                propValues.pixelSize
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

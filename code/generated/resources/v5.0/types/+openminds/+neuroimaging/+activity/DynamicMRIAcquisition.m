@@ -213,8 +213,32 @@ classdef DynamicMRIAcquisition < openminds.Node
         function obj = DynamicMRIAcquisition(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.neuroimaging.activity.DynamicMRIAcquisition
+                propValues.behavioralProtocol
+                propValues.contrastAgent
+                propValues.customPropertySet
+                propValues.delayTime
+                propValues.description
+                propValues.device
+                propValues.distortionCorrection
+                propValues.endTime
+                propValues.input
+                propValues.isPartOf
+                propValues.lookupLabel
+                propValues.motionCorrection
+                propValues.numberOfDiscardedVolumes
+                propValues.output
+                propValues.performedBy
+                propValues.preparationDesign
+                propValues.protocol
+                propValues.registrationData
+                propValues.specimenOrientation
+                propValues.startTime
+                propValues.studyTarget
+                propValues.targetAnatomy
+                propValues.volumeAcquisitionTime
+                propValues.volumeTiming
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

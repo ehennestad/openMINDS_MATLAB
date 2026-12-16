@@ -58,8 +58,12 @@ classdef TissueCulturePreparation < openminds.Node
         function obj = TissueCulturePreparation(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.specimenprep.activity.TissueCulturePreparation
+                propValues.cultureMedium
+                propValues.cultureType
+                propValues.input
+                propValues.output
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

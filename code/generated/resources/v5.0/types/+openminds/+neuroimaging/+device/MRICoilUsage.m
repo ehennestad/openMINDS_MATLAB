@@ -80,8 +80,15 @@ classdef MRICoilUsage < openminds.Node
         function obj = MRICoilUsage(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.neuroimaging.device.MRICoilUsage
+                propValues.activeElement
+                propValues.device
+                propValues.lookupLabel
+                propValues.metadataLocation
+                propValues.mountingLocation
+                propValues.signalDirectionality
+                propValues.usedSpecimen
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

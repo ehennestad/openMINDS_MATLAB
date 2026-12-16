@@ -169,8 +169,26 @@ classdef PipetteUsage < openminds.Node
         function obj = PipetteUsage(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.ephys.device.PipetteUsage
+                propValues.anatomicalLocation
+                propValues.chlorideReversalPotential
+                propValues.compensationCurrent
+                propValues.device
+                propValues.endMembranePotential
+                propValues.holdingPotential
+                propValues.inputResistance
+                propValues.labelingCompound
+                propValues.liquidJunctionPotential
+                propValues.lookupLabel
+                propValues.metadataLocation
+                propValues.pipetteResistance
+                propValues.pipetteSolution
+                propValues.sealResistance
+                propValues.seriesResistance
+                propValues.spatialLocation
+                propValues.startMembranePotential
+                propValues.usedSpecimen
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

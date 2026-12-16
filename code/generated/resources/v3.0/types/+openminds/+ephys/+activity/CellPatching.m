@@ -158,8 +158,25 @@ classdef CellPatching < openminds.Node
         function obj = CellPatching(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.ephys.activity.CellPatching
+                propValues.bathTemperature
+                propValues.customPropertySet
+                propValues.description
+                propValues.device
+                propValues.endTime
+                propValues.input
+                propValues.isPartOf
+                propValues.lookupLabel
+                propValues.output
+                propValues.performedBy
+                propValues.preparationDesign
+                propValues.protocol
+                propValues.startTime
+                propValues.studyTarget
+                propValues.targetPosition
+                propValues.tissueBathSolution
+                propValues.variation
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

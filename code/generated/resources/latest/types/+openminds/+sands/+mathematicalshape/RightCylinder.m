@@ -42,8 +42,10 @@ classdef RightCylinder < openminds.Node
         function obj = RightCylinder(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.mathematicalshape.RightCylinder
+                propValues.baseDistance
+                propValues.baseShape
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

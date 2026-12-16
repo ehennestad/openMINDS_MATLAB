@@ -240,8 +240,36 @@ classdef ValidationTestVersion < openminds.Node
         function obj = ValidationTestVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.computation.ValidationTestVersion
+                propValues.accessibility
+                propValues.configuration
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.entryPoint
+                propValues.format
+                propValues.fullName
+                propValues.funding
+                propValues.homepage
+                propValues.howToCite
+                propValues.isPrecededBy
+                propValues.isVariantOf
+                propValues.isVersionOf
+                propValues.keyword
+                propValues.publicationStatus
+                propValues.referenceData
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.usageCondition
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

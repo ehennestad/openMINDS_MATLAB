@@ -281,8 +281,41 @@ classdef DatasetVersion < openminds.Node
         function obj = DatasetVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.products.DatasetVersion
+                propValues.accessibility
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.dataType
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.ethicsJurisdiction
+                propValues.experimentalApproach
+                propValues.fullName
+                propValues.funding
+                propValues.homepage
+                propValues.howToCite
+                propValues.inputData
+                propValues.isPrecededBy
+                propValues.isVariantOf
+                propValues.isVersionOf
+                propValues.keyword
+                propValues.preparationType
+                propValues.protocol
+                propValues.publicationStatus
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.studiedSpecimen
+                propValues.studyTarget
+                propValues.supportChannel
+                propValues.technique
+                propValues.usageCondition
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

@@ -142,8 +142,23 @@ classdef CranialWindowPreparation < openminds.Node
         function obj = CranialWindowPreparation(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.specimenprep.activity.CranialWindowPreparation
+                propValues.constructionType
+                propValues.customPropertySet
+                propValues.description
+                propValues.dimension
+                propValues.endTime
+                propValues.input
+                propValues.isPartOf
+                propValues.lookupLabel
+                propValues.output
+                propValues.performedBy
+                propValues.preparationDesign
+                propValues.protocol
+                propValues.reinforcementType
+                propValues.startTime
+                propValues.studyTarget
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

@@ -85,8 +85,16 @@ classdef ParcellationTerminology < openminds.Node
         function obj = ParcellationTerminology(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.ParcellationTerminology
+                propValues.definedIn
+                propValues.fullName
+                propValues.isAlternativeVersionOf
+                propValues.isNewVersionOf
+                propValues.ontologyIdentifier
+                propValues.shortName
+                propValues.versionIdentifier
+                propValues.versionInnovation
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

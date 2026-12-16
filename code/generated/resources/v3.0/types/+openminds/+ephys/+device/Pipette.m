@@ -117,8 +117,20 @@ classdef Pipette < openminds.Node
         function obj = Pipette(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.ephys.device.Pipette
+                propValues.description
+                propValues.deviceType
+                propValues.digitalIdentifier
+                propValues.externalDiameter
+                propValues.internalDiameter
+                propValues.internalIdentifier
+                propValues.lookupLabel
+                propValues.manufacturer
+                propValues.material
+                propValues.name
+                propValues.owner
+                propValues.serialNumber
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

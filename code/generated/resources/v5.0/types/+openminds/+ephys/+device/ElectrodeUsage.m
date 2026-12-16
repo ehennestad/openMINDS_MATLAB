@@ -81,8 +81,15 @@ classdef ElectrodeUsage < openminds.Node
         function obj = ElectrodeUsage(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.ephys.device.ElectrodeUsage
+                propValues.anatomicalLocation
+                propValues.contactResistance
+                propValues.device
+                propValues.lookupLabel
+                propValues.metadataLocation
+                propValues.spatialLocation
+                propValues.usedSpecimen
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

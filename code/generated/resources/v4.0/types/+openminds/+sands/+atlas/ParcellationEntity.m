@@ -92,8 +92,17 @@ classdef ParcellationEntity < openminds.Node & openminds.internal.mixin.HasContr
         function obj = ParcellationEntity(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.ParcellationEntity
+                propValues.abbreviation
+                propValues.alternateName
+                propValues.definition
+                propValues.hasParent
+                propValues.hasVersion
+                propValues.lookupLabel
+                propValues.name
+                propValues.ontologyIdentifier
+                propValues.relatedUBERONTerm
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

@@ -254,8 +254,38 @@ classdef BrainAtlasVersion < openminds.Node & openminds.internal.mixin.HasContro
         function obj = BrainAtlasVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.BrainAtlasVersion
+                propValues.abbreviation
+                propValues.accessibility
+                propValues.author
+                propValues.coordinateSpace
+                propValues.copyright
+                propValues.custodian
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.fullDocumentation
+                propValues.fullName
+                propValues.funding
+                propValues.hasTerminology
+                propValues.homepage
+                propValues.howToCite
+                propValues.isAlternativeVersionOf
+                propValues.isNewVersionOf
+                propValues.keyword
+                propValues.license
+                propValues.majorVersionIdentifier
+                propValues.ontologyIdentifier
+                propValues.otherContribution
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.type
+                propValues.usedSpecimen
+                propValues.versionIdentifier
+                propValues.versionInnovation
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

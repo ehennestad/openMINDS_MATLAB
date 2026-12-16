@@ -80,8 +80,15 @@ classdef SubjectState < openminds.Node
         function obj = SubjectState(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.research.SubjectState
+                propValues.additionalRemarks
+                propValues.age
+                propValues.ageCategory
+                propValues.handedness
+                propValues.lookupLabel
+                propValues.pathology
+                propValues.weight
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

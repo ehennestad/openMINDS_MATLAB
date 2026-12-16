@@ -224,8 +224,34 @@ classdef LivePaperVersion < openminds.Node
         function obj = LivePaperVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.publications.LivePaperVersion
+                propValues.about
+                propValues.accessibility
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.fullName
+                propValues.funding
+                propValues.homepage
+                propValues.howToCite
+                propValues.isPrecededBy
+                propValues.isVariantOf
+                propValues.isVersionOf
+                propValues.keyword
+                propValues.modificationDate
+                propValues.publicationStatus
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.usageCondition
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

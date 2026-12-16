@@ -51,8 +51,15 @@ classdef CranialWindowReinforcementType < openminds.controlledterms.ControlledTe
         function obj = CranialWindowReinforcementType(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.CranialWindowReinforcementType
+                propValues.definition
+                propValues.description
+                propValues.interlexIdentifier
+                propValues.knowledgeSpaceLink
+                propValues.name
+                propValues.preferredOntologyIdentifier
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

@@ -86,8 +86,16 @@ classdef SlicingDevice < openminds.Node
         function obj = SlicingDevice(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.specimenprep.device.SlicingDevice
+                propValues.description
+                propValues.deviceType
+                propValues.digitalIdentifier
+                propValues.lookupLabel
+                propValues.manufacturer
+                propValues.name
+                propValues.owner
+                propValues.serialNumber
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

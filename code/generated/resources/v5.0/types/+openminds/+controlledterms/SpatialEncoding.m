@@ -53,8 +53,16 @@ classdef SpatialEncoding < openminds.controlledterms.ControlledTerm
         function obj = SpatialEncoding(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.SpatialEncoding
+                propValues.definition
+                propValues.description
+                propValues.name
+                propValues.otherCrossReference
+                propValues.otherOntologyIdentifier
+                propValues.preferredCrossReference
+                propValues.preferredOntologyIdentifier
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

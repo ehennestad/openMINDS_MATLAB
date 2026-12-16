@@ -121,8 +121,21 @@ classdef ParcellationEntityVersion < openminds.Node & openminds.internal.mixin.H
         function obj = ParcellationEntityVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.ParcellationEntityVersion
+                propValues.abbreviation
+                propValues.additionalRemarks
+                propValues.alternateName
+                propValues.correctedName
+                propValues.hasAnnotation
+                propValues.hasParent
+                propValues.isVersionOf
+                propValues.lookupLabel
+                propValues.name
+                propValues.ontologyIdentifier
+                propValues.relationAssessment
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

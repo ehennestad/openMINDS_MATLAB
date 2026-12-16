@@ -103,8 +103,18 @@ classdef TissueSampleState < openminds.Node
         function obj = TissueSampleState(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.research.TissueSampleState
+                propValues.additionalRemarks
+                propValues.age
+                propValues.associatedProtocol
+                propValues.attribute
+                propValues.descendedFrom
+                propValues.internalIdentifier
+                propValues.lookupLabel
+                propValues.pathology
+                propValues.relativeTimeIndication
+                propValues.weight
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

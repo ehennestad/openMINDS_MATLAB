@@ -290,8 +290,42 @@ classdef MRIScannerUsage < openminds.Node
         function obj = MRIScannerUsage(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.neuroimaging.device.MRIScannerUsage
+                propValues.MRIWeighting
+                propValues.MTPulseShape
+                propValues.accelerationFactor
+                propValues.device
+                propValues.diffusionEncodingParameters
+                propValues.dwellTime
+                propValues.echoTime
+                propValues.fatSuppressionTechnique
+                propValues.fieldOfView
+                propValues.flipAngle
+                propValues.gradientCorrection
+                propValues.inversionTime
+                propValues.lookupLabel
+                propValues.matrixSize
+                propValues.metadataLocation
+                propValues.numberOfDiscardedVolumes
+                propValues.numberOfExcitations
+                propValues.numberOfSlices
+                propValues.parallelAcquisitionTechnique
+                propValues.phaseEncodingDirection
+                propValues.receiverBandwidth
+                propValues.repetitionTime
+                propValues.sliceAngulation
+                propValues.sliceGap
+                propValues.sliceOrientation
+                propValues.sliceThickness
+                propValues.sliceTiming
+                propValues.spatialEncoding
+                propValues.spoilingTechnique
+                propValues.totalReadOutTime
+                propValues.transmitterBandwidth
+                propValues.usedCoils
+                propValues.usedSpecimen
+                propValues.voxelSize
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

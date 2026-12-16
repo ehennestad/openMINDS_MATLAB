@@ -233,8 +233,35 @@ classdef MetaDataModelVersion < openminds.Node
         function obj = MetaDataModelVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.products.MetaDataModelVersion
+                propValues.accessibility
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.fullName
+                propValues.funding
+                propValues.homepage
+                propValues.howToCite
+                propValues.isPrecededBy
+                propValues.isVariantOf
+                propValues.isVersionOf
+                propValues.keyword
+                propValues.publicationStatus
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.serializationFormat
+                propValues.shortName
+                propValues.specificationFormat
+                propValues.supportChannel
+                propValues.type
+                propValues.usageCondition
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

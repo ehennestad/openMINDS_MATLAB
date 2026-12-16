@@ -131,8 +131,22 @@ classdef Strain < openminds.Node
         function obj = Strain(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.research.Strain
+                propValues.alternateIdentifier
+                propValues.backgroundStrain
+                propValues.breedingType
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.diseaseModel
+                propValues.geneticStrainType
+                propValues.laboratoryCode
+                propValues.name
+                propValues.ontologyIdentifier
+                propValues.phenotype
+                propValues.species
+                propValues.stockNumber
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

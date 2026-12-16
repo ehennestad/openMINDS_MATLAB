@@ -42,8 +42,10 @@ classdef CircularSector < openminds.Node
         function obj = CircularSector(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.mathematicalshape.CircularSector
+                propValues.centralAngle
+                propValues.radius
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

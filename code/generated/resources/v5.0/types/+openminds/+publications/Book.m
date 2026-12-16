@@ -139,8 +139,23 @@ classdef Book < openminds.Node
         function obj = Book(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.publications.Book
+                propValues.IRI
+                propValues.abstract
+                propValues.citedPublication
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.creationDate
+                propValues.digitalIdentifier
+                propValues.funding
+                propValues.keyword
+                propValues.modificationDate
+                propValues.name
+                propValues.publicationDate
+                propValues.usageCondition
+                propValues.versionIdentifier
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

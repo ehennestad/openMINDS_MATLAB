@@ -215,8 +215,33 @@ classdef LearningResource < openminds.Node
         function obj = LearningResource(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.publications.LearningResource
+                propValues.IRI
+                propValues.about
+                propValues.abstract
+                propValues.author
+                propValues.citedPublication
+                propValues.copyright
+                propValues.creationDate
+                propValues.custodian
+                propValues.digitalIdentifier
+                propValues.editor
+                propValues.educationalLevel
+                propValues.funding
+                propValues.keyword
+                propValues.learningOutcome
+                propValues.license
+                propValues.modificationDate
+                propValues.name
+                propValues.order
+                propValues.prerequisite
+                propValues.publicationDate
+                propValues.publisher
+                propValues.requiredTime
+                propValues.topic
+                propValues.type
+                propValues.versionIdentifier
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

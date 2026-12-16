@@ -96,8 +96,17 @@ classdef FileRepository < openminds.Node
         function obj = FileRepository(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.data.FileRepository
+                propValues.IRI
+                propValues.contentTypePattern
+                propValues.format
+                propValues.hash
+                propValues.hostedBy
+                propValues.name
+                propValues.storageSize
+                propValues.structurePattern
+                propValues.type
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

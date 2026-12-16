@@ -263,8 +263,39 @@ classdef CommonCoordinateFrameworkVersion < openminds.Node & openminds.internal.
         function obj = CommonCoordinateFrameworkVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.CommonCoordinateFrameworkVersion
+                propValues.abbreviation
+                propValues.accessibility
+                propValues.anatomicalAxesOrientation
+                propValues.axesOrigin
+                propValues.contribution
+                propValues.contributorAffiliation
+                propValues.copyright
+                propValues.defaultImage
+                propValues.description
+                propValues.digitalIdentifier
+                propValues.documentation
+                propValues.fullName
+                propValues.funding
+                propValues.homepage
+                propValues.howToCite
+                propValues.isPrecededBy
+                propValues.isVariantOf
+                propValues.isVersionOf
+                propValues.keyword
+                propValues.nativeUnit
+                propValues.ontologyIdentifier
+                propValues.publicationStatus
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.usageCondition
+                propValues.usedSpecimen
+                propValues.versionIdentifier
+                propValues.versionSpecification
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

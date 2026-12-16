@@ -87,8 +87,16 @@ classdef ServiceDeployment < openminds.Node
         function obj = ServiceDeployment(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.computation.ServiceDeployment
+                propValues.dependsOn
+                propValues.deploymentType
+                propValues.endTime
+                propValues.name
+                propValues.provides
+                propValues.service
+                propValues.startTime
+                propValues.uses
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

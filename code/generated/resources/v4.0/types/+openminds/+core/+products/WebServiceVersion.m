@@ -209,8 +209,32 @@ classdef WebServiceVersion < openminds.Node
         function obj = WebServiceVersion(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.products.WebServiceVersion
+                propValues.accessibility
+                propValues.copyright
+                propValues.custodian
+                propValues.description
+                propValues.developer
+                propValues.fullDocumentation
+                propValues.fullName
+                propValues.funding
+                propValues.hasPart
+                propValues.homepage
+                propValues.howToCite
+                propValues.inputFormat
+                propValues.isAlternativeVersionOf
+                propValues.isNewVersionOf
+                propValues.keyword
+                propValues.otherContribution
+                propValues.outputFormat
+                propValues.relatedPublication
+                propValues.releaseDate
+                propValues.repository
+                propValues.shortName
+                propValues.supportChannel
+                propValues.versionIdentifier
+                propValues.versionInnovation
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

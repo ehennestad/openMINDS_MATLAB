@@ -37,8 +37,12 @@ classdef SoftwareFeature < openminds.controlledterms.ControlledTerm
         function obj = SoftwareFeature(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.SoftwareFeature
+                propValues.definition
+                propValues.description
+                propValues.name
+                propValues.ontologyIdentifier
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

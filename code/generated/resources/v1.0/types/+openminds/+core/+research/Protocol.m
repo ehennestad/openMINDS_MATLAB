@@ -56,8 +56,12 @@ classdef Protocol < openminds.Node
         function obj = Protocol(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.research.Protocol
+                propValues.description
+                propValues.name
+                propValues.studyOption
+                propValues.technique
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

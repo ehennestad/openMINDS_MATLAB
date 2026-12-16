@@ -116,8 +116,20 @@ classdef AtlasAnnotation < openminds.Node
         function obj = AtlasAnnotation(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.sands.atlas.AtlasAnnotation
+                propValues.bestViewPoint
+                propValues.criteria
+                propValues.criteriaQualityType
+                propValues.displayColor
+                propValues.inspiredBy
+                propValues.internalIdentifier
+                propValues.laterality
+                propValues.lookupLabel
+                propValues.name
+                propValues.versionIdentifier
+                propValues.versionInnovation
+                propValues.visualizedIn
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

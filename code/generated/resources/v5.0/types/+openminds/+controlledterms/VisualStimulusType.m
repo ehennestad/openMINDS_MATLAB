@@ -57,8 +57,16 @@ classdef VisualStimulusType < openminds.controlledterms.ControlledTerm
         function obj = VisualStimulusType(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.VisualStimulusType
+                propValues.definition
+                propValues.description
+                propValues.name
+                propValues.otherCrossReference
+                propValues.otherOntologyIdentifier
+                propValues.preferredCrossReference
+                propValues.preferredOntologyIdentifier
+                propValues.synonym
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

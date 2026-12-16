@@ -78,8 +78,15 @@ classdef MRIScanner < openminds.Node
         function obj = MRIScanner(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.neuroimaging.device.MRIScanner
+                propValues.contribution
+                propValues.description
+                propValues.internalIdentifier
+                propValues.magneticFieldStrength
+                propValues.name
+                propValues.serialNumber
+                propValues.type
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

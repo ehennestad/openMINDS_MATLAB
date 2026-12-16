@@ -37,8 +37,12 @@ classdef FileUsageRole < openminds.controlledterms.ControlledTerm
         function obj = FileUsageRole(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.FileUsageRole
+                propValues.definition
+                propValues.description
+                propValues.name
+                propValues.ontologyIdentifier
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

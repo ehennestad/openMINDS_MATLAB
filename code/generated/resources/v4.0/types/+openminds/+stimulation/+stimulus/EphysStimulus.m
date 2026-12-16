@@ -87,8 +87,16 @@ classdef EphysStimulus < openminds.Node
         function obj = EphysStimulus(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.stimulation.stimulus.EphysStimulus
+                propValues.deliveredBy
+                propValues.description
+                propValues.epoch
+                propValues.generatedBy
+                propValues.internalIdentifier
+                propValues.lookupLabel
+                propValues.specification
+                propValues.type
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

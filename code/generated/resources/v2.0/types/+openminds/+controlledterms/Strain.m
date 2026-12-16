@@ -46,8 +46,13 @@ classdef Strain < openminds.controlledterms.ControlledTerm
         function obj = Strain(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?openminds.controlledterms.Strain
+                propValues.definition
+                propValues.description
+                propValues.identifier
+                propValues.name
+                propValues.ontologyIdentifier
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);

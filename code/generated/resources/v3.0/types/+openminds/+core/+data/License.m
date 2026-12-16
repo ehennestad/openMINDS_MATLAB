@@ -54,8 +54,12 @@ classdef License < openminds.Node & openminds.internal.mixin.HasControlledInstan
         function obj = License(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.core.data.License
+                propValues.fullName
+                propValues.legalCode
+                propValues.shortName
+                propValues.webpage
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})

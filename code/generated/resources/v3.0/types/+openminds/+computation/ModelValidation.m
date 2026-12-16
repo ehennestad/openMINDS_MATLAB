@@ -172,8 +172,27 @@ classdef ModelValidation < openminds.Node
         function obj = ModelValidation(structInstance, propValues)
             arguments
                 structInstance (1,:) {mustBeA(structInstance, 'struct')} = struct.empty
-                propValues.?openminds.computation.ModelValidation
+                propValues.customPropertySet
+                propValues.description
+                propValues.endTime
+                propValues.environment
+                propValues.input
+                propValues.launchConfiguration
+                propValues.lookupLabel
+                propValues.output
+                propValues.performedBy
+                propValues.recipe
+                propValues.resourceUsage
+                propValues.score
+                propValues.startTime
+                propValues.startedBy
+                propValues.status
+                propValues.studyTarget
+                propValues.tag
+                propValues.technique
+                propValues.wasInformedBy
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
             propValues = namedargs2cell(propValues);
             obj@openminds.Node(structInstance, propValues{:})
