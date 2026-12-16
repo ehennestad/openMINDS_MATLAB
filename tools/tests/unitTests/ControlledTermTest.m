@@ -187,14 +187,37 @@ classdef ControlledTermTest < matlab.unittest.TestCase
             testCase.verifyEqual(string(term.id), "_:a-user-defined-term")
         end
 
-        function testUnknownNameWarnsWithAnIdentifier(testCase)
-        % A name that matches no instance is allowed, so that a user defined
-        % term can be read from a document. The warning that says so has an
-        % identifier, so that a caller can detect it.
+        function testUnknownNameIsAnError(testCase)
+        % A controlled term is one of the library instances. A name the
+        % library lacks raises an error, whose message lists the closest
+        % library names.
 
-            testCase.verifyWarning( ...
+            testCase.verifyError( ...
                 @() openminds.controlledterms.Species("notARealInstance"), ...
                 'openMINDS:ControlledTerm:UnknownInstanceName')
+
+            message = "";
+            try
+                openminds.controlledterms.BiologicalSex("mael");
+            catch exception
+                message = exception.message;
+            end
+            testCase.verifySubstring(message, '"mael"')
+            testCase.verifySubstring(message, 'male')
+        end
+
+        function testInstanceIRIWithUnknownNameIsAnError(testCase)
+            IRI = "https://openminds.om-i.org/instances/biologicalSex/notARealInstance";
+            testCase.verifyError( ...
+                @() openminds.controlledterms.BiologicalSex(IRI), ...
+                'openMINDS:ControlledTerm:UnknownInstanceName')
+        end
+
+        function testTermNotInTheLibraryIsCreatedFromValues(testCase)
+            term = openminds.controlledterms.Species( ...
+                name="notARealInstance", definition="A species of my own.");
+            testCase.verifyEqual(term.name, "notARealInstance")
+            testCase.verifyTrue(startsWith(string(term.id), "_:"))
         end
 
         function testStructArrayProducesOneTermPerElement(testCase)

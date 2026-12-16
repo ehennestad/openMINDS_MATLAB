@@ -42,17 +42,12 @@ function instance = instanceFromIRI(IRI)
     [typeEnum, instanceName] = openminds.utility.parseInstanceIRI(IRI);
 
     if contains(typeEnum.ClassName, "controlledterms")
-        % The constructor of a controlled term gives a term with a
-        % blank-node identifier, and a warning, for a name the library
-        % lacks, because a user may define a term of their own. Here the
-        % IRI names a library instance, so a name the library lacks is an
-        % error, as it is for the other types.
-        warningState = warning("off", "openMINDS:ControlledTerm:UnknownInstanceName");
-        restoreWarning = onCleanup(@() warning(warningState));
-        instance = feval(typeEnum.ClassName, IRI);
-        clear restoreWarning
-
-        if startsWith(instance.id, "_:")
+        try
+            instance = feval(typeEnum.ClassName, IRI);
+        catch exception
+            if exception.identifier ~= "openMINDS:ControlledTerm:UnknownInstanceName"
+                rethrow(exception)
+            end
             error("openMINDS:HasControlledInstance:UnknownInstanceName", ...
                 "Could not find data for instance of type ""%s"" with name ""%s""", ...
                 string(typeEnum), instanceName)

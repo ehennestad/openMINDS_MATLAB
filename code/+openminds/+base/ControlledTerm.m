@@ -42,13 +42,13 @@ classdef (Abstract) ControlledTerm < openminds.Node
                         startsWith(instanceSpec, openminds.constant.BaseIRI) ...
                         || openminds.utility.isInstanceIRI(instanceSpec);
 
-                    if isOpenMindsIRI
-                        obj.deserializeFromName(instanceSpec);
-                    elseif openminds.base.ControlledTerm.isLocalFile(instanceSpec)
+                    if ~isOpenMindsIRI && openminds.base.ControlledTerm.isLocalFile(instanceSpec)
                         obj.load(instanceSpec)
                     else
-                        % Deserialize from name of controlled instance
-                        obj.deserializeFromName(instanceSpec);
+                        isFound = obj.deserializeFromName(instanceSpec);
+                        if ~isFound
+                            obj.throwUnknownInstanceName(instanceSpec)
+                        end
                     end
                 elseif isstruct( instanceSpec ) && (isfield(instanceSpec, 'at_id') || isfield(instanceSpec, 'x_id'))
                     numInstances = numel(instanceSpec);
@@ -197,9 +197,9 @@ classdef (Abstract) ControlledTerm < openminds.Node
         function isFound = deserializeFromName(obj, instanceName)
         % deserializeFromName - Populate this term from the library instance of a name or IRI
         %
-        %   isFound is false when the library has no instance of that name.
-        %   An IRI that is not an openMINDS instance IRI becomes the id of
-        %   the term, and counts as found.
+        %   isFound is false when the library has no instance of that name,
+        %   and the term is left unchanged. An IRI that is not an openMINDS
+        %   instance IRI becomes the id of the term, and counts as found.
 
             import openminds.internal.getControlledInstance
             import openminds.internal.utility.getTypeName
@@ -248,11 +248,6 @@ classdef (Abstract) ControlledTerm < openminds.Node
                     return
                 end
             else
-                % A warning rather than an error: a term a user defined
-                % matches no library instance, and takes its values from
-                % the document instead.
-                warning('openMINDS:ControlledTerm:UnknownInstanceName', ...
-                    'No matching instances were found for name "%s".', instanceName)
                 return
             end
 
@@ -269,7 +264,45 @@ classdef (Abstract) ControlledTerm < openminds.Node
         end
     end
 
+    methods (Access = private)
+        function throwUnknownInstanceName(obj, instanceSpec)
+        % throwUnknownInstanceName - Raise the error for a name the library lacks
+        %
+        %   The message lists the library names closest to the given name.
+        %   A term that is not in the library is created from property
+        %   values, such as name and definition, and not from a name.
+
+            instanceName = string(instanceSpec);
+            if openminds.utility.isInstanceIRI(instanceName)
+                [~, instanceName] = openminds.utility.parseInstanceIRI(instanceName);
+            end
+            closestNames = openminds.base.ControlledTerm.findClosestNames( ...
+                string(obj.CONTROLLED_INSTANCES), instanceName);
+
+            error('openMINDS:ControlledTerm:UnknownInstanceName', ...
+                ['The %s library has no instance named "%s". The closest ', ...
+                'names are: %s. To create a term that is not in the ', ...
+                'library, give its property values, such as name="%s".'], ...
+                class(obj), instanceName, strjoin(closestNames, ", "), instanceName)
+        end
+    end
+
     methods (Static, Access = private)
+        function closestNames = findClosestNames(candidateNames, name)
+        % findClosestNames - The three candidate names nearest to a name
+        %
+        %   Distance is the Levenshtein edit distance between lowercase
+        %   names.
+            numClosest = 3;
+            name = lower(char(name));
+            distances = zeros(size(candidateNames));
+            for i = 1:numel(candidateNames)
+                distances(i) = levenshteinDistance(name, lower(char(candidateNames(i))));
+            end
+            [~, order] = sort(distances);
+            closestNames = candidateNames(order(1:min(numClosest, end)));
+        end
+
         function instanceIRI = createControlledInstanceIRI(schemaName, instanceName)
             instanceIRI = openminds.constant.BaseIRI + "/instances/" ...
                 + openminds.base.ControlledTerm.getInstanceTypeName(schemaName) ...
@@ -359,4 +392,19 @@ classdef (Abstract) ControlledTerm < openminds.Node
             end
         end
     end
+end
+
+function distance = levenshteinDistance(a, b)
+% levenshteinDistance - Number of single character edits that turn a into b
+    previousRow = 0:numel(b);
+    for i = 1:numel(a)
+        currentRow = [i, zeros(1, numel(b))];
+        for j = 1:numel(b)
+            substitutionCost = double(a(i) ~= b(j));
+            currentRow(j + 1) = min([previousRow(j + 1) + 1, ...
+                currentRow(j) + 1, previousRow(j) + substitutionCost]);
+        end
+        previousRow = currentRow;
+    end
+    distance = previousRow(end);
 end
