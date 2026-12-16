@@ -37,6 +37,11 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         % that the instance library cannot resolve. Listed like
         % DisallowedLinks.
         UnresolvedLinks = struct('Identifier', {}, 'Reason', {})
+
+        % Links that could not be written back to their property, because
+        % the assignment raised an error. The property keeps the value it
+        % had before wiring. Listed like DisallowedLinks.
+        UnwritableLinks = struct('Identifier', {}, 'Reason', {})
     end
 
     properties (Access = private)
@@ -91,6 +96,34 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         function node = onVisitNode(obj, node)
             if obj.InstancesById.isKey(char(node.id))
                 obj.DocumentNodeIds(end+1) = node.id;
+            end
+        end
+
+        function setEdgeChildren(obj, node, propertyName, children)
+        % setEdgeChildren - Write the wired children back to a property
+        %
+        %   Wiring swaps each child for the instance with its identifier,
+        %   so the list has the values it had when the node was read. In
+        %   a reading scope, a value that breaks a minItems, maxItems or
+        %   uniqueItems rule was kept and recorded in the node's
+        %   SchemaViolations then. The assignment is made inside a frame,
+        %   so the rule is not checked a second time, and the frame's
+        %   records, which repeat that record, are dropped.
+        %
+        %   An assignment that raises an error is recorded in
+        %   UnwritableLinks, and the property keeps its value.
+
+            import openminds.internal.validator.ValidationContext
+
+            if ValidationContext.isReading()
+                closeFrame = ValidationContext.openFrame(); %#ok<NASGU>
+            end
+            try
+                setEdgeChildren@openminds.base.Visitor(obj, node, propertyName, children);
+            catch exception
+                obj.addLinkReason("UnwritableLinks", sprintf( ...
+                    "the links of the property ""%s"" of %s could not be " + ...
+                    "written back: %s", propertyName, class(node), exception.message))
             end
         end
 
@@ -216,7 +249,8 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         function addLinkReason(obj, listName, reason)
         % addLinkReason - Add a reason to a list of links under the current document node
         %
-        %   listName is "DisallowedLinks" or "UnresolvedLinks". A list has
+        %   listName is "DisallowedLinks", "UnresolvedLinks" or
+        %   "UnwritableLinks". A list has
         %   one entry per document node, so the reasons of several links
         %   held by one node are joined.
 
