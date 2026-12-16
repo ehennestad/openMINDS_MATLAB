@@ -23,7 +23,12 @@ function metaType = fromInstance(instance)
 %
 %   See also openminds.introspection.MetaType, openminds.introspection.fromClassName
 
-    registry = openminds.introspection.internal.MetaTypeRegistry.getSingleton();
-    typeClassName = class(instance);
-    metaType = registry(typeClassName);
+    % The registry is kept between calls. Fetching it on every call cost
+    % about 0.5 ms a call while a collection was saved. selectModelVersion
+    % deletes the registry, so a deleted one is fetched again.
+    persistent registry
+    if isempty(registry) || ~isvalid(registry)
+        registry = openminds.introspection.internal.MetaTypeRegistry.getSingleton();
+    end
+    metaType = registry(class(instance));
 end
