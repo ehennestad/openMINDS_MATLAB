@@ -85,6 +85,10 @@ classdef (Abstract) Deserializer < handle
                 endReading = openminds.internal.validator.ValidationContext.startReading(); %#ok<NASGU>
             end
 
+            % Links to the same library instance share one object, which
+            % link wiring would make them do anyway.
+            endCaching = openminds.internal.serializer.LibraryInstanceCache.startRead(); %#ok<NASGU>
+
             [instances, unreadable, dropped] = obj.instantiateAll(rawStructs);
 
             obj.reportUnreadableNodes(unreadable);
