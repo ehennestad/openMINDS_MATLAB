@@ -59,7 +59,7 @@ The toolbox ships every published model version. Select one with `openminds.sele
 
 ### Toolbox and model version
 
-`openminds.startup`, `openminds.selectModelVersion`, `openminds.getModelVersion`, `openminds.version`, `openminds.toolboxdir`, `openminds.toolboxversion`, `openminds.getpref`, `openminds.setpref`, `openminds.utility.Preferences`, and `setup` in the `code` folder.
+`openminds.startup`, `openminds.selectModelVersion`, `openminds.getModelVersion`, `openminds.toolboxdir`, `openminds.toolboxversion`, `openminds.getpref`, `openminds.setpref`, `openminds.utility.Preferences`, and `setup` in the `code` folder.
 
 ### Extension points
 
