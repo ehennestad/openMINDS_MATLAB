@@ -68,24 +68,37 @@ function selectModelVersion(versionNumber)
 
     % Add the selected version. One folder holds its types, mixedtypes,
     % enumerations and the controlled term base class generated for it.
-    addpath(genpath( fullfile(generatedFolder, versionAsString) ))
+    selectedFolder = fullfile(generatedFolder, versionAsString);
+    addpath(genpath( selectedFolder ))
+    assertTypesResolveTo(selectedFolder)
     openminds.internal.getSelectedModelVersion(true);
 
     % MATLAB reads the classes of the selected version only once nothing
     % holds those of the previous one. The type registry holds enumeration
-    % values of the version it was built for, so it is released here: before
-    % the pause that lets the reload happen, and before the instance library
-    % resolves types against the reloaded classes. Its next use rebuilds it.
+    % values of the version it was built for, so it is released here,
+    % before the instance library resolves types against the selected
+    % version's classes. Its next use rebuilds it.
     openminds.introspection.internal.MetaTypeRegistry.notifyModelVersionChanged()
 
-    % Add a second pause for changes to take effect.
-    pause(1) % Ad hoc value. Usually at least 0.3 - 0.4 seconds is necessary
-
     % An instance library already in memory was typed against the previous
-    % model version, so it is rebuilt for the version selected here. This
-    % runs after the pause above so that the types resolve against the
-    % classes just added to the path.
+    % model version, so it is rebuilt for the version selected here.
     openminds.internal.InstanceLibrary.notifyModelVersionChanged(versionAsString)
+end
+
+function assertTypesResolveTo(selectedFolder)
+% assertTypesResolveTo - Error unless the Types enumeration is found in selectedFolder
+%
+%   The enumeration of types is generated for each model version, so the
+%   file MATLAB finds for it on the path tells which version a type name
+%   resolves to.
+    typesFile = string(which("openminds.enum.Types"));
+    if ~startsWith(typesFile, string(selectedFolder) + filesep)
+        error('openminds:selectModelVersion:TypesNotOnPath', ...
+            ['After adding "%s" to the search path, MATLAB finds the ', ...
+            'openMINDS types in "%s". Remove other folders with ', ...
+            'openMINDS types from the search path and select the version again.'], ...
+            selectedFolder, typesFile)
+    end
 end
 
 function versionFolders = listModelVersionFolders(generatedFolder)
