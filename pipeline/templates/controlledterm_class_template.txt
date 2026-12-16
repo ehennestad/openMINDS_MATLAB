@@ -62,8 +62,11 @@ classdef {{ class_name }} < openminds.controlledterms.ControlledTerm
         function obj = {{ class_name }}(instanceSpec, propValues)
             arguments
                 instanceSpec = []
-                propValues.?{{ full_class_name }}
+                {%- for prop in props %}
+                propValues.{{ prop.name }}
+                {%- endfor %}
                 propValues.id (1,1) string
+                propValues.IsReference (1,1) logical
             end
 
             propValues = namedargs2cell(propValues);
