@@ -12,9 +12,10 @@ classdef (Sealed) LibraryInstanceCache
 %   from the same name or IRI are separate objects.
 %
 %   LibraryInstanceCache methods:
-%       startRead - Cache library instances until the returned object is deleted
-%       lookup    - The instance cached for an identifier, or empty
-%       store     - Cache an instance for an identifier
+%       startRead  - Cache library instances until the returned object is deleted
+%       isReadOpen - Whether a read is open
+%       lookup     - The instance cached for an identifier, or empty
+%       store      - Cache an instance for an identifier
 %
 %   See also openminds.base.Deserializer, openminds.instanceFromIRI
 
@@ -35,6 +36,12 @@ classdef (Sealed) LibraryInstanceCache
             state.NumReads = previousNumReads + 1;
             LibraryInstanceCache.accessState(state);
             endRead = onCleanup(@() LibraryInstanceCache.restoreNumReads(previousNumReads));
+        end
+
+        function tf = isReadOpen()
+        % isReadOpen - Whether a read is open
+            state = openminds.internal.serializer.LibraryInstanceCache.accessState();
+            tf = state.NumReads > 0;
         end
 
         function instance = lookup(identifier, className)
@@ -59,6 +66,10 @@ classdef (Sealed) LibraryInstanceCache
 
         function store(identifier, instance)
         % store - Cache an instance for an identifier, if a read is open
+        %
+        %   identifier is the IRI of the link, which can spell the
+        %   instance's own identifier differently, as an IRI of another
+        %   schema version does. The instance is then cached for both.
             arguments
                 identifier (1,1) string
                 instance (1,1) openminds.Node
@@ -68,6 +79,9 @@ classdef (Sealed) LibraryInstanceCache
                 % containers.Map is a handle, so the state need not be
                 % written back.
                 state.Instances(identifier) = instance;
+                if ~isKey(state.Instances, instance.id)
+                    state.Instances(instance.id) = instance;
+                end
             end
         end
     end

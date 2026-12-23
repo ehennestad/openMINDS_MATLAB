@@ -87,8 +87,9 @@ classdef StructAdapter < handle & matlab.mixin.SetGet
         %   rule can be read. This applies to the rules whose validators
         %   report through
         %   openminds.internal.validator.ValidationContext.reportViolation:
-        %   minItems (mustBeMinLength), maxItems (mustBeMaxLength) and
-        %   uniqueItems (mustBeListOfUniqueItems). Each such value is
+        %   minItems (mustBeMinLength), maxItems (mustBeMaxLength),
+        %   uniqueItems (mustBeListOfUniqueItems) and pattern
+        %   (mustMatchPattern). Each such value is
         %   recorded in the hidden property SchemaViolations, a struct
         %   array with one element per violation and the string fields:
         %       Property   - name of the property

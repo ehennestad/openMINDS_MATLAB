@@ -508,7 +508,10 @@ classdef (Abstract) MixedTypeSet < matlab.mixin.indexing.RedefinesParen & ...
         %   turns out not to hold, as happens when an IRI and the library
         %   file it points to spell the name differently; the lookup can
         %   fail in several ways, and all of them mean the same thing here,
-        %   so the cause is reported rather than matched.
+        %   so the cause is reported rather than matched. While a
+        %   deserializer reads a document it is not reported here: link
+        %   wiring looks the reference up again and reports it with the
+        %   node that holds the link, which is not known here.
 
             arguments
                 obj
@@ -522,10 +525,12 @@ classdef (Abstract) MixedTypeSet < matlab.mixin.indexing.RedefinesParen & ...
                     openminds.internal.validator.mustBeOneOf(instance, obj.ALLOWED_TYPES)
                     return
                 catch cause
-                    warning('openMINDS:MixedTypeSet:ControlledInstanceNotFound', ...
-                        ['The controlled instance "%s" could not be taken from ', ...
-                        'the instance library, so the link is kept as a ', ...
-                        'reference. %s'], identifier, cause.message)
+                    if ~openminds.internal.serializer.LibraryInstanceCache.isReadOpen()
+                        warning('openMINDS:MixedTypeSet:ControlledInstanceNotFound', ...
+                            ['The controlled instance "%s" could not be taken from ', ...
+                            'the instance library, so the link is kept as a ', ...
+                            'reference. %s'], identifier, cause.message)
+                    end
                 end
             end
 

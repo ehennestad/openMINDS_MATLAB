@@ -49,7 +49,14 @@ classdef (Abstract) Deserializer < handle
         % Under "warning", a list value that breaks a minItems, maxItems or
         % uniqueItems rule of the schema is kept and recorded in the hidden
         % property SchemaViolations of its node; under "error" such a node
-        % is unreadable. A node whose links cannot be written back to their
+        % is unreadable. A text value that does not match the pattern of
+        % its property is kept and recorded in the same way, and is also
+        % reported in the warning openMINDS:Deserializer:PatternMismatches.
+        % A link of a library instance that the library cannot resolve is
+        % not part of the document. Under either policy it is reported in
+        % the warning openMINDS:Deserializer:UnresolvedLibraryLinks, which
+        % names the library instance.
+        % A node whose links cannot be written back to their
         % property is unreadable under either policy.
         % Links are checked only once every node has been read, so with
         % "error" a document that has unreadable nodes is reported without
@@ -75,8 +82,8 @@ classdef (Abstract) Deserializer < handle
 
             rawStructs = obj.parseToStructs(data);
 
-            % Under the "warning" policy, a list value that breaks a
-            % minItems, maxItems or uniqueItems rule of the schema is kept
+            % Under the "warning" policy, a value that breaks a minItems,
+            % maxItems, uniqueItems or pattern rule of the schema is kept
             % and recorded in the node's SchemaViolations, while the nodes
             % are built and while their links are wired. Under "error",
             % such a node is unreadable. The scope ends when endReading is
@@ -157,8 +164,18 @@ classdef (Abstract) Deserializer < handle
                     obj.reportLinksInEmbeddedProperties(obj.nameUnidentifiedNodes( ...
                         visitor.LinksInEmbeddedProperties, rawStructs));
                 end
+                if ~isempty(visitor.PatternMismatches)
+                    obj.reportPatternMismatches(obj.nameUnidentifiedNodes( ...
+                        visitor.PatternMismatches, rawStructs));
+                end
                 obj.reportUnreadableNodes(obj.nameUnidentifiedNodes( ...
                     joinReasonsByNode([unwritable, wiringErrors]), rawStructs));
+            end
+
+            % These links are in the library, not in the document, so they
+            % make no node unreadable.
+            if ~isempty(visitor.UnresolvedLibraryLinks)
+                obj.reportUnresolvedLibraryLinks(visitor.UnresolvedLibraryLinks);
             end
         end
     end
@@ -399,6 +416,38 @@ classdef (Abstract) Deserializer < handle
                 "%d of the nodes in the data link to openMINDS instances that " + ...
                 "the instance library cannot resolve. The links are kept as " + ...
                 "references:\n%s", numel(unresolved), strjoin(details, newline))
+        end
+
+        function reportUnresolvedLibraryLinks(~, unresolved)
+        % reportUnresolvedLibraryLinks - Report links of library instances that the library cannot resolve
+        %
+        %   The document does not contain these links, so the warning names
+        %   the library instances that hold them.
+
+            details = arrayfun( ...
+                @(entry) sprintf("  %s: %s", entry.Identifier, entry.Reason), ...
+                unresolved);
+
+            warning("openMINDS:Deserializer:UnresolvedLibraryLinks", ...
+                "%d of the library instances that the data links to hold links " + ...
+                "that the instance library cannot resolve. The links are kept " + ...
+                "as references:\n%s", numel(unresolved), strjoin(details, newline))
+        end
+
+        function reportPatternMismatches(~, mismatches)
+        % reportPatternMismatches - Report text values kept although they do not match a pattern
+        %
+        %   The nodes were read and the values are written back as they
+        %   were, so this is a warning.
+
+            details = arrayfun( ...
+                @(entry) sprintf("  %s: %s", entry.Identifier, entry.Reason), ...
+                mismatches);
+
+            warning("openMINDS:Deserializer:PatternMismatches", ...
+                "%d of the nodes in the data hold text that does not match the " + ...
+                "pattern of its property. The values are kept as they are:\n%s", ...
+                numel(mismatches), strjoin(details, newline))
         end
 
         function reportDisallowedLinks(~, disallowed)
