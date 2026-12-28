@@ -27,6 +27,14 @@ classdef LinkWiringVisitor < openminds.base.Visitor
 %   An embedded value written as a link, {"@id": ...}, is left as the
 %   reference it was read as and recorded in LinksInEmbeddedProperties.
 %
+%   A library instance reached through a link can itself hold a link the
+%   library cannot resolve. The document does not contain that link, so
+%   it is recorded in UnresolvedLibraryLinks under the library instance.
+%
+%   The visitor also collects, in PatternMismatches, the text values that
+%   were kept when the nodes were read although they do not match the
+%   pattern of their property.
+%
 %   See also openminds.base.Deserializer
 
     properties (SetAccess = private)
@@ -40,6 +48,15 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         % that the instance library cannot resolve. Listed like
         % DisallowedLinks.
         UnresolvedLinks = struct('Identifier', {}, 'Reason', {})
+
+        % Links of library instances that the instance library cannot
+        % resolve. One entry per library instance that holds such a link.
+        UnresolvedLibraryLinks = struct('Identifier', {}, 'Reason', {})
+
+        % Text values that do not match the pattern of their property,
+        % taken from the SchemaViolations of the nodes. Listed like
+        % DisallowedLinks. Values of library instances are left out.
+        PatternMismatches = struct('Identifier', {}, 'Reason', {})
 
         % Links that could not be written back to their property, because
         % the assignment raised an error. The property keeps the value it
@@ -61,6 +78,12 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         % document does not contain, so its links are reported under the
         % last of these.
         DocumentNodeIds (1,:) string = string.empty
+
+        % Identifiers of the document nodes and library instances being
+        % visited, innermost last. The last of these holds the link being
+        % wired. It differs from the last of DocumentNodeIds inside a
+        % library instance.
+        LinkHolderIds (1,:) string = string.empty
     end
 
     methods
@@ -120,7 +143,21 @@ classdef LinkWiringVisitor < openminds.base.Visitor
         function node = onVisitNode(obj, node)
             if obj.InstancesById.isKey(char(node.id))
                 obj.DocumentNodeIds(end+1) = node.id;
+                obj.LinkHolderIds(end+1) = node.id;
+            elseif isLibraryInstance(node)
+                obj.LinkHolderIds(end+1) = node.id;
             end
+        end
+
+        function expandEdges(obj, node)
+        % expandEdges - Collect the pattern mismatches of a node, then walk its edges
+        %
+        %   Every node passes here once, embedded nodes included.
+
+            if ~obj.isInLibraryInstance()
+                obj.recordPatternMismatches(node)
+            end
+            expandEdges@openminds.base.Visitor(obj, node);
         end
 
         function setEdgeChildren(obj, node, propertyName, children)
@@ -155,6 +192,9 @@ classdef LinkWiringVisitor < openminds.base.Visitor
             if ~isempty(obj.DocumentNodeIds) && obj.DocumentNodeIds(end) == node.id
                 obj.DocumentNodeIds(end) = [];
             end
+            if ~isempty(obj.LinkHolderIds) && obj.LinkHolderIds(end) == node.id
+                obj.LinkHolderIds(end) = [];
+            end
         end
     end
 
@@ -186,7 +226,11 @@ classdef LinkWiringVisitor < openminds.base.Visitor
                 reason = sprintf("the property ""%s"" of %s links to ""%s"", which the " + ...
                     "instance library cannot resolve: %s", ...
                     propertyName, class(parentNode), child.id, lookupError.message);
-                obj.addLinkReason("UnresolvedLinks", reason)
+                if obj.isInLibraryInstance()
+                    obj.addLinkReason("UnresolvedLibraryLinks", reason, obj.LinkHolderIds(end))
+                else
+                    obj.addLinkReason("UnresolvedLinks", reason)
+                end
                 return
             end
             if isempty(target)
@@ -270,15 +314,43 @@ classdef LinkWiringVisitor < openminds.base.Visitor
             obj.addLinkReason("DisallowedLinks", reason)
         end
 
-        function addLinkReason(obj, listName, reason)
-        % addLinkReason - Add a reason to a list of links under the current document node
-        %
-        %   listName is "DisallowedLinks", "UnresolvedLinks",
-        %   "UnwritableLinks" or "LinksInEmbeddedProperties". A list has
-        %   one entry per document node, so the reasons of several links
-        %   held by one node are joined.
+        function tf = isInLibraryInstance(obj)
+        % isInLibraryInstance - Whether the node being visited belongs to a library instance
+            tf = ~isempty(obj.LinkHolderIds) && ~isempty(obj.DocumentNodeIds) ...
+                && obj.LinkHolderIds(end) ~= obj.DocumentNodeIds(end);
+        end
 
-            identifier = obj.DocumentNodeIds(end);
+        function recordPatternMismatches(obj, node)
+        % recordPatternMismatches - Add the values of a node that break a pattern to PatternMismatches
+
+            for violation = node.SchemaViolations
+                if violation.Identifier ~= "OPENMINDS_MATLAB:PropertyValidators:TextDoesNotMatchPattern"
+                    continue
+                end
+                value = node.(violation.Property);
+                if ~isstring(value)
+                    % A violation of an instance built while the property
+                    % was assigned; the text is not a value of this node.
+                    continue
+                end
+                obj.addLinkReason("PatternMismatches", sprintf( ...
+                    "the property ""%s"" of %s holds ""%s"". %s", ...
+                    violation.Property, class(node), strjoin(value, """, """), ...
+                    violation.Message))
+            end
+        end
+
+        function addLinkReason(obj, listName, reason, identifier)
+        % addLinkReason - Add a reason to a list under the node it belongs to
+        %
+        %   listName is the name of one of the public lists of this
+        %   class. A list has one entry per node, so the reasons of
+        %   several links held by one node are joined. identifier is the
+        %   identifier of the node, by default the current document node.
+
+            if nargin < 4
+                identifier = obj.DocumentNodeIds(end);
+            end
             links = obj.(listName);
             isSameNode = string({links.Identifier}) == identifier;
             if any(isSameNode)
@@ -290,6 +362,13 @@ classdef LinkWiringVisitor < openminds.base.Visitor
             obj.(listName) = links;
         end
     end
+end
+
+function tf = isLibraryInstance(node)
+% True if the node was taken from the instance library in the open read.
+
+    tf = ~isempty(openminds.internal.serializer.LibraryInstanceCache.lookup( ...
+        node.id, class(node)));
 end
 
 function tf = isAcceptedBy(instance, acceptedClassNames)

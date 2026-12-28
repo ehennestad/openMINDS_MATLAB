@@ -41,7 +41,8 @@ classdef (Sealed) ValidationContext
 %       reportViolation - Record a violation if a frame is open, else raise it as an error
 %
 %   See also openminds.internal.mixin.StructAdapter/fromStruct,
-%   mustBeMinLength, mustBeMaxLength, mustBeListOfUniqueItems
+%   mustBeMinLength, mustBeMaxLength, mustBeListOfUniqueItems,
+%   mustMatchPattern
 
     methods (Access = private)
         function obj = ValidationContext()

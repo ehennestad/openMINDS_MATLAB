@@ -201,8 +201,8 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
     end
 
     % fromStruct with KeepInvalidValues keeps a list value that breaks
-    % minItems, maxItems or uniqueItems and records the error it would
-    % have raised, so such data can be read.
+    % minItems, maxItems or uniqueItems, or text that breaks a pattern,
+    % and records the error it would have raised, so such data can be read.
     methods (Test)
         function testFromStructKeepsListShorterThanMinItems(testCase)
         % Project.hasPart has minItems 2.
@@ -371,12 +371,19 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
                 "OPENMINDS_MATLAB:PropertyValidators:ListIsTooShort")
         end
 
-        function testFromStructWithOptionRejectsPatternMismatch(testCase)
-        % Strain.laboratoryCode has a pattern. mustMatchPattern raises its
-        % error itself, so the option does not keep the value.
-            testCase.verifyError( ...
-                @() fromStruct(openminds.core.Strain(), struct("laboratoryCode", "abc"), ...
-                    KeepInvalidValues=true), ...
+        function testFromStructKeepsTextThatBreaksAPattern(testCase)
+        % Strain.laboratoryCode has a pattern.
+            S = struct("laboratoryCode", "abc");
+
+            strain = openminds.core.Strain();
+            fromStruct(strain, S, KeepInvalidValues=true);
+
+            testCase.verifyEqual(strain.laboratoryCode, "abc")
+            testCase.verifyEqual([strain.SchemaViolations.Property], "laboratoryCode")
+            testCase.verifyEqual([strain.SchemaViolations.Identifier], ...
+                "OPENMINDS_MATLAB:PropertyValidators:TextDoesNotMatchPattern")
+
+            testCase.verifyError(@() openminds.core.Strain(S), ...
                 "OPENMINDS_MATLAB:PropertyValidators:TextDoesNotMatchPattern")
         end
 
@@ -395,14 +402,15 @@ classdef PropertyValidatorTest < matlab.unittest.TestCase
         end
 
         function testContextIsRestoredAfterErrorInFromStruct(testCase)
-        % synonym repeats an item and is recorded first; laboratoryCode
-        % then fails, as "abc" does not match the pattern of
-        % Strain.laboratoryCode.
-            S = struct("synonym", ["a", "a"], "laboratoryCode", "abc");
+        % synonym repeats an item and is recorded first; diseaseModel then
+        % fails, as it does not accept a Person.
+            S = struct("synonym", ["a", "a"], "diseaseModel", struct( ...
+                "at_id", externalIri(1), ...
+                "at_type", "https://openminds.om-i.org/types/Person"));
 
             testCase.verifyError( ...
                 @() fromStruct(openminds.core.Strain(), S, KeepInvalidValues=true), ...
-                "OPENMINDS_MATLAB:PropertyValidators:TextDoesNotMatchPattern")
+                "OPENMINDS_MATLAB:PropertyValidators:MustBeTypeOf")
 
             import openminds.internal.validator.ValidationContext
             testCase.verifyFalse(ValidationContext.isReading())

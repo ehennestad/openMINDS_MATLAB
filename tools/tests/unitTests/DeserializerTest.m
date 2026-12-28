@@ -5,6 +5,8 @@ classdef DeserializerTest < matlab.unittest.TestCase
 
     properties (Constant, Access = private)
         TypeIRI = "https://openminds.om-i.org/types/"
+        % A library instance that links to a SingleColor
+        ParcellationEntityVersionIRI = "https://openminds.om-i.org/instances/parcellationEntityVersion/AMBA_CCFv3-2015_abducensNerve"
     end
 
     properties (TestParameter)
@@ -1727,6 +1729,101 @@ classdef DeserializerTest < matlab.unittest.TestCase
         end
     end
 
+    methods (Test) % Text that does not match the pattern of its property
+
+        function testTextThatBreaksAPatternIsReadWithAWarning(testCase)
+        % The pattern of RORID.identifier does not allow "www.".
+
+            identifier = "https://www.ror.org/01xtthb56";
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.rorNode("_:ror-1", identifier));
+
+            instances = testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:PatternMismatches");
+
+            testCase.assertNumElements(instances, 1)
+            testCase.verifyEqual(instances{1}.identifier, identifier)
+            testCase.verifyEqual([instances{1}.SchemaViolations.Property], "identifier")
+
+            message = DeserializerTest.warningMessage( ...
+                @() testCase.deserialize(document), "openMINDS:Deserializer:PatternMismatches");
+            testCase.verifySubstring(message, "_:ror-1")
+            testCase.verifySubstring(message, identifier)
+        end
+
+        function testTextThatBreaksAPatternIsUnreadableInStrictMode(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.rorNode("_:ror-1", "https://www.ror.org/01xtthb56"));
+
+            DeserializerTest.verifyStrictReadFails(testCase, document, ...
+                ["_:ror-1", "must match the following pattern"])
+        end
+
+        function testPatternIsCheckedAfterADefaultRead(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.rorNode("_:ror-1", "https://www.ror.org/01xtthb56"));
+            instances = testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:PatternMismatches");
+
+            testCase.verifyError(@() set(instances{1}, "identifier", "https://www.ror.org/01xtthb56"), ...
+                "OPENMINDS_MATLAB:PropertyValidators:TextDoesNotMatchPattern")
+        end
+    end
+
+    methods (Test) % Links of library instances that the library cannot resolve
+
+        function testUnresolvedLinkOfLibraryInstanceIsReportedOnce(testCase)
+        % The parcellation entity version links to a SingleColor, a type
+        % the library holds no instances of. The document has no such
+        % link, so the one warning names the library instance.
+
+            import matlab.unittest.constraints.IssuesWarnings
+
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.tissueSampleNode("_:sample-1"));
+
+            testCase.verifyThat(@() testCase.deserialize(document), IssuesWarnings( ...
+                "openMINDS:Deserializer:UnresolvedLibraryLinks", ...
+                "RespectingSet", true, "RespectingCount", true))
+
+            message = DeserializerTest.warningMessage( ...
+                @() testCase.deserialize(document), "openMINDS:Deserializer:UnresolvedLibraryLinks");
+            testCase.verifySubstring(message, DeserializerTest.ParcellationEntityVersionIRI)
+            testCase.verifySubstring(message, "/instances/singleColor/")
+            testCase.verifyFalse(contains(message, "_:sample-1"))
+        end
+
+        function testUnresolvedLinkOfLibraryInstanceIsReadInStrictMode(testCase)
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.tissueSampleNode("_:sample-1"));
+
+            instances = testCase.verifyWarning( ...
+                @() DeserializerTest.deserializeStrictly(document), ...
+                "openMINDS:Deserializer:UnresolvedLibraryLinks");
+
+            testCase.assertNumElements(instances, 1)
+            testCase.verifyEqual(instances{1}.anatomicalLocation(1).id, ...
+                DeserializerTest.ParcellationEntityVersionIRI)
+        end
+
+        function testUnresolvedLinksOfDocumentAndLibraryAreReportedApart(testCase)
+            missingIRI = "https://openminds.om-i.org/instances/licenses/notALicense";
+            document = DeserializerTest.collectionDocument( ...
+                DeserializerTest.tissueSampleNode("_:sample-1"), ...
+                sprintf(['{"@id": "_:person-1", "@type": "%sPerson", "givenName": "Ada", ', ...
+                    '"contactInformation": {"@id": "%s"}}'], ...
+                    DeserializerTest.TypeIRI, missingIRI));
+
+            testCase.verifyWarning(@() testCase.deserialize(document), ...
+                "openMINDS:Deserializer:UnresolvedLibraryLinks");
+            message = DeserializerTest.warningMessage( ...
+                @() testCase.deserialize(document), "openMINDS:Deserializer:UnresolvedLinks");
+            testCase.verifySubstring(message, "_:person-1")
+            testCase.verifySubstring(message, missingIRI)
+            testCase.verifyFalse(contains(message, "singleColor"))
+        end
+    end
+
     methods (Test) % Library instances shared within a read
 
         function testLinksToOneLibraryTermShareOneObject(testCase)
@@ -1801,6 +1898,39 @@ classdef DeserializerTest < matlab.unittest.TestCase
         function node = personNode(identifier, givenName)
             node = sprintf(['{"@id": "%s", "@type": "%sPerson", "givenName": "%s", ', ...
                 '"preferredName": "%s"}'], identifier, DeserializerTest.TypeIRI, givenName, givenName);
+        end
+
+        function message = warningMessage(readFunction, warningId)
+        % Message of a warning with the given identifier, "" if it is not raised.
+        % The warning is raised as an error, so the read ends there.
+
+            message = "";
+            previousState = warning("error", warningId);
+            restoreState = onCleanup(@() warning(previousState));
+            try
+                readFunction();
+            catch exception
+                if string(exception.identifier) ~= warningId
+                    rethrow(exception)
+                end
+                message = string(exception.message);
+            end
+        end
+
+        function node = rorNode(identifier, value)
+            node = sprintf('{"@id": "%s", "@type": "%sRORID", "identifier": "%s"}', ...
+                identifier, DeserializerTest.TypeIRI, value);
+        end
+
+        function node = tissueSampleNode(identifier)
+        % A TissueSample with its required properties, located in a library instance.
+            node = sprintf(['{"@id": "%s", "@type": "%sTissueSample", ', ...
+                '"origin": {"@id": "https://example.org/origin-1"}, ', ...
+                '"species": {"@id": "https://openminds.om-i.org/instances/species/homoSapiens"}, ', ...
+                '"studiedState": [{"@id": "https://example.org/state-1"}], ', ...
+                '"type": {"@id": "https://openminds.om-i.org/instances/tissueSampleType/tissueSlice"}, ', ...
+                '"anatomicalLocation": [{"@id": "%s"}]}'], ...
+                identifier, DeserializerTest.TypeIRI, DeserializerTest.ParcellationEntityVersionIRI);
         end
 
         function node = projectNode(hasPart)
